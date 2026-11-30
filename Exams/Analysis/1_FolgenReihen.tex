@@ -4,6 +4,7 @@
 \input{../../Header/headerQuestion.sty}
 \input{../../Header/mathexpressions.sty}
 %=========================================================
+%\printanswers % einkommentieren, um statt der Antwortfelder die Lösungen anzuzeigen
 \newcommand{\theme}{Folgen \& Reihen}
 \newcommand{\teacher}{Jonas Guler}
 %=========================================================
@@ -38,6 +39,13 @@ Zu jeder angefangenen Zahlenfolge gehört eine explizite und rekursive Beschreib
     \item[(E)] $a_n=2a_{n-1}+1$
 \end{multicols}
 \end{itemize}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(1) -- (c) -- (B) \quad (2) -- (d) -- (A) \quad (3) -- (a) -- (D) \quad (4) -- (e) -- (C) \quad (5) -- (b) -- (E)\\
+\textit{Bewertung:} Pro korrekte Zuordnung $1$P (je Folge eine explizite und eine rekursive Beschreibung, total $10$P).
+\end{solution}}
+{\antwort{2.5}}
+
 
 %---------------------------------------------------------
 \question[6] %NeueWege
@@ -59,6 +67,15 @@ Ordne jeder der drei angefangenen Zahlenfolge eine passende explizite und rekurs
     \item[(D)] $a_n=a_{n-1}+n$
     \item[(E)] $a_n=2a_{n-1}+1$
 \end{multicols}\end{itemize}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(1) $1,3,6,10,\ldots$: (c) und (D). Die Differenzen $2,3,4,\ldots$ wachsen um $1$, also $a_n=a_{n-1}+n$; Kontrolle $a_4=\frac{1}{2}\*4\*5=10$.\\
+(2) $1,2,4,8,\ldots$: (a) und (B). Jedes Glied ist das Doppelte des vorherigen, also $a_n=2a_{n-1}$; Kontrolle $a_4=2^3=8$.\\
+(3) $1,\frac{1}{2},\frac{1}{4},\frac{1}{8},\ldots$: (e) und (C). Jedes Glied ist die Hälfte des vorherigen, also $a_n=0.5\*a_{n-1}$; Kontrolle $a_4=2^{-3}=\frac{1}{8}$.\\
+\textit{Bewertung:} Pro Folge $1$P für die explizite und $1$P für die rekursive Beschreibung, jeweils nur mit Begründung (z.\,B. Einsetzen oder Differenz/Quotient).
+\end{solution}}
+{\antwort{5}}
+
 
 %---------------------------------------------------------
 \noaddpoints
@@ -68,11 +85,27 @@ Ordne jeder der drei angefangenen Zahlenfolge eine passende explizite und rekurs
     \part[2] Erkläre einem Laien in zwei Sätzen, wie eine Reihe mit seiner zugehörigen Folge verknüpft ist. Mache dazu ein geeignetes Beispiel.
     \part[4]  Von einer Folge $(a_n)$ sind das erste Glied und die rekursive Beschreibung gegeben. Schreibe die ersten $5$ Folgenglieder auf und entwickle daraus eine explizite Darstellung für das allgemeine Glied $a_n$ der Folge. \[a_1=1,\:a_{n+1}=a_n+\frac{1}{2^n}\]
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) Die Reihe ist die Folge der Partialsummen: Das $n$-te Glied der Reihe $s_n=a_1+a_2+\ldots+a_n$ ist die Summe der ersten $n$ Glieder der Folge. Beispiel: Zur Folge $a_n=2n-1$, also $1,3,5,7,\ldots$, gehört die Reihe $1,4,9,16,\ldots$\\
+(b) $a_1=1$, $a_2=\frac{3}{2}$, $a_3=\frac{7}{4}$, $a_4=\frac{15}{8}$, $a_5=\frac{31}{16}$. Der Abstand zu $2$ halbiert sich jeweils: $\ds a_n=2-\frac{1}{2^{n-1}}=2-2^{1-n}$.\\
+\textit{Bewertung:} (a) $1$P Zusammenhang $s_n=\sum_{i=1}^n a_i$, $1$P passendes Beispiel. (b) $2$P für $a_2$ bis $a_5$ (je $0.5$P), $2$P für die explizite Darstellung.
+\end{solution}}
+{\antwort{7}}
+
 
 
 %---------------------------------------------------------
 \question[4]
 Von einer Folge $(a_n)_{n\in\N}$ sind das erste Glied und die rekursive Beschreibung gegeben. Schreibe die ersten $5$ Folgenglieder auf und entwickle daraus eine explizite Darstellung für das allgemeine Glied $a_n$ der Folge. \[a_1=1,\:a_{n+1}=a_n+2n+1\]
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+$a_1=1$, $a_2=4$, $a_3=9$, $a_4=16$, $a_5=25$. Es sind die Quadratzahlen: $a_n=n^2$.\\
+(Kontrolle: $a_{n+1}=(n+1)^2=n^2+2n+1=a_n+2n+1$.)\\
+\textit{Bewertung:} $2$P für $a_2$ bis $a_5$ (je $0.5$P), $2$P für $a_n=n^2$.
+\end{solution}}
+{\antwort{5}}
+
 
 
 %---------------------------------------------------------
@@ -83,18 +116,45 @@ Von einer Folge $(a_n)_{n\in\N}$ sind das erste Glied und die rekursive Beschrei
     \part[3] Erkläre einem Laien unter welchen Bedingungen eine unendliche geometrische Reihe konvergiert. Erfinde dazu passende Beispiele.
     \part[2] Von einer geometrischen Folge sind zwei Folgenglieder bekannt, $a_2=96$ und $a_9=1640.25$. Berechne $q$ und $a_{35}$.
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) Eine unendliche geometrische Reihe konvergiert genau dann, wenn für den Quotienten $\abs{q}<1$ gilt. Ihr Grenzwert ist dann $\ds s=\frac{a_1}{1-q}$. Beispiele: $1+\frac{1}{2}+\frac{1}{4}+\ldots=\frac{1}{1-0.5}=2$ konvergiert; $1+2+4+8+\ldots$ ($q=2$) und $1-1+1-1+\ldots$ ($q=-1$) divergieren.\\
+(b) $\ds q^7=\frac{a_9}{a_2}=\frac{1640.25}{96}=17.0859375\ \Rightarrow\ q=\sqrt[7]{17.0859375}=1.5$, \quad $a_1=\frac{96}{1.5}=64$\\
+$a_{35}=a_1\*q^{34}=64\*1.5^{34}\approx 6.21\*10^7$\\
+\textit{Bewertung:} (a) $1$P Bedingung $\abs{q}<1$, $1$P konvergentes Beispiel (mit Grenzwert), $1$P divergentes Beispiel. (b) $1$P für $q$, $1$P für $a_{35}$.
+\end{solution}}
+{\antwort{7}}
+
 
 %---------------------------------------------------------
 \question[6] %Rhyn bzw. Mir
 Betrachte die Folgen
-\[n\mapsto a_n=\frac{1}{n(n+2)} \quad\text{ und }\quad n\mapsto b_n=b_{n-1}+\frac{2}{(n+1)(n+2)}.\]
+\[n\mapsto a_n=\frac{1}{n(n+2)} \quad\text{ und }\quad b_0=0,\:b_{n+1}=b_n+\frac{2}{(n)(n+1)}.\]
 Berechne für beide Folgen die ersten $4$ Partialsummen.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+$a_n$: $a_1=\frac{1}{3}$, $a_2=\frac{1}{8}$, $a_3=\frac{1}{15}$, $a_4=\frac{1}{24}$ \quad$\Rightarrow$\quad $s_1=\frac{1}{3}$, $s_2=\frac{11}{24}$, $s_3=\frac{21}{40}$, $s_4=\frac{17}{30}$\\
+$b_n$: $b_1=\frac{1}{3}$, $b_2=\frac{1}{2}$, $b_3=\frac{3}{5}$, $b_4=\frac{2}{3}$ (allgemein $b_n=\frac{n}{n+2}$)\\
+$\Rightarrow$\quad $s_1=\frac{1}{3}$, $s_2=\frac{5}{6}$, $s_3=\frac{43}{30}$, $s_4=\frac{21}{10}$\\
+\textit{Bewertung:} Pro Folge $1$P für die Folgenglieder und $2$P für die vier Partialsummen (je $0.5$P).
+\end{solution}}
+{\antwort{7}}
+
 
 %---------------------------------------------------------
 \question[6]
 Betrachte die Folgen
 \[n\mapsto a_n=(n^2+2n)^{-1} \quad\text{ und }\quad b_1=1, n\mapsto b_n=b_{n-1}+\frac{n^3}{3}.\]
 Berechne für beide Folgen die ersten $4$ Partialsummen.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+$a_n$: $a_1=\frac{1}{3}$, $a_2=\frac{1}{8}$, $a_3=\frac{1}{15}$, $a_4=\frac{1}{24}$ \quad$\Rightarrow$\quad $s_1=\frac{1}{3}$, $s_2=\frac{11}{24}$, $s_3=\frac{21}{40}$, $s_4=\frac{17}{30}$\\
+$b_n$: $b_1=1$, $b_2=1+\frac{8}{3}=\frac{11}{3}$, $b_3=\frac{11}{3}+9=\frac{38}{3}$, $b_4=\frac{38}{3}+\frac{64}{3}=34$\\
+$\Rightarrow$\quad $s_1=1$, $s_2=\frac{14}{3}$, $s_3=\frac{52}{3}$, $s_4=\frac{154}{3}$\\
+\textit{Bewertung:} Pro Folge $1$P für die Folgenglieder und $2$P für die vier Partialsummen (je $0.5$P).
+\end{solution}}
+{\antwort{7}}
+
 
 %---------------------------------------------------------
 \noaddpoints
@@ -106,6 +166,15 @@ Begründe, ob es sich bei den Folgen um eine arithmetische, geometrische oder we
     \part[2] $765, 654, 543, 432, 321,\ldots$ %c
     \part[2] $2, -6, 18, -54, 162, -486,\ldots$ %h
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) Weder noch: Die Differenzen $1,2,4,7$ sind nicht konstant und die Quotienten $2,2,2,1.875$ auch nicht.\\
+(b) Arithmetisch: konstante Differenz $d=-111$.\\
+(c) Geometrisch: konstanter Quotient $q=-3$.\\
+\textit{Bewertung:} Pro Teilaufgabe $1$P Entscheidung, $1$P Begründung (Differenzen bzw. Quotienten).
+\end{solution}}
+{\antwort{4}}
+
 
 
 %---------------------------------------------------------
@@ -118,65 +187,180 @@ Begründe, ob es sich bei den Folgen um eine arithmetische handelt?
     \part[2] $765, 654, 543, 423, 312,\ldots$
     \part[2] $22, 26, 30, 34, 38, 42,\ldots$
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) Nicht arithmetisch: Die Differenzen $+2,-2,+2,\ldots$ sind nicht konstant (die Folge ist geometrisch mit $q=-1$).\\
+(b) Nicht arithmetisch: Die Differenzen sind $-111,-111,-120,-111$.\\
+(c) Arithmetisch: konstante Differenz $d=4$.\\
+\textit{Bewertung:} Pro Teilaufgabe $1$P Entscheidung, $1$P Begründung.
+\end{solution}}
+{\antwort{4}}
+
 
 
 %---------------------------------------------------------
 \question[4] %
 Berechne die folgende Summe: \[70+77+84+\ldots+378=\]
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Arithmetische Reihe mit $a_1=70$, $d=7$, $a_n=378$: \quad $378=70+(n-1)\*7\ \Rightarrow\ n=45$\\
+$\ds s_{45}=\frac{45\*(70+378)}{2}=10080$\\
+\textit{Bewertung:} $1$P $d$ erkannt, $1$P Anzahl Glieder $n=45$, $2$P Summe.
+\end{solution}}
+{\antwort{5}}
+
 
 %---------------------------------------------------------
 \question[4]
 Berechne die folgende Summe: \[43+57+71+\ldots+659=\]
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Arithmetische Reihe mit $a_1=43$, $d=14$, $a_n=659$: \quad $659=43+(n-1)\*14\ \Rightarrow\ n=45$\\
+$\ds s_{45}=\frac{45\*(43+659)}{2}=15795$\\
+\textit{Bewertung:} $1$P $d$ erkannt, $1$P Anzahl Glieder $n=45$, $2$P Summe.
+\end{solution}}
+{\antwort{5}}
+
 
 %---------------------------------------------------------
 \question[4]
 Bei einer arithmetischen Folge ist $s_7=21$ und $s_8=25$. Berechne $a_1$ und die Differenz d.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+$a_8=s_8-s_7=4$. \quad $\ds s_8=\frac{8\*(a_1+a_8)}{2}=4\*(a_1+4)=25\ \Rightarrow\ a_1=2.25$\\
+$a_8=a_1+7d\ \Rightarrow\ 4=2.25+7d\ \Rightarrow\ d=0.25$ \quad (Kontrolle: $s_7=\frac{7\*(2.25+3.75)}{2}=21$)\\
+\textit{Bewertung:} $1$P $a_8=4$, $2$P $a_1$, $1$P $d$.
+\end{solution}}
+{\antwort{5}}
+
 
 
 %---------------------------------------------------------
 \question[4] %DMK Ana S28 A174
 Eine arithmetische Folge beginnt mit $3$, endet mit $37$ und hat die Summe $400$. Wie viele Glieder hat die Folge?
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+$\ds s_n=\frac{n\*(a_1+a_n)}{2}\ \Rightarrow\ 400=\frac{n\*(3+37)}{2}=20n\ \Rightarrow\ n=20$\\
+Die Folge hat $20$ Glieder (mit $d=\frac{34}{19}$).\\
+\textit{Bewertung:} $2$P Ansatz mit der Summenformel, $2$P $n=20$.
+\end{solution}}
+{\antwort{4}}
+
 
 %---------------------------------------------------------
 \question[4] %DMK Ana S28 A171c
 Berechne aus den gegebenen Informationen einer arithmetischen Folge die gesuchten Grössen.\\
 Gegeben: $a_8=-2$, $a_{24}=12$. Gesucht: $a_1$, $\sum_{k=8}^{12} a_k$ und Index $i\in\N$, sodass $a_i=82$.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+$a_{24}-a_8=16d=14\ \Rightarrow\ d=\frac{7}{8}=0.875$, \quad $a_1=a_8-7d=-2-6.125=-8.125$\\
+$\ds\sum_{k=8}^{12}a_k=a_8+\ldots+a_{12}=\frac{5\*(-2+1.5)}{2}=-1.25$ \quad (mit $a_{12}=-2+4\*0.875=1.5$)\\
+$a_i=-8.125+(i-1)\*0.875=82\ \Rightarrow\ i-1=103\ \Rightarrow\ i=104$\\
+\textit{Bewertung:} $1$P $d$, $1$P $a_1$, $1$P Summe, $1$P Index $i=104$.
+\end{solution}}
+{\antwort{6}}
+
 
 
 %---------------------------------------------------------
 \question[4] %DMK Ana S28 A171b
 Berechne aus den gegebenen Informationen einer arithmetischen Folge die gesuchten Grössen.\\
 Gegeben: $a_3=22$, $a_{7}=-2$. Gesucht: $a_1$, $s_{24}$ und der Index $n\in\N$, sodass $a_n=-80$.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+$a_7-a_3=4d=-24\ \Rightarrow\ d=-6$, \quad $a_1=a_3-2d=34$\\
+$\ds s_{24}=\frac{24}{2}\*\left(2\*34+23\*(-6)\right)=12\*(-70)=-840$\\
+$a_n=34+(n-1)\*(-6)=-80\ \Rightarrow\ n-1=19\ \Rightarrow\ n=20$\\
+\textit{Bewertung:} $1$P $d$, $1$P $a_1$, $1$P $s_{24}$, $1$P $n=20$.
+\end{solution}}
+{\antwort{6}}
+
 
 %---------------------------------------------------------
 \question[3] %DMK Ana S29 A177a
 Berechne aus den gegebenen Informationen einer geometrischen Folge die gesuchten Grössen.\\
 Gegeben: $b_1=1000$, $b_4=27$. Gesucht: $q$, $s_9$ und Index $i\in\N$, sodass $b_i\leq 0.001$.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+$\ds q^3=\frac{b_4}{b_1}=0.027\ \Rightarrow\ q=0.3$, \quad $\ds s_9=1000\*\frac{1-0.3^9}{1-0.3}\approx1428.54$\\
+$1000\*0.3^{i-1}\leq0.001\ \Rightarrow\ 0.3^{i-1}\leq10^{-6}\ \Rightarrow\ i-1\geq\frac{\ln{10^{-6}}}{\ln{0.3}}\approx11.47\ \Rightarrow\ i=13$\\
+(Achtung: Division durch $\ln{0.3}<0$ dreht das Ungleichheitszeichen.)\\
+\textit{Bewertung:} $1$P $q$, $1$P $s_9$, $1$P Index $i=13$.
+\end{solution}}
+{\antwort{6}}
+
 
 %---------------------------------------------------------
 \question[3] % DMK Ana S29 A177d
 Gegeben ist die geometrische Folge mit $a_4=1.6$ und $a_9=51.2$. Berechne den Index $n\in\N$, sodass $s_n=26214.2$.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+$\ds q^5=\frac{a_9}{a_4}=\frac{51.2}{1.6}=32\ \Rightarrow\ q=2$, \quad $a_1=\frac{1.6}{2^3}=0.2$\\
+$\ds s_n=0.2\*\frac{2^n-1}{\totalpoints}=26214.2\ \Rightarrow\ 2^n=131072\ \Rightarrow\ n=\frac{\ln{131072}}{\ln{2}}=17$\\
+\textit{Bewertung:} $1$P $q$ und $a_1$, $1$P Ansatz mit $s_n$, $1$P $n=17$.
+\end{solution}}
+{\antwort{5}}
+
 
 %---------------------------------------------------------
 \question[3]
 Von einer geometrischen Folge sind zwei Folgenglieder bekannt, $a_2=96$ und $a_9=1640.25$. Berechne $q$ und $a_{35}$.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+$\ds q^7=\frac{a_9}{a_2}=\frac{1640.25}{96}=17.0859375\ \Rightarrow\ q=\sqrt[7]{17.0859375}=1.5$, \quad $a_1=\frac{96}{1.5}=64$\\
+$a_{35}=a_1\*q^{34}=64\*1.5^{34}\approx6.21\*10^7$\\
+\textit{Bewertung:} $1$P Ansatz $q^7=\frac{a_9}{a_2}$, $1$P $q=1.5$, $1$P $a_{35}$.
+\end{solution}}
+{\antwort{5}}
+
 
 %---------------------------------------------------------
 \question[4]
 Die Summe der ersten $n$ Glieder einer geometrischen Folge mit Quotient $q=2$ beträgt $315$. Lässt man das erste und letzte Glied weg, so beträgt die Summe der restlichen Glieder noch $150$. Bestimme $n$ und die Glieder der Folge.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+$s_n=a_1\*(2^n-1)=315$ und $s_n-a_1-a_n=315-a_1-a_1\*2^{n-1}=150\ \Rightarrow\ a_1\*(1+2^{n-1})=165$\\
+Mit $x=2^{n-1}$: $a_1\*(2x-1)=315$ und $a_1\*(1+x)=165\ \Rightarrow\ 315\*(1+x)=165\*(2x-1)\ \Rightarrow\ x=32$\\
+$\Rightarrow\ n=6$, $a_1=\frac{165}{33}=5$. Die Glieder sind $5,10,20,40,80,160$ (Kontrolle: $10+20+40+80=150$).\\
+\textit{Bewertung:} $1$P Gleichung für $s_n$, $1$P Gleichung ohne erstes und letztes Glied, $1$P $n=6$, $1$P Glieder.
+\end{solution}}
+{\antwort{7}}
+
 
 %---------------------------------------------------------
 \question[3] %DMK Ana S29 A180
 Von einer geometrischen Folge sind $a_7=\frac{729}{32}$ und $q=\frac{3}{4}$ bekannt. Berechne den Grenzwert $s$ der unendlichen geometrischen Reihe.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+$\ds a_1=\frac{a_7}{q^6}=\frac{729}{32}\*\frac{4096}{729}=128$, \quad $\ds s=\frac{a_1}{1-q}=\frac{128}{1-\frac{3}{4}}=512$\\
+\textit{Bewertung:} $1$P $a_1$, $1$P Formel (da $\abs{q}<1$), $1$P $s=512$.
+\end{solution}}
+{\antwort{4}}
+
 
 %---------------------------------------------------------
 \question[4] % DMK Ana S29 A183a
 Berechne den Grenzwert der folgenden Summe: \[18.9+12.6+8.4+\ldots=\]
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+$\ds q=\frac{12.6}{18.9}=\frac{2}{3}$, also $\abs{q}<1$: \quad $\ds s=\frac{18.9}{1-\frac{2}{3}}=56.7$\\
+\textit{Bewertung:} $1$P $q$, $1$P Begründung der Konvergenz ($\abs{q}<1$), $2$P Grenzwert.
+\end{solution}}
+{\antwort{4}}
+
 
 %---------------------------------------------------------
 \question[4]
 Begründe die folgende Gleichheit mit Hilfe der Partialsummen einer geometrischen Reihe.
 \[1+2+4+8+\ldots+2^{n-1}=2^n-1\]
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Die linke Seite ist die $n$-te Partialsumme der geometrischen Reihe mit $a_1=1$ und $q=2$ (die Summe hat $n$ Glieder $2^0,\ldots,2^{n-1}$). Somit:
+\[s_n=a_1\*\frac{q^n-1}{q-1}=1\*\frac{2^n-1}{\totalpoints}=2^n-1\]
+\textit{Bewertung:} $1$P $a_1$ und $q$ erkannt, $1$P Anzahl Glieder $n$, $2$P Einsetzen in die Summenformel.
+\end{solution}}
+{\antwort{5}}
+
 
 
 %---------------------------------------------------------
@@ -189,10 +373,22 @@ Begründe die folgende Gleichheit mit Hilfe der Partialsummen einer geometrische
     \part[2] Wie viele Stücke könnte Sabrina aus einer doppelt so langen Dachlatte sägen, wenn sie mit der gleichen Länge startet.\newline
     \textit{Tipp: Falls a) und b) nicht gelöst wurden, nimm $a_1=20$cm.}
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) Arithmetische Folge mit $d=6$cm, $n=10$, $s_{10}=400$cm: $\ds 400=\frac{10}{2}\*(2a_1+9\*6)\ \Rightarrow\ a_1=13$cm\\
+(b) $a_{10}=13+9\*6=67$cm\\
+(c) $\ds\frac{n}{2}\*\left(2\*13+(n-1)\*6\right)\leq800\ \Rightarrow\ 3n^2+10n-800\leq0\ \Rightarrow\ n\leq14.75$: Es sind $14$ Stücke (Reststück $72$cm).\\
+Mit $a_1=20$cm: $3n^2+17n-800\leq0\ \Rightarrow\ n\leq13.74$, also $13$ Stücke.\\
+\textit{Bewertung:} (a) $1$P Ansatz, $1$P $a_1$. (b) $1$P. (c) $1$P quadratische Gleichung, $1$P Antwort (ganzzahlig abgerundet).
+\end{solution}}
+{\antwort{7}}
+
 
 
 %---------------------------------------------------------
-\question[5] %DMK Ana S29 A182
+\noaddpoints
+\question[\totalpoints] %DMK Ana S29 A182
+\addpoints
 \begin{minipage}{0.6\linewidth}
     Gegeben ist ein Quadrat mit Seitenlänge 100 cm, in welches weitere Quadrate einbeschrieben sind (siehe Skizze). $Q_1,Q_2,Q_3,\ldots$ ist die Folge der Flächeninhalte der einbeschriebenen Quadrate, deren Seitenlänge eine Geometrische Folge bilden.
 \end{minipage}
@@ -207,6 +403,17 @@ Begründe die folgende Gleichheit mit Hilfe der Partialsummen einer geometrische
     \part[2] Bestimme die Gesamtfläche der ersten $10$ Quadrate.
     \part[2] Gegen welchen Wert strebt die Summe der Flächeninhalte aller Quadrate?
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) $Q_1=50^2=2500$, $Q_2=25^2=625$, $Q_3=12.5^2=156.25$, $Q_4=6.25^2=39.0625$ (in cm$^2$)\\
+(b) Die Seitenlänge halbiert sich, die Fläche wird geviertelt: $Q_n=2500\*\left(\frac{1}{4}\right)^{n-1}$\\
+(c) $\ds 2500\*0.25^{n-1}<10^{-34}\ \Rightarrow\ n-1>\frac{\ln{4\*10^{-38}}}{\ln{0.25}}\approx62.12\ \Rightarrow\ n=64$\\
+(d) $\ds s_{10}=2500\*\frac{1-0.25^{10}}{1-0.25}\approx3333.33$cm$^2$\\
+(e) $\ds s=\frac{2500}{1-0.25}=\frac{10000}{3}\approx3333.33$cm$^2$ (ein Drittel des grossen Quadrats)\\
+\textit{Bewertung:} Pro Teilaufgabe $1$P Ansatz, $1$P Resultat.
+\end{solution}}
+{\antwort{8}}
+
 
 
 %---------------------------------------------------------
@@ -222,6 +429,14 @@ In der unten abgebildeten Figurenfolge wird von Figur zu Figur einen Teil der Fl
     \part[3] Beschreibe die Fläche, die von Figur zu Figur jeweils weggenommen wurde.
     \part[3] Wie gross ist die übriggebliebene Fläche, wenn der Prozess unendlich fortgeführt wird.
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) Figur 1: $1$ Quadrat mit Seite $\frac{1}{3}$, also $\frac{1}{9}$m$^2$. Figur 2: zusätzlich $8$ Quadrate mit Seite $\frac{1}{9}$, also $\frac{8}{81}$m$^2$. Allgemein wird in Schritt $n$ die Fläche $\ds a_n=\frac{8^{n-1}}{9^n}=\frac{1}{9}\*\left(\frac{8}{9}\right)^{n-1}$ weggenommen (geometrische Folge mit $q=\frac{8}{9}$).\\
+(b) $\ds s=\frac{\frac{1}{9}}{1-\frac{8}{9}}=1$: Es wird insgesamt die ganze Fläche weggenommen, übrig bleibt $1-1=0$m$^2$.\\
+\textit{Bewertung:} (a) $1$P Anzahl Quadrate, $1$P Seitenlänge/Fläche, $1$P allgemeine Beschreibung $a_n$. (b) $1$P Grenzwertformel, $1$P $s=1$, $1$P Restfläche $0$.
+\end{solution}}
+{\antwort{7}}
+
 
 %---------------------------------------------------------
 \noaddpoints
@@ -236,6 +451,14 @@ In der unten abgebildeten Figurenfolge wird von Figur zu Figur einen Teil der Fl
     \part[3] Beschreibe die Fläche, die von Figur zu Figur jeweils weggenommen wurde.
     \part[3] Wie gross ist die übriggebliebene Fläche, wenn der Prozess unendlich fortgeführt wird.
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) Das Dreieck hat Fläche $A=\frac{\sqrt{3}}{4}$m$^2$. Figur 1: $1$ Dreieck mit Seite $\frac{1}{2}$, also $\frac{A}{4}$. Figur 2: zusätzlich $3$ Dreiecke mit Seite $\frac{1}{4}$, also $\frac{3A}{16}$. Allgemein wird in Schritt $n$ die Fläche $\ds a_n=\frac{3^{n-1}}{4^n}\*A=\frac{\sqrt{3}}{16}\*\left(\frac{3}{4}\right)^{n-1}$ weggenommen.\\
+(b) $\ds s=\frac{\frac{\sqrt{3}}{16}}{1-\frac{3}{4}}=\frac{\sqrt{3}}{4}=A$: Es bleibt $0$m$^2$ übrig.\\
+\textit{Bewertung:} (a) $1$P Anzahl Dreiecke, $1$P Seitenlänge/Fläche, $1$P allgemeine Beschreibung $a_n$. (b) $1$P Grenzwertformel, $1$P $s=A$, $1$P Restfläche $0$.
+\end{solution}}
+{\antwort{7}}
+
 
 %---------------------------------------------------------
 \noaddpoints
@@ -246,13 +469,21 @@ Ein Ball wird vom Boden aus senkrecht hochgeworfen. Bis zum ersten Aufprall am B
     \part[2] Berechne die Summe des zurückgelegten Weges bis zum 20. Aufprall.
     \part[2] Welchen Weg legt der Ball insgesamt zurück?
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Die Wege bilden eine geometrische Folge mit $a_1=5$m und $q=0.7$.\\
+(a) $\ds s_{20}=5\*\frac{1-0.7^{20}}{1-0.7}\approx16.65$m \qquad (b) $\ds s=\frac{5}{1-0.7}=\frac{50}{3}\approx16.67$m\\
+\textit{Bewertung:} (a) $1$P $a_1$ und $q$, $1$P $s_{20}$. (b) $1$P Formel, $1$P Resultat.
+\end{solution}}
+{\antwort{5}}
+
 
 %---------------------------------------------------------
 \noaddpoints
 \question[\totalpoints]
 \addpoints
 \begin{minipage}{0.6\linewidth}
-    Ein Pendel wird $a_1=20$cm nach rechts aus seiner Ruhelage entfernt und dann losgelassen. Der Betrag der Amplitude\footnotemark{}\:nimmt pro vollständigen Pendel (von rechts $a_1$ nach links $a_2$ und zurück $a_3$) um $81\%$ ab.
+    Ein Pendel wird $a_1=20$cm nach rechts aus seiner Ruhelage entfernt und dann losgelassen. Der Betrag der Amplitude\footnotemark{}\:nimmt pro vollständigen Pendel (von rechts $a_1$ nach links $a_2$ und zurück $a_3$) auf $81\%$ ab.
 \end{minipage}
 \hfill
 \begin{minipage}{0.37\linewidth}
@@ -264,6 +495,16 @@ Ein Ball wird vom Boden aus senkrecht hochgeworfen. Bis zum ersten Aufprall am B
         \part[2] Welche Summe der Amplituden hat das Pendel bis zum erneuten Stillstand insgesamt zurückgelegt?
     \end{parts}
 \vspace{5pt}\footnotetext{Die Amplitude ist die Distanz des Pendels vom maximalen Ausschlag zur Ruhelage. In der Skizze mit horizontalen \textcolor{red}{Pfeilen} dargestellt.}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Nach zwei Ausschlägen ($a_1\to a_3$) bleiben $81\%$, pro Ausschlag also $q=\sqrt{0.81}=0.9$.\\
+(a) $a_n=20\*0.9^{n-1}$ (in cm)\\
+(b) $\ds s_{20}=20\*\frac{1-0.9^{20}}{1-0.9}\approx175.68$cm\\
+(c) $\ds s=\frac{20}{1-0.9}=200$cm\\
+\textit{Bewertung:} (a) $1$P $q$, $1$P explizite Darstellung. (b) $1$P. (c) $1$P Formel, $1$P Resultat.
+\end{solution}}
+{\antwort{6}}
+
 
 %---------------------------------------------------------
 \noaddpoints
@@ -280,6 +521,15 @@ Ein Ball wird vom Boden aus senkrecht hochgeworfen. Bis zum ersten Aufprall am B
 \begin{minipage}{0.25\linewidth}
     \centering\includegraphics[scale=0.4]{data-analysis/FR_kreisquadrat.png}
 \end{minipage}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) $A_1=1-\frac{\pi}{4}$ (Quadrat minus Inkreis mit $r=\frac{1}{2}$). Das nächste Quadrat hat die Diagonale $1$, also Fläche $\frac{1}{2}$; alle Längen werden mit $\frac{1}{\sqrt{2}}$ multipliziert, alle Flächen mit $\frac{1}{2}$:\\
+$A_2=\frac{1}{2}-\frac{\pi}{8}$, \quad $\ds A_n=\left(1-\frac{\pi}{4}\right)\*\left(\frac{1}{2}\right)^{n-1}$\\
+(b) $\ds s=\frac{1-\frac{\pi}{4}}{1-\frac{1}{2}}=2-\frac{\pi}{2}\approx0.429$\\
+\textit{Bewertung:} (a) $1$P $A_1$, $1$P $q=\frac{1}{2}$, $1$P explizite Darstellung. (b) $1$P.
+\end{solution}}
+{\antwort{6}}
+
 
 
 
