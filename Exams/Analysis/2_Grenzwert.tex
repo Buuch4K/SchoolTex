@@ -122,6 +122,45 @@ Mit dem Taschenrechner (Tabelle/solve): $\abs{a_{78}-3}\approx0.00101$, $\abs{a_
 {\antwort{8}}
 
 
+%---------------------------------------------------------
+\noaddpoints
+\question[\totalpoints]
+\addpoints
+Gegeben ist die Folge $\ds a_n=\frac{3n+2}{n+1}$.
+\begin{parts}
+\part[2] Berechne die Glieder $a_1$, $a_2$, $a_{10}$ und $a_{100}$ und stelle eine Vermutung für den Grenzwert $g$ der Folge auf.
+\part[2] Bestimme den kleinsten Index $N$, ab dem alle Folgenglieder weniger als $0.01$ von $g$ entfernt sind.
+\part[1] Wie breit muss der Streifen $\epsilon$ gewählt werden, damit alle Folgenglieder mit Index $n>50$ innerhalb des Streifens liegen?
+\end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) $a_1=\frac{5}{2}=2.5$, $a_2=\frac{8}{3}\approx2.667$, $a_{10}=\frac{32}{11}\approx2.909$, $a_{100}=\frac{302}{101}\approx2.990$. Vermutung: $g=3$.\\
+(b) $\ds a_n-3=\frac{3n+2-3(n+1)}{n+1}=-\frac{1}{n+1}\ \Rightarrow\ \abs{a_n-3}=\frac{1}{n+1}$.\\
+$\ds\frac{1}{n+1}<0.01\ \Rightarrow\ n+1>100\ \Rightarrow\ n>99$: ab $N=100$ (für $n=99$ ist der Abstand genau $0.01$).\\
+(c) Für $n>50$ ist der Abstand höchstens $\abs{a_{51}-3}=\frac{1}{52}\approx0.0192$. Der Streifen muss also $\epsilon>\frac{1}{52}\approx0.0192$ erfüllen.\\
+\textit{Bewertung:} (a) $1$P Glieder, $1$P Vermutung $g=3$. (b) $1$P Umformung $\abs{a_n-g}$, $1$P $N=100$. (c) $1$P $\epsilon>\frac{1}{52}$.
+\end{solution}}
+{\antwort{8}}
+
+
+
+%---------------------------------------------------------
+\noaddpoints
+\question[\totalpoints]
+\addpoints
+Gegeben ist die Folge $\ds a_n=\frac{a\*n^m-4n^3-1}{2n^4-11n^2+5}$ mit $a\in\R$, $a\neq 0$, und $m\in\N$.
+\begin{parts}
+\part[2] Wie müssen der Parameter $a$ und der Exponent $m$ gewählt werden, damit $\ds\lim_{n\to\infty}a_n=3$ gilt?
+\part[1] Nun sei $a=2$. Für welche Exponenten $m$ gilt $\ds\lim_{n\to\infty}a_n=0$?
+\end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) Damit der Grenzwert endlich und ungleich $0$ ist, müssen Zähler- und Nennergrad gleich sein: $m=4$. Dann ist der Grenzwert der Quotient der Leitkoeffizienten: $\frac{a}{2}=3\ \Rightarrow\ a=6$.\\
+(b) Der Zählergrad muss kleiner als der Nennergrad $4$ sein: $m\in\{1,2,3\}$. (Für $m=3$ ist der Zähler $2n^3-4n^3-1=-2n^3-1$, also vom Grad $3$.)\\
+\textit{Bewertung:} (a) $1$P $m=4$, $1$P $a=6$. (b) $1$P $m\in\{1,2,3\}$.
+\end{solution}}
+{\antwort{4}}
+
 
 \end{questions}
 \end{document}

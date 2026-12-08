@@ -162,16 +162,16 @@ $\Rightarrow$\quad $s_1=1$, $s_2=\frac{14}{3}$, $s_3=\frac{52}{3}$, $s_4=\frac{1
 \addpoints
 Begründe, ob es sich bei den Folgen um eine arithmetische, geometrische oder weder noch handelt?
 \begin{parts} %e
-    \part[2] $1,2,4,8,15,\ldots$ %e
-    \part[2] $765, 654, 543, 432, 321,\ldots$ %c
-    \part[2] $2, -6, 18, -54, 162, -486,\ldots$ %h
+    \part[1] $1,2,4,8,15,\ldots$ %e
+    \part[1] $765, 654, 543, 432, 321,\ldots$ %c
+    \part[1] $2, -6, 18, -54, 162, -486,\ldots$ %h
 \end{parts}
 \ifthenelse{\boolean{printanswers}}
 {\begin{solution}
 (a) Weder noch: Die Differenzen $1,2,4,7$ sind nicht konstant und die Quotienten $2,2,2,1.875$ auch nicht.\\
 (b) Arithmetisch: konstante Differenz $d=-111$.\\
 (c) Geometrisch: konstanter Quotient $q=-3$.\\
-\textit{Bewertung:} Pro Teilaufgabe $1$P Entscheidung, $1$P Begründung (Differenzen bzw. Quotienten).
+\textit{Bewertung:} Pro Teilaufgabe $0.5$P Entscheidung, $0.5$P Begründung (Differenzen bzw. Quotienten).
 \end{solution}}
 {\antwort{4}}
 
@@ -279,13 +279,13 @@ $a_n=34+(n-1)\*(-6)=-80\ \Rightarrow\ n-1=19\ \Rightarrow\ n=20$\\
 %---------------------------------------------------------
 \question[3] %DMK Ana S29 A177a
 Berechne aus den gegebenen Informationen einer geometrischen Folge die gesuchten Grössen.\\
-Gegeben: $b_1=1000$, $b_4=27$. Gesucht: $q$, $s_9$ und Index $i\in\N$, sodass $b_i\leq 0.001$.
+Gegeben: $b_1=1000$, $b_4=27$. Gesucht: $q$, $s_9$ und Index $n\in\N$, sodass $b_n\leq 0.001$.
 \ifthenelse{\boolean{printanswers}}
 {\begin{solution}
 $\ds q^3=\frac{b_4}{b_1}=0.027\ \Rightarrow\ q=0.3$, \quad $\ds s_9=1000\*\frac{1-0.3^9}{1-0.3}\approx1428.54$\\
-$1000\*0.3^{i-1}\leq0.001\ \Rightarrow\ 0.3^{i-1}\leq10^{-6}\ \Rightarrow\ i-1\geq\frac{\ln{10^{-6}}}{\ln{0.3}}\approx11.47\ \Rightarrow\ i=13$\\
+$1000\*0.3^{n-1}\leq0.001\ \Rightarrow\ 0.3^{n-1}\leq10^{-6}\ \Rightarrow\ n-1\geq\frac{\ln{10^{-6}}}{\ln{0.3}}\approx11.47\ \Rightarrow\ n=13$\\
 (Achtung: Division durch $\ln{0.3}<0$ dreht das Ungleichheitszeichen.)\\
-\textit{Bewertung:} $1$P $q$, $1$P $s_9$, $1$P Index $i=13$.
+\textit{Bewertung:} $1$P $q$, $1$P $s_9$, $1$P Index $n=13$.
 \end{solution}}
 {\antwort{6}}
 
@@ -296,7 +296,7 @@ Gegeben ist die geometrische Folge mit $a_4=1.6$ und $a_9=51.2$. Berechne den In
 \ifthenelse{\boolean{printanswers}}
 {\begin{solution}
 $\ds q^5=\frac{a_9}{a_4}=\frac{51.2}{1.6}=32\ \Rightarrow\ q=2$, \quad $a_1=\frac{1.6}{2^3}=0.2$\\
-$\ds s_n=0.2\*\frac{2^n-1}{\totalpoints}=26214.2\ \Rightarrow\ 2^n=131072\ \Rightarrow\ n=\frac{\ln{131072}}{\ln{2}}=17$\\
+$\ds s_n=0.2\*\frac{2^n-1}{2-1}=26214.2\ \Rightarrow\ 2^n=131072\ \Rightarrow\ n=\frac{\ln{131072}}{\ln{2}}=17$\\
 \textit{Bewertung:} $1$P $q$ und $a_1$, $1$P Ansatz mit $s_n$, $1$P $n=17$.
 \end{solution}}
 {\antwort{5}}
@@ -356,7 +356,7 @@ Begründe die folgende Gleichheit mit Hilfe der Partialsummen einer geometrische
 \ifthenelse{\boolean{printanswers}}
 {\begin{solution}
 Die linke Seite ist die $n$-te Partialsumme der geometrischen Reihe mit $a_1=1$ und $q=2$ (die Summe hat $n$ Glieder $2^0,\ldots,2^{n-1}$). Somit:
-\[s_n=a_1\*\frac{q^n-1}{q-1}=1\*\frac{2^n-1}{\totalpoints}=2^n-1\]
+\[s_n=a_1\*\frac{q^n-1}{q-1}=1\*\frac{2^n-1}{2-1}=2^n-1\]
 \textit{Bewertung:} $1$P $a_1$ und $q$ erkannt, $1$P Anzahl Glieder $n$, $2$P Einsetzen in die Summenformel.
 \end{solution}}
 {\antwort{5}}
@@ -531,6 +531,52 @@ $A_2=\frac{1}{2}-\frac{\pi}{8}$, \quad $\ds A_n=\left(1-\frac{\pi}{4}\right)\*\l
 {\antwort{6}}
 
 
+%---------------------------------------------------------
+\question[4]
+Von einer Folge $(a_n)_{n\in\N}$ sind das erste Glied und die rekursive Beschreibung gegeben. Schreibe die ersten $5$ Folgenglieder auf und entwickle daraus eine explizite Darstellung für das allgemeine Glied $a_n$ der Folge. \[a_1=2,\:a_{n+1}=a_n+2n+2\]
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+$a_1=2$, $a_2=6$, $a_3=12$, $a_4=20$, $a_5=30$. Es gilt $2=1\*2$, $6=2\*3$, $12=3\*4$, $20=4\*5$, $30=5\*6$, also $a_n=n\*(n+1)=n^2+n$.\\
+(Kontrolle: $a_{n+1}=(n+1)\*(n+2)=n^2+3n+2=(n^2+n)+2n+2=a_n+2n+2$.)\\
+\textit{Bewertung:} $2$P für $a_2$ bis $a_5$ (je $0.5$P), $2$P für $a_n=n\*(n+1)$.
+\end{solution}}
+{\antwort{5}}
+
+
+%---------------------------------------------------------
+\noaddpoints
+\question[\totalpoints]
+\addpoints
+In einem Freilichttheater hat die vorderste Sitzreihe $18$ Plätze. Jede weitere Reihe hat $2$ Plätze mehr als die Reihe davor. Insgesamt gibt es $20$ Reihen.
+\begin{parts}
+\part[2] Wie viele Plätze hat die letzte Reihe?
+\part[2] Wie viele Plätze hat das Theater insgesamt?
+\part[1] In welcher Reihe gibt es genau $40$ Plätze?
+\end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Arithmetische Folge mit $a_1=18$ und $d=2$, also $a_n=18+(n-1)\*2$.\\
+(a) $a_{20}=18+19\*2=56$ Plätze\\
+(b) $\ds s_{20}=\frac{20\*(18+56)}{2}=740$ Plätze\\
+(c) $18+(n-1)\*2=40\ \Rightarrow\ n-1=11\ \Rightarrow\ n=12$: in der $12.$ Reihe.\\
+\textit{Bewertung:} (a) $1$P Ansatz $a_n$, $1$P $a_{20}=56$. (b) $1$P Summenformel, $1$P $s_{20}=740$. (c) $1$P $n=12$.
+\end{solution}}
+{\antwort{6}}
+
+
+
+%---------------------------------------------------------
+\question[4]
+Berechne aus den gegebenen Informationen einer geometrischen Folge die gesuchten Grössen.\\
+Gegeben: $a_3=48$, $a_6=6$. Gesucht: $a_1$, $s_8$ und der Index $n\in\N$, sodass $a_n=0.375$.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+$\ds q^3=\frac{a_6}{a_3}=\frac{6}{48}=\frac{1}{8}\ \Rightarrow\ q=\frac{1}{2}$, \quad $\ds a_1=\frac{a_3}{q^2}=\frac{48}{\frac{1}{4}}=192$\\
+$\ds s_8=192\*\frac{1-\left(\frac{1}{2}\right)^8}{1-\frac{1}{2}}=384\*\left(1-\frac{1}{256}\right)=382.5$\\
+$\ds 192\*\left(\frac{1}{2}\right)^{n-1}=0.375\ \Rightarrow\ \left(\frac{1}{2}\right)^{n-1}=\frac{1}{512}=\left(\frac{1}{2}\right)^9\ \Rightarrow\ n-1=9\ \Rightarrow\ n=10$\\
+\textit{Bewertung:} $1$P $q$, $1$P $a_1$, $1$P $s_8$, $1$P $n=10$.
+\end{solution}}
+{\antwort{6}}
 
 
 \end{questions}

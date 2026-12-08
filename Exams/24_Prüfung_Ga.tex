@@ -5,10 +5,10 @@
 \input{../Header/headerExam.sty}
 %\printanswers % Auskommentieren aufheben, um die Lösungen anzuzeigen
 %=========================================================
-\newcommand{\theme}{Wachstum, Zerfall und Logarithmus}
+\newcommand{\theme}{Folgen, Reihen und Grenzwerte}
 \newcommand{\teacher}{Jonas Guler}
 \newcommand{\class}{3Ga}
-\renewcommand{\date}{07.11.26}
+\renewcommand{\date}{10.12.26}
 \graphicspath{{Algebra/data-algebra},{Geometrie/data-geometrie},{Analysis/data-analysis}} % Setzt den Pfad zu den Bildern fest
 %=========================================================
 \begin{document}
@@ -43,8 +43,9 @@
 \vspace{9cm}
 \begin{center}
 	\ifthenelse{\boolean{printanswers}}
-	{\bf\Huge{Lösung}}
-	{\Huge{Repetitionsprüfung}}
+	{\bf\Huge{Musterlösung}}
+	{%\Huge{Repetitionsprüfung}
+	}
 \end{center}
 
 \newpage
@@ -52,163 +53,149 @@
 %=========================================================
 %---------------------TESTFRAGEN
 %=========================================================
-\noaddpoints
-\question[\totalpoints]
-\addpoints
-Beantworte für die beiden Funktionen $f:y=a\*x$ und $g:y=a^x$ die folgenden Fragen: Wie verändert sich der Funktionswert, ...
-\begin{parts}
-	\part[2] ... wenn man den $x-$Wert um 3 vergrössert?
-	\part[2] ... wenn man den $x-$Wert halbiert?
-\end{parts}
-\ifthenelse{\boolean{printanswers}}
-{\begin{solution}
-	(a) $f(x+3)=a\*x+3a$: Der Funktionswert von $f$ wird um $3a$ grösser. $g(x+3)=a^x\*a^3$: Der Funktionswert von $g$ wird mit $a^3$ multipliziert.\\
-	(b) $f(\frac{x}{2})=\frac{1}{2}\*a\*x$: Der Funktionswert von $f$ wird halbiert. $g(\frac{x}{2})=a^{\frac{x}{2}}=\sqrt{a^x}$: Aus dem Funktionswert von $g$ wird die Quadratwurzel gezogen.\\
-	Bewertung: je $1$ Punkt pro Funktion und Teilaufgabe.
-\end{solution}}
-{\antwort{8.5}\vfill}
-
+% A1 = ANA2-A1 (Bloom 2)
 \question[3]
-Im folgenden sind drei Wertetabellen gegeben. Entscheide für jede Wertetabelle, ob es sich um eine Exponentialfunktion handelt. Wenn ja, gib die Funktionsgleichung an.
-\begin{parcols}[3]
-	\part \
-	\begin{table}[H]
-		\begin{tabular}{|c|c|c|c|c|}\hline
-			$x$ & 1 & 2 & 3 & 4 \\\hline
-			$f(x)$ & 80 & 40 & 20 & 10 \\\hline
-		\end{tabular}
-	\end{table}
-	\part \
-	\begin{table}[H]
-		\begin{tabular}{|c|c|c|c|c|}\hline
-			$x$ & 1 & 2 & 3 & 4 \\\hline
-			$f(x)$ & 1 & 4 & 9 & 16 \\\hline
-		\end{tabular}
-	\end{table}
-	\part\
-	\begin{table}[H]
-		\begin{tabular}{|c|c|c|c|c|}\hline
-			$x$ & 1 & 2 & 3 & 4 \\\hline
-			$f(x)$ & 2 & 3 & $\frac{9}{2}$ & $\frac{27}{4}$ \\\hline
-		\end{tabular}
-	\end{table}
-\end{parcols}
+Erkläre in eigenen Worten, was man unter dem Grenzwert einer Folge versteht. Versuche dabei, dich so genau wie möglich an unserer Definition zu orientieren. Wann  konvergiert und wann divergiert eine Folge? Erfinde dazu passende Beispiele.
 \ifthenelse{\boolean{printanswers}}
 {\begin{solution}
-	(a) Exponentiell, konstanter Faktor $\frac{1}{2}$: $f(x)=160\*\left(\frac{1}{2}\right)^x$.\\
-	(b) Nicht exponentiell: Die Quotienten $4,\ \frac{9}{4},\ \frac{16}{9}$ sind nicht konstant (es ist $f(x)=x^2$).\\
-	(c) Exponentiell, konstanter Faktor $\frac{3}{2}$: $f(x)=\frac{4}{3}\*\left(\frac{3}{2}\right)^x$.\\
-	Bewertung: je $1$ Punkt.
+	Eine Zahl $g\in\R$ ist der Grenzwert der Folge $(a_n)$, wenn zu jedem noch so kleinen $\epsilon>0$ ein Index $N$ existiert, sodass für alle folgenden Glieder ($n>N$) gilt: $\abs{a_n-g}<\epsilon$. Anschaulich: Ab einem gewissen Index liegen alle Folgenglieder im $\epsilon$-Streifen um $g$. Notation: $\lim_{n\to\infty}a_n=g$.\\
+	Besitzt eine Folge einen Grenzwert, so heisst sie konvergent, sonst divergent.\\
+	Beispiele: $a_n=\frac{1}{n}$ konvergiert gegen $0$; $a_n=n$ und $a_n=(-1)^n$ divergieren.\\
+	\textit{Bewertung:} $1$P Definition (mit $\epsilon$ und $N$ oder sinngemäss gleichwertig), $1$P konvergent/divergent, $1$P passende Beispiele.
 \end{solution}}
-{\antwort{7.5}\vfill}
+{\antwort{7.5}}
 
-
-%-----------------------------------------------------------------------------
-\newpage
-\question[5]
-Ein Elektroauto verliert so an Wert, dass es in $3$ Jahren jeweils $30\%$ seines aktuellen Werts einbüsst.
-\begin{parts}
-	\part Nach wie vielen Jahren ist das Auto nur noch halb so viel wert wie beim Kauf?
-	\part Wie viel Prozent seines Werts verliert das Auto im Lauf eines Jahrzehnts ($10$ Jahre)?
-\end{parts}
-\ifthenelse{\boolean{printanswers}}
-{\begin{solution}
-		Wachstumsfaktor pro $3$ Jahre: $0.7$, also $W(t)=W_0\*0.7^{\frac{t}{3}}$ ($t$ in Jahren).\\
-		(a) $0.7^{\frac{t}{3}}=0.5\ \Rightarrow\ t=3\*\frac{\ln{0.5}}{\ln{0.7}}\approx 5.83$ Jahre.\\
-		(b) $0.7^{\frac{10}{3}}\approx 0.3046$. Das Auto verliert in $10$ Jahren rund $69.5\%$ seines Werts.\\
-		Bewertung: (a) $3$ Punkte (Modell $1$, Gleichung $1$, Lösung $1$), (b) $2$ Punkte.
-\end{solution}}
-{\antwort{20.5}\vfill}
-
-
-%-----------------------------------------------------------------------------
-\newpage
-\question[6]
-Die Ausbreitung einer invasiven Wasserpflanze in einem Baggersee lässt sich in der Anfangsphase durch eine Exponentialfunktion beschreiben. $3$ Wochen nach der Entdeckung bedeckt die Pflanze eine Fläche von $120$ m$^2$. $2$ Wochen später sind es bereits $750$ m$^2$.
-\begin{parts}
-	\part Berechne die bedeckte Fläche $8$ Wochen nach der Entdeckung.
-	\part In welcher Zeit verdoppelt sich die bedeckte Fläche?
-	\part Um wie viele Prozent wächst die bedeckte Fläche innerhalb einer Woche?
-\end{parts}
-\ifthenelse{\boolean{printanswers}}
-{\begin{solution}
-		Ansatz $A(t)=b\*a^t$ ($t$ in Wochen): $a^2=\frac{750}{120}=6.25\Rightarrow a=2.5$ und $b=\frac{120}{2.5^3}=7.68$.\\
-		(a) $A(8)=7.68\*2.5^8\approx 11'719$ m$^2$.\\
-		(b) $2.5^t=2\Rightarrow t=\frac{\ln{2}}{\ln{2.5}}\approx 0.756$ Wochen (etwa $5.3$ Tage).\\
-		(c) $a=2.5$: Die Fläche wächst pro Woche um $150\%$.\\
-		Bewertung: Funktionsgleichung $2$ Punkte, (a) $1$ Punkt, (b) $2$ Punkte, (c) $1$ Punkt.
-\end{solution}}
-{\antwort{19.5}\vfill}
-
-
-%-----------------------------------------------------------------------------
-\newpage
-\question[4]
-Als eine Stadt ihr E-Bike-Verleihsystem eröffnete, waren $1'800$ Personen registriert. Ein Jahr später waren es bereits $2'160$.
-\begin{parts}
-	\part Wie viele Personen werden am Tag des $8-$jährigen Jubiläums registriert sein, wenn wir ein lineares Wachstum annehmen?
-	\part Wie viele Personen werden am Jubiläumstag registriert sein, wenn wir ein exponentielles Wachstum annehmen?
-\end{parts}
-\ifthenelse{\boolean{printanswers}}
-{\begin{solution}
-		(a) Zunahme $360$ Personen pro Jahr: $N(8)=1'800+8\*360=4'680$ Personen.\\
-		(b) Faktor $\frac{2'160}{1'800}=1.2$ pro Jahr: $N(8)=1'800\*1.2^8\approx 7'740$ Personen.\\
-		Bewertung: je $2$ Punkte.
-\end{solution}}
-{\antwort{8}\vfill}
-
-\question[4]
-In das leere Feld ist jeweils ein Ausdruck so einzufüllen, dass insgesamt eine gültige Aussage entsteht.\\[-10pt]
-\begin{parts}
-	\part $\ds\log{a}{\gap{3}}=4\*\log{a}{u}-\log{a}{v}-3\*\log{a}{w}$\\
-	\part $\ds\log{a}{\frac{1}{\sqrt[3]{v^2}}}=\gap{3}\*\log{a}{v}$\\
-	\part $\ds\log{a}{\sqrt[4]{a^{-3}}}=\gap{3}$\\
-	\part $\ds\gap{3}=\frac{3\*\ln{y}}{\ln{2}}$\\
-\end{parts}
-\ifthenelse{\boolean{printanswers}}
-{\begin{solution}
-		(a) $\ds\frac{u^4}{v\*w^3}$ \qquad (b) $\ds-\frac{2}{3}$ \qquad (c) $\ds-\frac{3}{4}$ \qquad (d) $\log{2}{y^3}$\\
-		Bewertung: je $1$ Punkt.
-\end{solution}}
-{\antwort{4.5}\vfill}
-
-%-----------------------------------------------------------------------------
-\newpage
+% A2 = ANA1-A8 (Bloom 2)
 \noaddpoints
 \question[\totalpoints]
 \addpoints
-{\bf Bewertung:} Diese Aufgabe ist ohne Taschenrechner zu lösen.
+Begründe, ob es sich bei den Folgen um eine arithmetische, geometrische oder weder noch handelt?
 \begin{parts}
-	\part[2] Schreibe den folgenden Logarithmus in möglichst viele Summanden aus.
-	\[\log{p}{\frac{p^7\*\sqrt[3]{q^4}}{p^2\*\sqrt{q}}}\]
+	\part[1] $1, 2, 4, 8, 15,\ldots$
+	\part[1] $765, 654, 543, 432, 321,\ldots$
+	\part[1] $2, -6, 18, -54, 162, -486,\ldots$
 \end{parts}
 \ifthenelse{\boolean{printanswers}}
 {\begin{solution}
-	$\log{p}{p^7}+\frac{4}{3}\*\log{p}{q}-\log{p}{p^2}-\frac{1}{2}\*\log{p}{q}=7-2+\frac{4}{3}\*\log{p}{q}-\frac{1}{2}\*\log{p}{q}=5+\frac{5}{6}\*\log{p}{q}$
+	(a) Weder noch: Die Differenzen $1,2,4,7$ sind nicht konstant und die Quotienten $2,2,2,1.875$ auch nicht.\\
+	(b) Arithmetisch: konstante Differenz $d=-111$.\\
+	(c) Geometrisch: konstanter Quotient $q=-3$.\\
+	\textit{Bewertung:} Pro Teilaufgabe $0.5$P Entscheidung, $0.5$P Begründung (Differenzen bzw. Quotienten).
 \end{solution}}
-{\antwort{9}\vfill}
-\begin{parts}
-	\setcounter{partno}{1}\vspace{5pt}
-	\part[2] Fasse den Term zu einem Logarithmus zusammen und vereinfache so weit wie möglich. \[3\*\ln{x+1}-\ln{x-1}-2\*\ln{x+1}+2\*\ln{x-1}\]
-\end{parts}
-\ifthenelse{\boolean{printanswers}}
-{\begin{solution}
-		$\ln{x+1}+\ln{x-1}=\ln{(x+1)\*(x-1)}=\ln{x^2-1}$
-\end{solution}}
-{\antwort{9}\vfill}
+{\antwort{9.5}}
+
 
 %-----------------------------------------------------------------------------
 \newpage
+% A3 = Variante von ANA1-A4 (Bloom 3), neue Folge statt a_n=n^2
 \question[4]
-{\bf Bewertung:} Diese Aufgabe ist ohne Taschenrechner zu lösen.\\
-Löse die folgende Gleichung für eine beliebige Basis $a$ nach $x$ auf. \[\log{a}{x^2+7}-\log{a}{x-1}=\log{a}{x+3}\] {\textit{Tipp: Forme die Gleichung sinnvoll mithilfe der Logarithmusgesetzen um.}}
+Von einer Folge $(a_n)_{n\in\N}$ sind das erste Glied und die rekursive Beschreibung gegeben. Schreibe die ersten $5$ Folgenglieder auf und entwickle daraus eine explizite Darstellung für das allgemeine Glied $a_n$ der Folge. \[a_1=2,\:a_{n+1}=a_n+2n+2\]
 \ifthenelse{\boolean{printanswers}}
 {\begin{solution}
-		$\ds\log{a}{\frac{x^2+7}{x-1}}=\log{a}{x+3}\ \Rightarrow\ x^2+7=(x-1)\*(x+3)=x^2+2x-3\ \Rightarrow\ 2x=10\ \Rightarrow\ x=5$.\\
-		Probe: $x^2+7=32>0$, $x-1=4>0$, $x+3=8>0$, also ist $x=5$ zulässig. $\mathbb{L}=\{5\}$.\\
-		Bewertung: Logarithmusgesetz $1$ Punkt, Gleichung ohne Logarithmus $1$ Punkt, Lösung $1$ Punkt, Probe $1$ Punkt.
+	$a_1=2$, $a_2=6$, $a_3=12$, $a_4=20$, $a_5=30$. Es gilt $2=1\*2$, $6=2\*3$, $12=3\*4$, $20=4\*5$, $30=5\*6$, also $a_n=n\*(n+1)=n^2+n$.\\
+	(Kontrolle: $a_{n+1}=(n+1)\*(n+2)=n^2+3n+2=(n^2+n)+2n+2=a_n+2n+2$.)\\
+	\textit{Bewertung:} $2$P für $a_2$ bis $a_5$ (je $0.5$P), $2$P für $a_n=n\*(n+1)$.
 \end{solution}}
-{\antwort{21.5}\vfill}
+{\antwort{9}}
+
+% A4 = ANA1-A16 (Bloom 3)
+\question[3]
+Berechne aus den gegebenen Informationen einer geometrischen Folge die gesuchten Grössen.\\
+Gegeben: $b_1=1000$, $b_4=27$. Gesucht: $q$, $s_9$ und Index $n\in\N$, sodass $b_n\leq 0.001$.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+	$\ds q^3=\frac{b_4}{b_1}=0.027\ \Rightarrow\ q=0.3$, \quad $\ds s_9=1000\*\frac{1-0.3^9}{1-0.3}\approx1428.54$\\
+	$1000\*0.3^{n-1}\leq0.001\ \Rightarrow\ 0.3^{n-1}\leq10^{-6}\ \Rightarrow\ n-1\geq\frac{\ln{10^{-6}}}{\ln{0.3}}\approx11.47\ \Rightarrow\ n=13$\\
+	(Achtung: Division durch $\ln{0.3}<0$ dreht das Ungleichheitszeichen.)\\
+	\textit{Bewertung:} $1$P $q$, $1$P $s_9$, $1$P Index $n=13$.
+\end{solution}}
+{\antwort{9.5}}
+
+
+%-----------------------------------------------------------------------------
+\newpage
+% A5 = neue Aufgabe (Bloom 3), einfache Textaufgabe arithmetische Folge
+\noaddpoints
+\question[\totalpoints]
+\addpoints
+In einem Freilichttheater hat die vorderste Sitzreihe $18$ Plätze. Jede weitere Reihe hat $2$ Plätze mehr als die Reihe davor. Insgesamt gibt es $20$ Reihen.
+\begin{parts}
+	\part[2] Wie viele Plätze hat die letzte Reihe?
+	\part[2] Wie viele Plätze hat das Theater insgesamt?
+	\part[1] In welcher Reihe gibt es genau $40$ Plätze?
+\end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+	Arithmetische Folge mit $a_1=18$ und $d=2$, also $a_n=18+(n-1)\*2$.\\
+	(a) $a_{20}=18+19\*2=56$ Plätze\\
+	(b) $\ds s_{20}=\frac{20\*(18+56)}{2}=740$ Plätze\\
+	(c) $18+(n-1)\*2=40\ \Rightarrow\ n-1=11\ \Rightarrow\ n=12$: in der $12.$ Reihe.\\
+	\textit{Bewertung:} (a) $1$P Ansatz $a_n$, $1$P $a_{20}=56$. (b) $1$P Summenformel, $1$P $s_{20}=740$. (c) $1$P $n=12$.
+\end{solution}}
+{\antwort{21.5}}
+
+
+%-----------------------------------------------------------------------------
+\newpage
+% A6 = neue Aufgabe (Bloom 3), angelehnt an S-ANA2 Aufgabe 1.2
+\noaddpoints
+\question[\totalpoints]
+\addpoints
+Gegeben ist die Folge $\ds a_n=\frac{3n+2}{n+1}$.
+\begin{parts}
+	\part[2] Berechne die Glieder $a_1$, $a_2$, $a_{10}$ und $a_{100}$ und stelle eine Vermutung für den Grenzwert $g$ der Folge auf.
+	\part[2] Bestimme den kleinsten Index $N$, ab dem alle Folgenglieder weniger als $0.01$ von $g$ entfernt sind.
+	\part[1] Wie breit muss der Streifen $\epsilon$ gewählt werden, damit alle Folgenglieder mit Index $n>50$ innerhalb des Streifens liegen?
+\end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+	(a) $a_1=\frac{5}{2}=2.5$, $a_2=\frac{8}{3}\approx2.667$, $a_{10}=\frac{32}{11}\approx2.909$, $a_{100}=\frac{302}{101}\approx2.990$. Vermutung: $g=3$.\\
+	(b) $\ds a_n-3=\frac{3n+2-3(n+1)}{n+1}=-\frac{1}{n+1}\ \Rightarrow\ \abs{a_n-3}=\frac{1}{n+1}$.\\
+	$\ds\frac{1}{n+1}<0.01\ \Rightarrow\ n+1>100\ \Rightarrow\ n>99$: ab $N=100$ (für $n=99$ ist der Abstand genau $0.01$).\\
+	(c) Für $n>50$ ist der Abstand höchstens $\abs{a_{51}-3}=\frac{1}{52}\approx0.0192$. Der Streifen muss also $\epsilon>\frac{1}{52}\approx0.0192$ erfüllen.\\
+	\textit{Bewertung:} (a) $1$P Glieder, $1$P Vermutung $g=3$. (b) $1$P Umformung $\abs{a_n-g}$, $1$P $N=100$. (c) $1$P $\epsilon>\frac{1}{52}$.
+\end{solution}}
+{\antwort{19.5}}
+
+
+%-----------------------------------------------------------------------------
+\newpage
+% A7 = ANA2-A4 (Bloom 5)
+\noaddpoints
+\question[\totalpoints]
+\addpoints
+Im Folgenden sind drei Behauptungen zu Grenzwerten von Folgen notiert. Nimm zu jeder Aussage Stellung und erläutere, ob sie recht haben oder nicht. Begründe deine Antwort.
+\begin{parts}
+	\part[2] Manuel behauptet: \flqq Die Folge $\displaystyle a_n=\frac{6\*(-1)^n}{10}$ konvergiert und hat genau zwei Grenzwerte, nämlich $0.6$ und $-0.6$.\frqq
+\end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+		(a) Manuel hat nicht recht. Die Folge springt zwischen $-0.6$ und $0.6$ hin und her und ist daher divergent; ein Grenzwert ist eindeutig, zwei Grenzwerte sind nicht möglich.
+\end{solution}}
+{\antwort{5.5}}
+\begin{parts}\setcounter{partno}{1}
+	\part[2] Daniela behauptet: \flqq Die Folge $\displaystyle a_n=\frac{\sqrt{3}}{4}$ ist weder konvergent noch divergent.\frqq
+\end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+		(b) Daniela hat nicht recht. Die Folge ist konstant und konvergiert gegen $\frac{\sqrt{3}}{4}$. Jede Folge ist entweder konvergent oder divergent.
+\end{solution}}
+{\antwort{5.5}}
+\begin{parts}\setcounter{partno}{2}
+	\part[3] Franziska behauptet: \flqq Falls eine Folge gegen den Grenzwert\newline $a\in\R$ konvergiert, dann konvergiert auch die zugehörige Reihe.\frqq
+\end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+	(c) Franziska hat nicht recht. Gegenbeispiel: $a_n=1$ konvergiert gegen $1$, die Reihe $s_n=n$ divergiert. Die Reihe kann höchstens dann konvergieren, wenn $a=0$ ist.\\
+	\textit{Bewertung:} (a) und (b) je $1$P Entscheidung, $1$P Begründung. (c) $1$P Entscheidung, $2$P Gegenbeispiel mit Begründung.
+\end{solution}}
+{\antwort{6}}
+
+
+%-----------------------------------------------------------------------------
+\newpage
+{\bf Reserve:}
+\antwort{24.5}
 
 \end{questions}
 \end{document}

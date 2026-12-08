@@ -5,11 +5,11 @@
 \input{../Header/headerExam.sty}
 %\printanswers % Auskommentieren aufheben, um die Lösungen anzuzeigen
 %=========================================================
-\newcommand{\theme}{Wachstum, Zerfall und Logarithmus}
+\newcommand{\theme}{Folgen, Reihen und Grenzwerte}
 \newcommand{\teacher}{Jonas Guler}
 \newcommand{\class}{3Na}
-\renewcommand{\date}{07.11.26}
-\graphicspath{{Algebra/data-algebra},{Geometrie/data-geometrie},{Analysis/data-analysis}} % Setzt den Pfad zu den Bilder fest
+\renewcommand{\date}{11.12.26}
+\graphicspath{{Algebra/data-algebra/},{Geometrie/data-geometrie/},{Analysis/data-analysis/}} % Setzt den Pfad zu den Bildern fest
 %=========================================================
 \begin{document}
 \fontsize{14}{14}\selectfont
@@ -43,8 +43,9 @@
 \vspace{9cm}
 \begin{center}
 	\ifthenelse{\boolean{printanswers}}
-	{\bf\Huge{Lösung}}
-	{\Huge{Repetitionsprüfung}}
+	{\bf\Huge{Musterlösung}}
+	{%\Huge{Repetirionsprüfung}
+	}
 \end{center}
 
 \newpage
@@ -52,207 +53,156 @@
 %=========================================================
 %---------------------TESTFRAGEN
 %=========================================================
-\noaddpoints
-\question[\totalpoints]
-\addpoints
-Beantworte für die beiden Funktionen $f:y=a\*x$ und $g:y=a^x$ die folgenden Fragen: Wie verändert sich der Funktionswert, ...
-\begin{parts}
-	\part[2] ... wenn man den $x-$Wert um 2 verringert?
-	\part[2] ... wenn man den $x-$Wert verdoppelt?
-\end{parts}
+% A1 = ANA2-A3 (Bloom 2)
+\question[2]
+Entscheide in der Tabelle unten, ob die Aussagen wahr oder falsch sind. Die Antworten müssen nicht begründet werden.\newline
+\begin{small}
+	Bewertung: Für $0-2$ korrekte Antworten gibt es keine Punkte; $3$ korrekte Antworten einen Punkt und falls alle Antworten korrekt sind, gibt es $2$ Punkte.
+\end{small}
 \ifthenelse{\boolean{printanswers}}
 {\begin{solution}
-		(a) $f(x-2)=a\*x-2a$: Der Funktionswert von $f$ wird um $2a$ kleiner. $g(x-2)=\frac{a^x}{a^2}$: Der Funktionswert von $g$ wird durch $a^2$ dividiert.\\
-		(b) $f(2x)=2\*a\*x$: Der Funktionswert von $f$ wird verdoppelt. $g(2x)=a^{2x}=\left(a^x\right)^2$: Der Funktionswert von $g$ wird quadriert.\\
-		Bewertung: je $1$ Punkt pro Funktion und Teilaufgabe.
-\end{solution}}
-{\antwort{8.5}\vfill}
-
-\question[3]
-Im folgenden sind drei Wertetabellen gegeben. Entscheide für jede Wertetabelle, ob es sich um eine Exponentialfunktion handelt. Wenn ja, gib die Funktionsgleichung an.
-\begin{parcols}[3]
-	\part \
-	\begin{table}[H]
-		\begin{tabular}{|c|c|c|c|c|}\hline
-			$x$ & 1 & 2 & 3 & 4 \\\hline
-			$f(x)$ & $\frac{1}{2}$ & 2 & 8 & 32 \\\hline
+	\begin{normalsize}
+		\begin{tabular}{|p{12cm}|c|c|}\hline
+			& wahr & falsch \\\hline
+			Konstante Folgen wie beispielsweise $a_n=3$ sind konvergent. & X & \\\hline
+			Eine arithmetische Reihe mit negativer Differenz $d$ divergiert nicht. & & X \\\hline
+			Alle geometrischen Reihen konvergieren zum Grenzwert $\displaystyle s=\frac{a_1}{1-q}$. & & X \\\hline
+			Falls eine Folge konvergiert, so konvergiert auch die zugehörige Reihe. & & X \\\hline
 		\end{tabular}
-	\end{table}
-	\part \
-	\begin{table}[H]
-		\begin{tabular}{|c|c|c|c|c|}\hline
-			$x$ & 1 & 2 & 3 & 4 \\\hline
-			$f(x)$ & 12 & 6 & 4 & 3 \\\hline
-		\end{tabular}
-	\end{table}
-	\part\
-	\begin{table}[H]
-		\begin{tabular}{|c|c|c|c|c|}\hline
-			$x$ & 1 & 2 & 3 & 4 \\\hline
-			$f(x)$ & 54 & 18 & 6 & 2 \\\hline
-		\end{tabular}
-	\end{table}
-\end{parcols}
-\ifthenelse{\boolean{printanswers}}
-{\begin{solution}
-		(a) Exponentiell, konstanter Faktor $4$: $f(x)=\frac{1}{8}\*4^x$.\\
-		(b) Nicht exponentiell: Die Quotienten $\frac{1}{2},\ \frac{2}{3},\ \frac{3}{4}$ sind nicht konstant (es ist $f(x)=\frac{12}{x}$).\\
-		(c) Exponentiell, konstanter Faktor $\frac{1}{3}$: $f(x)=162\*\left(\frac{1}{3}\right)^x$.\\
-		Bewertung: je $1$ Punkt.
-		\end{solution}}
-{\antwort{7.5}\vfill}
-
-
-%-----------------------------------------------------------------------------
-\newpage
-\question[5]
-Die Lichtintensität im Meerwasser nimmt pro $4$ m Wassertiefe jeweils um $15\%$ ab.
-\begin{parts}
-	\part In welcher Tiefe ist sie nur noch halb so gross wie an der Oberfläche?
-	\part Wie viel Prozent des Lichts werden auf den ersten $50$ m absorbiert?
-\end{parts}
-\ifthenelse{\boolean{printanswers}}
-{\begin{solution}
-		Faktor pro $4$ m: $0.85$, also $I(h)=I_0\*0.85^{\frac{h}{4}}$ ($h$ in Metern).\\
-		(a) $0.85^{\frac{h}{4}}=0.5\ \Rightarrow\ h=4\*\frac{\ln{0.5}}{\ln{0.85}}\approx 17.06$ m.\\
-		(b) $0.85^{\frac{50}{4}}\approx 0.1311$. Auf den ersten $50$ m werden rund $86.9\%$ des Lichts absorbiert.\\
-		Bewertung: (a) $3$ Punkte (Modell $1$, Gleichung $1$, Lösung $1$), (b) $2$ Punkte.
+	\end{normalsize}
 \end{solution}}
-{\antwort{21.5}\vfill}
-
-
-%-----------------------------------------------------------------------------
-\newpage
-\question[6]
-Die Vermehrung von Hefezellen in einer Nährlösung lässt sich durch eine Exponentialfunktion beschreiben. In $1$ ml werden $4$ Stunden nach dem Ansetzen $5'000$ Hefezellen gezählt. $3$ Stunden später sind es bereits $135'000$.
-\begin{parts}
-	\part Berechne die Anzahl der Hefezellen $10$ Stunden nach dem Ansetzen.
-	\part In welcher Zeit vervierfacht sich die Anzahl der Hefezellen?
-	\part Um wie viele Prozent wächst die Anzahl der Hefezellen innerhalb einer Stunde?
-\end{parts}
-\ifthenelse{\boolean{printanswers}}
-{\begin{solution}
-		Ansatz $N(t)=b\*a^t$ ($t$ in Stunden): $a^3=\frac{135'000}{5'000}=27\Rightarrow a=3$ und $b=\frac{5'000}{3^4}\approx 61.73$.\\
-		(a) $N(10)=5'000\*3^6=3'645'000$ Hefezellen.\\
-		(b) $3^t=4\Rightarrow t=\frac{\ln{4}}{\ln{3}}\approx 1.26$ Stunden (etwa $76$ Minuten).\\
-		(c) $a=3$: Die Anzahl wächst pro Stunde um $200\%$.\\
-		Bewertung: Funktionsgleichung $2$ Punkte, (a) $1$ Punkt, (b) $2$ Punkte, (c) $1$ Punkt.
-\end{solution}}
-{\antwort{19.5}\vfill}
-
-%-----------------------------------------------------------------------------
-\newpage
-\question[4]
-Bei seiner Gründung hatte ein Fussballverein $64$ Mitglieder. Ein Jahr später waren es bereits $80$.
-\begin{parts}
-	\part Wie viele Mitglieder wird der Verein am Tag des $10-$jährigen Jubiläums haben, wenn wir ein lineares Wachstum annehmen?
-	\part Wie viele Mitglieder werden es an diesem Tag sein, wenn wir ein exponentielles Wachstum annehmen?
-\end{parts}
-\ifthenelse{\boolean{printanswers}}
-{\begin{solution}
-		(a) Zunahme $16$ Mitglieder pro Jahr: $M(10)=64+10\*16=224$ Mitglieder.\\
-		(b) Faktor $\frac{80}{64}=1.25$ pro Jahr: $M(10)=64\*1.25^{10}\approx 596$ Mitglieder.\\
-		Bewertung: je $2$ Punkte.
-\end{solution}}
-{\antwort{8}\vfill}
-
-\question[4]
-In das leere Feld ist jeweils ein Ausdruck so einzufüllen, dass insgesamt eine gültige Aussage entsteht.\\[-10pt]
-\begin{parts}
-	\part $\ds\log{a}{\gap{3}}=3\*\log{a}{p}+2\*\log{a}{q}-5\*\log{a}{r}$\\
-	\part $\ds\log{a}{q^2\*\sqrt[3]{q}}=\gap{3}\*\log{a}{q}$\\
-	\part $\ds\log{a}{\frac{1}{\sqrt[5]{a^2}}}=\gap{3}$\\
-	\part $\ds\gap{3}=\frac{2\*\ln{x}}{\ln{9}}$\\
-\end{parts}
-\ifthenelse{\boolean{printanswers}}
-{\begin{solution}
-		(a) $\ds\frac{p^3\*q^2}{r^5}$ \qquad (b) $\ds\frac{7}{3}$ \qquad (c) $\ds-\frac{2}{5}$ \qquad (d) $\log{9}{x^2}$ $\left(=\log{3}{x}\right)$\\
-		Bewertung: je $1$ Punkt.
-\end{solution}}
-{\antwort{4.5}\vfill}
-
-
-%-----------------------------------------------------------------------------
-\newpage
-\noaddpoints
-\question[\totalpoints]
-\addpoints
-{\bf Bewertung:} Diese Aufgabe ist ohne Taschenrechner zu lösen.
-\begin{parts}
-	\part[2] Schreibe den folgenden Logarithmus in möglichst viele Summanden aus.
-	\[\log{s}{\frac{s^3\sqrt{s\*\sqrt[3]{t^2}}}{s^2\*\sqrt[4]{t}}}\]
-\end{parts}
-\ifthenelse{\boolean{printanswers}}
-{\begin{solution}
-		$3+\frac{1}{2}\*\left(1+\frac{2}{3}\*\log{s}{t}\right)-2-\frac{1}{4}\*\log{s}{t}=\frac{3}{2}+\frac{1}{3}\*\log{s}{t}-\frac{1}{4}\*\log{s}{t}=\frac{3}{2}+\frac{1}{12}\*\log{s}{t}$
-\end{solution}}
-{\antwort{9}\vfill}
-\begin{parts}
-	\setcounter{partno}{1}\vspace{5pt}
-	\part[2] Fasse den Term zu einem Logarithmus zusammen und vereinfache so weit wie möglich. \[4\*\ln{x-3}-\frac{2}{3}\*\ln{x+3}-3\*\ln{x-3}-\frac{1}{3}\*\ln{x+3}\]
-\end{parts}
-\ifthenelse{\boolean{printanswers}}
-{\begin{solution}
-		$\ln{x-3}-\ln{x+3}=\ln{\frac{x-3}{x+3}}$
-\end{solution}}
-{\antwort{9}\vfill}
-
-
-%-----------------------------------------------------------------------------
-\newpage
-\noaddpoints
-\question[\totalpoints]
-\addpoints
-\begin{minipage}{0.6\linewidth}
-	\begin{parts}
-		\part[2] Gezeichnet sind drei Graphen von Funktionen der Form $y=\log{b}{x}$. Gib an welcher zur Funktion mit der kleinsten und welcher zur Funktion mit der grössten Basis $b$ gehört.
-		\part[1] Gib die Basis der Funktion des Graphen $\textcolor{blue}{A}$ an.
-	\end{parts}
-\end{minipage}
-\hfill
-\begin{minipage}{0.375\linewidth}
+{\begingroup
+\renewcommand{\arraystretch}{1.5}
+\begin{table}[h]
 	\centering
-	\begin{tikzpicture}[cross/.style={draw, cross out, minimum size=2*(#1-1pt), inner sep=0pt, outer sep=0pt}, x=10mm, y=10mm, >=latex,   %Voreinstellung für Pfeilspitzen
-		font= \footnotesize, scale=0.75]
-		%Raster zeichnen
-		\draw [color=gray!50]  [step=10mm] (-.3,-2.6) grid (6.5,3.2);
-		% Achsen zeichnen
-		\draw[->,thick] (-.5,0) -- (6.8,0) node[right, below] {\normalsize $x$};
-		\draw[->,thick] (0,-2.8) -- (0,3.5) node[above, left] {\normalsize $y$};
-		% Achsen beschriften
-		\foreach \x in {1,2,...,6} \draw (\x,-.1) -- (\x,.1) node[below=4pt] {$\x$};
-		\foreach \y in {-2,-1,1,2,3} \draw (-.1,\y) -- (.1,\y) node[left=4pt] {$\y$};
-		% Besserer Ursprung
-		\draw[color=black] (0pt,-7pt) node[left] {$0$};
-		%Funktionen zeichnen:
-		\clip(-.3,-2.6) rectangle (6.8,3.2); %Bildbereich
-		\draw[plotblue, thick, domain=0.01:6.5, samples=100] plot (\x,{-ln(\x)/ln(3)}) node[above] {$A$};
-		\draw[myred, thick, domain=0.01:6.5, samples=100] plot (\x,{ln(\x)/ln(4)}) node[below] {$B$};
-		\draw[forestgreen, thick, domain=0.01:6.5, samples=100] plot (\x,{ln(\x)/ln(1.5)});
-		\node[forestgreen] at (3.6,2.8) {$C$};
-	\end{tikzpicture}
-\end{minipage}
+	\begin{tabular}{|p{12cm}|c|c|}\hline
+		& wahr & falsch \\\hline
+		Konstante Folgen wie beispielsweise $a_n=3$ sind konvergent. & & \\\hline
+		Eine arithmetische Reihe mit negativer Differenz $d$ divergiert nicht. & & \\\hline
+		Alle geometrischen Reihen konvergieren zum Grenzwert $\displaystyle s=\frac{a_1}{1-q}$. & & \\\hline
+		Falls eine Folge konvergiert, so konvergiert auch die zugehörige Reihe. & & \\\hline
+	\end{tabular}
+\end{table}
+\endgroup
+\antwort{2.5}}
+
+% A2 = ANA1-A3 (a: Bloom 2, b: Bloom 3)
+\question[4]
+Von einer Folge $(a_n)$ sind das erste Glied und die rekursive Beschreibung gegeben. Schreibe die ersten $5$ Folgenglieder auf und entwickle daraus eine explizite Darstellung für das allgemeine Glied $a_n$ der Folge. \[a_1=1,\:a_{n+1}=a_n+\frac{1}{2^n}\]
 \ifthenelse{\boolean{printanswers}}
 {\begin{solution}
-		(a) Kleinste Basis: Graph $A$ (fallend, also $b<1$). Grösste Basis: Graph $B$ (steigt am langsamsten).\\
-		(b) Graph $A$ verläuft durch $(3\,|\,-1)$: $b^{-1}=3\Rightarrow b=\frac{1}{3}$.\\
-		(Zur Kontrolle: $B$ hat die Basis $4$, $C$ die Basis $1.5$.)
+	$a_1=1$, $a_2=\frac{3}{2}$, $a_3=\frac{7}{4}$, $a_4=\frac{15}{8}$, $a_5=\frac{31}{16}$. Der Abstand zu $2$ halbiert sich jeweils: $\ds a_n=2-\frac{1}{2^{n-1}}=2-2^{1-n}$.\\
+	\textit{Bewertung:} $2$P für $a_2$ bis $a_5$ (je $0.5$P), $2$P für die explizite Darstellung.
 \end{solution}}
-{\antwort{6}\vfill}
+{\antwort{10.5}}
+
+
+%-----------------------------------------------------------------------------
+\newpage
+% A3 = ANA1-A14 (Bloom 3)
+\question[4]
+Berechne aus den gegebenen Informationen einer arithmetischen Folge die gesuchten Grössen.\\
+Gegeben: $a_3=22$, $a_{7}=-2$. Gesucht: $a_1$, $s_{24}$ und der Index $n\in\N$, sodass $a_n=-80$.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+	$a_7-a_3=4d=-24\ \Rightarrow\ d=-6$, \quad $a_1=a_3-2d=34$\\
+	$\ds s_{24}=\frac{24}{2}\*\left(2\*34+23\*(-6)\right)=12\*(-70)=-840$\\
+	$a_n=34+(n-1)\*(-6)=-80\ \Rightarrow\ n-1=19\ \Rightarrow\ n=20$\\
+	\textit{Bewertung:} $1$P $d$, $1$P $a_1$, $1$P $s_{24}$, $1$P $n=20$.
+\end{solution}}
+{\antwort{9}}
+
+% A4 = neue Aufgabe (Bloom 3), analog zu A3 (ANA1-A14) für eine geometrische Folge
+\question[4]
+Berechne aus den gegebenen Informationen einer geometrischen Folge die gesuchten Grössen.\\
+Gegeben: $a_3=48$, $a_6=6$. Gesucht: $a_1$, $s_8$ und der Index $n\in\N$, sodass $a_n=0.375$.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+	$\ds q^3=\frac{a_6}{a_3}=\frac{6}{48}=\frac{1}{8}\ \Rightarrow\ q=\frac{1}{2}$, \quad $\ds a_1=\frac{a_3}{q^2}=\frac{48}{\frac{1}{4}}=192$\\
+	$\ds s_8=192\*\frac{1-\left(\frac{1}{2}\right)^8}{1-\frac{1}{2}}=384\*\left(1-\frac{1}{256}\right)=382.5$\\
+	$\ds 192\*\left(\frac{1}{2}\right)^{n-1}=0.375\ \Rightarrow\ \left(\frac{1}{2}\right)^{n-1}=\frac{1}{512}=\left(\frac{1}{2}\right)^9\ \Rightarrow\ n-1=9\ \Rightarrow\ n=10$\\
+	\textit{Bewertung:} $1$P $q$, $1$P $a_1$, $1$P $s_8$, $1$P $n=10$.
+\end{solution}}
+{\antwort{9.5}}
+
+
+%-----------------------------------------------------------------------------
+\newpage
+% A5 = ANA1-A25 (Sierpinski-Teppich, Bloom 3)
+\noaddpoints
+\question[\totalpoints]
+\addpoints
+In der unten abgebildeten Figurenfolge wird von Figur zu Figur einen Teil der Fläche herausgeschnitten. Das ursprüngliche Quadrat hat Seitenlänge $1$m.
+\begin{figure}[h]
+	\centering\includegraphics[scale=0.5]{FR_sirpinskiQuadrate.png}
+\end{figure}
 \begin{parts}
-	\setcounter{partno}{2}\vspace{5pt}
-	\part[4] Löse die folgende Gleichung für eine beliebige Basis $a$ ohne Verwendung des Taschenrechners nach $x$ auf. \[\frac{\log{a}{x+12}}{\log{a}{x}}=2\]
-	\begin{small}
-		{\bf Bewertung:} Lösungen ohne Lösungsweg ergeben keine Punkte.
-	\end{small}
+	\part[3] Beschreibe die Fläche, die von Figur zu Figur jeweils weggenommen wurde.
+	\part[3] Wie gross ist die übriggebliebene Fläche, wenn der Prozess unendlich fortgeführt wird.
 \end{parts}
 \ifthenelse{\boolean{printanswers}}
 {\begin{solution}
-		$\log{a}{x+12}=2\*\log{a}{x}=\log{a}{x^2}\ \Rightarrow\ x^2=x+12\ \Rightarrow\ x^2-x-12=(x-4)\*(x+3)=0$.\\
-		$x=-3$ fällt weg, da $\log{a}{-3}$ nicht definiert ist. $x=4$: $\log{a}{16}=2\*\log{a}{4}\ \checkmark$, und $\log{a}{4}\neq 0$. $\mathbb{L}=\{4\}$.\\
-		Bewertung: Umformung $1$ Punkt, quadratische Gleichung $1$ Punkt, Lösungen $1$ Punkt, Ausschluss von $x=-3$ $1$ Punkt.
+	(a) Figur 1: $1$ Quadrat mit Seite $\frac{1}{3}$, also $\frac{1}{9}$m$^2$. Figur 2: zusätzlich $8$ Quadrate mit Seite $\frac{1}{9}$, also $\frac{8}{81}$m$^2$. Allgemein wird in Schritt $n$ die Fläche $\ds a_n=\frac{8^{n-1}}{9^n}=\frac{1}{9}\*\left(\frac{8}{9}\right)^{n-1}$ weggenommen (geometrische Folge mit $q=\frac{8}{9}$).\\
+	(b) $\ds s=\frac{\frac{1}{9}}{1-\frac{8}{9}}=1$: Es wird insgesamt die ganze Fläche weggenommen, übrig bleibt $1-1=0$m$^2$.\\
+	\textit{Bewertung:} (a) $1$P Anzahl Quadrate, $1$P Seitenlänge/Fläche, $1$P allgemeine Beschreibung $a_n$. (b) $1$P Grenzwertformel, $1$P $s=1$, $1$P Restfläche $0$.
 \end{solution}}
-{\antwort{9}\vfill}
+{\antwort{17.5}}
 
- \end{questions}
+
+%-----------------------------------------------------------------------------
+\newpage
+% A6 = ANA2-A6 (Bloom 3)
+\noaddpoints
+\question[\totalpoints]
+\addpoints
+\begin{parts}
+	\part[4] Berechne den folgenden Grenzwert ohne Verwendung des Taschenrechners: \[\lim_{n\to\infty}\frac{3n^5-6n^3+2}{n^5+3n^2-1}=\]
+	\part[2] Ab welchem Index $N\in\N$ ist der Abstand zum Grenzwert kleiner $0.001$.
+\end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+	(a) Zähler und Nenner durch $n^5$ dividieren:
+	\[\lim_{n\to\infty}\frac{3n^5-6n^3+2}{n^5+3n^2-1}=\lim_{n\to\infty}\frac{3-\frac{6}{n^2}+\frac{2}{n^5}}{1+\frac{3}{n^3}-\frac{1}{n^5}}=\frac{3-0+0}{1+0-0}=3\]
+	(b) Gesucht ist $N$ mit $\abs{a_n-3}<0.001$ für alle $n\geq N$: \[\abs{a_n-3}=\frac{6n^3+9n^2-5}{n^5+3n^2-1}<0.001\]
+	Mit dem Taschenrechner (Tabelle/solve):\\ $\abs{a_{78}-3}\approx0.00101$, $\abs{a_{79}-3}\approx0.00098$, also ab $N=79$.\\
+	\textit{Bewertung:} (a) $1$P Division durch $n^5$, $1$P Grenzwertsätze/Nullfolgen, $2$P Grenzwert $3$. (b) $1$P Ansatz $\abs{a_n-3}<0.001$, $1$P $N=79$.
+\end{solution}}
+{\antwort{20.5}}
+
+
+%-----------------------------------------------------------------------------
+\newpage
+% A7 = Variante von ANA2-A5 (Bloom 4): Folge statt Funktion, Teile b) und c) neu
+\noaddpoints
+\question[\totalpoints]
+\addpoints
+Gegeben ist die Folge $\ds a_n=\frac{a\*n^m-4n^3-1}{2n^4-11n^2+5}$ mit $a\in\R$, $a\neq 0$, und $m\in\N$.
+\begin{parts}
+	\part[2] Wie müssen der Parameter $a$ und der Exponent $m$ gewählt werden, damit $\ds\lim_{n\to\infty}a_n=3$ gilt?
+	\part[1] Nun sei $a=2$. Für welche Exponenten $m$ gilt $\ds\lim_{n\to\infty}a_n=0$?
+\end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+	(a) Damit der Grenzwert endlich und ungleich $0$ ist, müssen Zähler- und Nennergrad gleich sein: $m=4$. Dann ist der Grenzwert der Quotient der Leitkoeffizienten: $\frac{a}{2}=3\ \Rightarrow\ a=6$.\\
+	(b) Der Zählergrad muss kleiner als der Nennergrad $4$ sein: $m\in\{1,2,3\}$. (Für $m=3$ ist der Zähler $2n^3-4n^3-1=-2n^3-1$, also vom Grad $3$.)\\
+	\textit{Bewertung:} (a) $1$P $m=4$, $1$P $a=6$. (b) $1$P $m\in\{1,2,3\}$.
+\end{solution}}
+{\antwort{21.5}}
+
+
+%-----------------------------------------------------------------------------
+\newpage
+% A8 = ANA1-A20 (Bloom 4)
+\question[4]
+Die Summe der ersten $n$ Glieder einer geometrischen Folge mit Quotient $q=2$ beträgt $315$. Lässt man das erste und letzte Glied weg, so beträgt die Summe der restlichen Glieder noch $150$. Bestimme $n$ und die Glieder der Folge.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+	$s_n=a_1\*(2^n-1)=315$ und $s_n-a_1-a_n=315-a_1-a_1\*2^{n-1}=150\ \Rightarrow\ a_1\*(1+2^{n-1})=165$\\
+	Mit $x=2^{n-1}$: $a_1\*(2x-1)=315$ und $a_1\*(1+x)=165\ \Rightarrow\ 315\*(1+x)=165\*(2x-1)\ \Rightarrow\ x=32$\\
+	$\Rightarrow\ n=6$, $a_1=\frac{165}{33}=5$. Die Glieder sind $5,10,20,40,80,160$ (Kontrolle: $10+20+40+80=150$).\\
+	\textit{Bewertung:} $1$P Gleichung für $s_n$, $1$P Gleichung ohne erstes und letztes Glied, $1$P $n=6$, $1$P Glieder.
+\end{solution}}
+{\antwort{22.5}}
+
+\end{questions}
 \end{document}
