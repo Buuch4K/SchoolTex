@@ -3,13 +3,13 @@
 \input{../Header/styleExam.sty}
 \input{../Header/mathexpressions.sty}
 \input{../Header/headerExam.sty}
-\graphicspath{{Algebra/data-algebra},{Geometrie/data-geometrie},{Analysis/data-analysis}} % Setzt den Pfad zu den Bilder fest
-\printanswers % Auskommentieren aufheben, um die Lösungen anzuzeigen
+%\printanswers % Auskommentieren aufheben, um die Lösungen anzuzeigen
 %=========================================================
-\newcommand{\theme}{Terme und Termumformungen}
+\newcommand{\theme}{Einführung Geometrie und Pythagoras}
 \newcommand{\teacher}{Jonas Guler}
 \newcommand{\class}{1Wa}
-\renewcommand{\date}{05.11.26}
+\renewcommand{\date}{11.12.26}
+\graphicspath{{Algebra/data-algebra/},{Geometrie/data-geometrie/},{Analysis/data-analysis/}} % Setzt den Pfad zu den Bildern fest
 %=========================================================
 \begin{document}
 \fontsize{14}{14}\selectfont
@@ -40,7 +40,7 @@
 \end{center}
 \rule[1ex]{\textwidth}{1pt}
 
-\vspace{10cm}
+\vspace{9cm}
 \begin{center}
 	\ifthenelse{\boolean{printanswers}}
 	{\bf\Huge{Musterlösung}}
@@ -53,222 +53,162 @@
 %=========================================================
 %---------------------TESTFRAGEN
 %=========================================================
+% A1 = neue Aufgabe (Bloom 1-2): Begriffe und Sätze aus S-GEO1 und S-GEO2
 \question[2]
-Entscheide, welche der folgenden Ausdrücke Terme sind. Begründe deine Antwort jeweils kurz.
-\ifthenelse{\boolean{printanswers}}
-{\begin{solution}
-	\begin{enumerate}[label=(\alph*)]
-		\item $3x^2-\frac{y}{2}$, Term
-		\item $4(a+b)=4a+4b$, Kein Term, enthält das Relationszeichen $=$.
-		\item $\sqrt{7}\nin\Q$, Kein Term, enthält das Relationszeichen $\nin$.
-		\item $(2x-)\*5$, Kein Term, keine sinnvolle Aneinanderreihung (der Subtrahend fehlt).
-	\end{enumerate}
-	Bewertung: je $\frac{1}{2}$ Punkt.
-\end{solution}}
-{\begin{parcols}[2]
-	\part $3x^2-\frac{y}{2}$
-	\part $4(a+b)=4a+4b$
-	\part $\sqrt{7}\nin\Q$
-	\part $(2x-)\*5$
-\end{parcols}
-\antwort{5.5}}
-
-
-\noaddpoints
-\question[\totalpoints] %BinomischeFormeln
-\addpoints
-Fülle die folgenden Lücken aus.
-\ifthenelse{\boolean{printanswers}}
-{\begin{solution}
-	\addpoints % Punkte der Teilaufgaben auch in der Lösung zählen
-	\begin{parts}
-		\part[1] $(8w^3\mathcolor{plotblue}{+13a^3b})^2=\mathcolor{plotblue}{64w^6}+208a^3bw^3+169a^6b^2$
-		\part[1] $(\mathcolor{plotblue}{12x}-9y^2z)(\mathcolor{plotblue}{12x}+9y^2z) = 144x^2 \mathcolor{plotblue}{-81y^4z^2}$
-	\end{parts}
-\end{solution}}
-{\begin{parts}
-	\part[1] $(8w^3 \:\gap{1.5})^2=\gap{1.5}+208a^3bw^3+169a^6b^2$\\[5pt]
-	\part[1] $(\gap{1.5}-9y^2z)(\gap{1.5}+9y^2z) = 144x^2 \:\gap{1.5}$
-\end{parts}
-\antwort{3.5}}
-
-\question[2]
-Entscheide, ob die Aussagen in der Tabelle unten wahr oder falsch sind. Die Antworten müssen nicht begründet werden.\newline
+Entscheide in der Tabelle unten, ob die Aussagen wahr oder falsch sind. Die Antworten müssen nicht begründet werden.\\
 \begin{small}
-	Bewertung: Für $0-2$ richtige Antworten gibt es keine Punkte, $3$ richtige Antworten geben $1$ Punkt und falls alle Antworten richtig sind $2$ Punkte.
+	Bewertung: Für $0-2$ korrekte Antworten gibt es keine Punkte; $3$ korrekte Antworten einen Punkt und falls alle Antworten korrekt sind, gibt es $2$ Punkte.
 \end{small}
 \ifthenelse{\boolean{printanswers}}
 {\begin{solution}
-	\begingroup
-	\renewcommand{\arraystretch}{1.5}
-	\begin{table}[H]
-		\centering
+	\begin{normalsize}
 		\begin{tabular}{|p{12cm}|c|c|}\hline
-			& wahr & falsch\\\hline
-			Die Division durch eine Zahl entspricht der Multiplikation mit ihrem Kehrwert. & X & \\\hline
-			Die Zahl $0$ besitzt keine Gegenzahl. & X & \\\hline
-			Für alle $a,b\in\R$ gilt $(a+b)^2=a^2+b^2$. & & X \\\hline
-			Der Term $2x-5x^2$ ist ein Binom. & X & \\\hline
+			& wahr & falsch \\\hline
+			Der Schnittpunkt der drei Winkelhalbierenden eines Dreiecks ist der Mittelpunkt des Umkreises. & & X \\\hline
+			Der Schwerpunkt $S$ teilt jede Seitenhalbierende im Verhältnis $2:1$. & X & \\\hline
+			Stufenwinkel an zwei parallelen Geraden sind gleich gross. & X & \\\hline
+			Im rechtwinkligen Dreieck mit $\gamma=90^\circ$ gilt der Kathetensatz $a^2=c\*q$. & & X \\\hline
 		\end{tabular}
-	\end{table}
-	\endgroup
+	\end{normalsize}
 \end{solution}}
 {\begingroup
 \renewcommand{\arraystretch}{1.5}
 \begin{table}[H]
 	\centering
 	\begin{tabular}{|p{12cm}|c|c|}\hline
-		& wahr & falsch\\\hline
-		Die Division durch eine Zahl entspricht der Multiplikation mit ihrem Kehrwert. & & \\\hline
-		Die Zahl $0$ besitzt keine Gegenzahl. & & \\\hline
-		Für alle $a,b\in\R$ gilt $(a+b)^2=a^2+b^2$. & & \\\hline
-		Der Term $2x-5x^2$ ist ein Binom. & & \\\hline
+		& wahr & falsch \\\hline
+		Der Schnittpunkt der drei Winkelhalbierenden eines Dreiecks ist der Mittelpunkt des Umkreises. & & \\\hline
+		Der Schwerpunkt $S$ teilt jede Seitenhalbierende im Verhältnis $2:1$. & & \\\hline
+		Stufenwinkel an zwei parallelen Geraden sind gleich gross. & & \\\hline
+		Im rechtwinkligen Dreieck mit $\gamma=90^\circ$ gilt der Kathetensatz $a^2=c\*q$. & & \\\hline
 	\end{tabular}
 \end{table}
-\endgroup}
+\endgroup
+\antwort{2.5}}
 
-
-%---------------------------------------------------------
-\newpage
+% A2 = GEO1-A2 (a) und (c) (Bloom 2), in (a) Aussenwinkelsumme ersetzt (nicht behandelt)
 \noaddpoints
 \question[\totalpoints]
 \addpoints
-Gegeben sind die drei Terme
+\begin{parts}
+	\part[4] Von einem Vieleck weiss man, dass die Innenwinkelsumme $900^\circ$ hat. Wie viele Ecken hat dieses Vieleck? Wie gross ist ein Innenwinkel, falls  alle Innenwinkel des Vielecks gleich gross sind?
+	\part[2] In einem Dreieck mit $\beta=\gamma$ gilt $\alpha+\gamma=140^\circ$. Wie gross ist der Winkel $\alpha$?
+\end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+	\begin{enumerate}[label=(\alph*)]
+		\item  Innenwinkelsumme im $n$-Eck: $(n-2)\*180^\circ=900^\circ\ \Rightarrow\ n-2=5\ \Rightarrow\ n=7$. Das Vieleck hat $7$ Ecken. Sind alle Innenwinkel gleich gross, misst jeder $\frac{900^\circ}{7}\approx128.57^\circ$.
+		\item Aus $\alpha+\beta+\gamma=180^\circ$ und $\alpha+\gamma=140^\circ$ folgt $\beta=40^\circ$, also $\gamma=\beta=40^\circ$ und $\alpha=140^\circ-40^\circ=100^\circ$.\\
+	\end{enumerate}
+	\textit{Bewertung:}
+	(a) $1$P Ansatz $(n-2)\*180^\circ$, $1$P $n=7$, $1$P Ansatz $\frac{900^\circ}{7}$, $1$P Innenwinkel $\approx128.57^\circ$. (b) $1$P $\beta=\gamma=40^\circ$, $1$P $\alpha=100^\circ$.
+\end{solution}}
+{\antwort{9.5}}
+
+
+%-----------------------------------------------------------------------------
+\newpage
+% A3 = GEO1-A3 (Bloom 3)
+\question[4]
+Berechne anhand der untenstehenden Grafik die Winkel $\alpha,\:\beta$ und $\gamma$.
 \begin{center}
-	$S(x,y)=(x+y)^2-2y\,(x+y)$\\[4pt]
-	$T(x,y)=x^2-y^2\qquad\text{und}\qquad U(x,y)=(x-y)^2$
+	\includegraphics[scale=0.7]{4.png}
 \end{center}
-\begin{parts}
-	\part[2] Berechne $S(3,-2)$, $T(3,-2)$ und $U(3,-2)$.
-\end{parts}
 \ifthenelse{\boolean{printanswers}}
 {\begin{solution}
-	$S(3,-2)=1^2-2\*(-2)\*1=5$, \quad $T(3,-2)=9-4=5$, \quad $U(3,-2)=5^2=25$
+	Bei $E$ ist $\winkel FEB=30^\circ$ (Scheitelwinkel). Im Dreieck $FBE$ folgt $\winkel BFE=180^\circ-110^\circ-30^\circ=40^\circ$. Da $\overline{AB}\parallel\overline{CD}$, ist $\alpha=\winkel BFE=40^\circ$ (Stufenwinkel). Weiter ist $\winkel ABD=180^\circ-110^\circ=70^\circ$ (Nebenwinkel), und als Wechselwinkel an den Parallelen gilt $\gamma=70^\circ$. Damit ist $\winkel CDG=180^\circ-2\gamma=40^\circ$. Im Dreieck $CDG$ ist $\winkel CGD=180^\circ-40^\circ-40^\circ=100^\circ$, also $\beta=100^\circ$ (Scheitelwinkel).\\
+	\textit{Bewertung:}
+	$1$P $\winkel BFE=40^\circ$ (mit Scheitelwinkel), $1$P $\alpha=40^\circ$, $1$P $\gamma=70^\circ$, $1$P $\beta=100^\circ$. Folgefehler werden nicht doppelt bestraft.
 \end{solution}}
-{\antwort{6.5}}
-\begin{parts}
-	\setcounter{partno}{1}
-	\part[1] Erkläre einem Laien, wie du überprüfen kannst, ob zwei Terme gleich sind.
-\end{parts}
-\ifthenelse{\boolean{printanswers}}
-{\begin{solution}
-	Man setzt für die Variablen Zahlen ein und vergleicht die Werte. Stimmen sie für eine Einsetzung nicht überein, sind die Terme verschieden (z.\,B. $T(3,-2)=5\neq 25=U(3,-2)$). Stimmen sie überein, beweist das noch keine Gleichheit: Dazu formt man einen Term mit Termumformungen so lange um, bis der andere dasteht.
-\end{solution}}
-{\antwort{4.5}}
-\begin{parts}
-	\setcounter{partno}{2}
-	\part[2] Zeige mit Termumformungen, dass $S(x,y)=T(x,y)$ gilt.
-\end{parts}
-\ifthenelse{\boolean{printanswers}}
-{\begin{solution}
-	$S(x,y)=x^2+2xy+y^2-2xy-2y^2=x^2-y^2=T(x,y)$
-\end{solution}}
-{\antwort{7.5}}
+{\antwort{18.5}}
 
 
-%---------------------------------------------------------
-\newpage %Ausmultiplizieren
-\noaddpoints
-\question[\totalpoints]
-\addpoints
-Vereinfache die folgenden Terme so weit wie möglich.
-\begin{parts}
-	\part[2] $7x-\left(2y-\left(3x-(5y-x)\right)\right)$ % 11x-7y
-\end{parts}
-\ifthenelse{\boolean{printanswers}}
-{\begin{solution}
-	$7x-(2y-(4x-5y))=7x-(7y-4x)=11x-7y$
-\end{solution}}
-{\antwort{6.5}}
-\begin{parts}
-	\setcounter{partno}{1}
-	\part[2] $(-2a^2b)\*(-3ab^2)^2\*(-a)$ % 18a^5b^5
-\end{parts}
-\ifthenelse{\boolean{printanswers}}
-{\begin{solution}
-	$(-2a^2b)\*9a^2b^4\*(-a)=18a^5b^5$
-\end{solution}}
-{\antwort{7}}
-\begin{parts}
-	\setcounter{partno}{2}
-	\part[3] $-x^2+(35x-24-(3x^2+(19-47x))-(19+48x+2x^2))$
-\end{parts}
-\ifthenelse{\boolean{printanswers}}
-{\begin{solution}
-	$-x^2+(35x-24-3x^2-19+47x-19-48x-2x^2)=-x^2+(-5x^2+34x-62)=-6x^2+34x-62$
-\end{solution}}
-{\antwort{7}}
-
-
-%---------------------------------------------------------
-\newpage % Faktorisieren
-\noaddpoints
-\question[\totalpoints]
-\addpoints
-Faktorisiere die folgenden Terme so weit wie möglich.
-\begin{parts}
-	\part[2] $24a^3b^2-36a^2b^3+12a^2b$
-\end{parts}
-\ifthenelse{\boolean{printanswers}}
-{\begin{solution}
-	$12a^2b\,(2ab-3b^2+1)$
-\end{solution}}
-{\antwort{7}}
-\begin{parts}
-	\setcounter{partno}{1}
-	\part[2] $15ax-10ay-9bx+6by$
-\end{parts}
-\ifthenelse{\boolean{printanswers}}
-{\begin{solution}
-	$5a(3x-2y)-3b(3x-2y)=(3x-2y)(5a-3b)$
-\end{solution}}
-{\antwort{7}}
-\begin{parts}
-	\setcounter{partno}{2}
-	\part[2] $-2r^3+20r^2s-50rs^2$
-\end{parts}
-\ifthenelse{\boolean{printanswers}}
-{\begin{solution}
-	$-2r\,(r^2-10rs+25s^2)=-2r\,(r-5s)^2$
-\end{solution}}
-{\antwort{7}}
-
-
-%---------------------------------------------------------
+%-----------------------------------------------------------------------------
 \newpage
+% A4 = GEO1-A4 (Bloom 3), Thaleskreis
+\question[6]
+Berechne anhand der untenstehenden Grafik die Winkel  $\alpha,\:\beta,\:\gamma,\:\delta$ und $\epsilon$.
+\begin{center}
+	\includegraphics[scale=0.7]{6.png}
+\end{center}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+	Bezeichnungen: $P$ und $Q$ seien die Endpunkte des Durchmessers (links bzw. rechts), $M$ der Mittelpunkt, $T$ der obere Punkt auf dem Kreis (bei $\gamma$), $S$ der Punkt links oben auf dem Kreis und $R$ der Fusspunkt des rechten Winkels.\\
+	Im Dreieck $MQR$ gilt $\alpha=180^\circ-90^\circ-20^\circ=70^\circ$. Das Dreieck $PMT$ ist gleichschenklig ($\overline{MP}=\overline{MT}=r$) mit $\winkel PMT=180^\circ-70^\circ=110^\circ$, also ist $\beta=\gamma=\frac{180^\circ-110^\circ}{2}=35^\circ$. Nach Thales ist $\winkel PSQ=90^\circ$, also $\winkel SPQ=180^\circ-90^\circ-20^\circ=70^\circ$ und $\delta=70^\circ-\beta=35^\circ$. Im Dreieck aus $P$, $Q$ und dem Schnittpunkt der beiden Sehnen gilt schliesslich $\epsilon=180^\circ-35^\circ-20^\circ=125^\circ$.\\
+	\textit{Bewertung:}
+	$1$P $\alpha$, $1$P $\beta$, $1$P $\gamma$, $2$P $\delta$ (davon $1$P Thaleskreis), $1$P $\epsilon$.
+\end{solution}}
+{\antwort{20}}
+
+
+%-----------------------------------------------------------------------------
+\newpage
+% A5 = neue Aufgabe (Bloom 3), Kathetensatz, Höhensatz, Pythagoras und Seitenhalbierende (ersetzt A5 und A6 = GEO5-A13)
 \noaddpoints
 \question[\totalpoints]
 \addpoints
-Lena soll den Term $50a^3-8ab^2$ so weit wie möglich faktorisieren. Sie schreibt:
-\begin{align*}
-	50a^3-8ab^2&=2a\,(25a^2-8b^2)\\
-	&=2a\,(5a-4b)^2
-\end{align*}
+Im rechtwinkligen Dreieck $\triangle ABC$ mit $\gamma=90^\circ$ (übliche Bezeichnungen) sind die Kathete $b=6$ cm und der Hypotenusenabschnitt $q=3.6$ cm gegeben.
 \begin{parts}
-	\part[2] Markiere die zwei Fehler in Lenas Lösungsweg und gib die korrekte Faktorisierung an.
+	\part[4] Berechne $c$, $p$, $a$ und $h_c$.
+	\part[2] Berechne die Länge der Seitenhalbierenden $s_a$.
 \end{parts}
 \ifthenelse{\boolean{printanswers}}
 {\begin{solution}
-	Fehler 1: $8ab^2:2a=4b^2$, nicht $8b^2$. Fehler 2: $25a^2-4b^2$ ist eine Differenz von Quadraten (3. binomische Formel), kein Quadrat einer Differenz.\\
-	Korrekt:
-	\[50a^3-8ab^2=2a\,(25a^2-4b^2)=2a\,(5a-2b)(5a+2b)\]
+	\begin{enumerate}[label=(\alph*)]
+		\item Kathetensatz: $\ds b^2=c\*q\ \Rightarrow\ c=\frac{b^2}{q}=\frac{36}{3.6}=10$ cm und $p=c-q=6.4$ cm.\\
+		Kathetensatz: $a^2=c\*p=10\*6.4=64\ \Rightarrow\ a=8$ cm (oder Pythagoras: $a=\sqrt{c^2-b^2}=8$ cm).\\
+		Höhensatz: $h_c^2=p\*q=6.4\*3.6=23.04\ \Rightarrow\ h_c=4.8$ cm (oder $\ds h_c=\frac{a\*b}{c}=4.8$ cm).
+		\item $s_a$ verbindet $A$ mit dem Mittelpunkt von $\overline{BC}$. Sie ist die Hypotenuse im rechtwinkligen Dreieck mit den Katheten $b$ und $\frac{a}{2}=4$ cm (rechter Winkel bei $C$): $\ds s_a=\sqrt{b^2+\left(\frac{a}{2}\right)^2}=\sqrt{36+16}=\sqrt{52}\approx7.21$ cm.
+	\end{enumerate}
+	\textit{Bewertung:}
+	(a) $1$P $c$, $1$P $p$, $1$P $a$, $1$P $h_c$. (b) $1$P Ansatz mit Pythagoras im Teildreieck, $1$P $s_a$. Folgefehler werden nicht doppelt bestraft.
 \end{solution}}
-{\antwort{9}}
-\begin{parts}
-	\setcounter{partno}{1}
-	\part[2] Lena prüft ihr Resultat: \glqq Ich habe $a=1$ und $b=0$ eingesetzt. Bei beiden Termen kommt $50$ heraus. Also stimmt meine Faktorisierung.\grqq\\
-	Beurteile Lenas Argumentation.
-\end{parts}
-\ifthenelse{\boolean{printanswers}}
-{\begin{solution}
-	Die Argumentation ist falsch: Stimmen zwei Terme für \emph{eine} Auswertung überein, sind sie deshalb noch nicht gleich. Gleichheit müsste für \emph{jede} Auswertung gelten. Gegenbeispiel $a=b=1$: $50-8=42$, aber $2\*1\*(5-4)^2=2$. Die Terme sind also verschieden.
-\end{solution}}
-{\antwort{9}}
+{\antwort{21.5}}
 
-%---------------------------------------------------------
+
+%-----------------------------------------------------------------------------
 \newpage
-{\bf Reserve:}\antwort{24.5}
+% A6 = GZP25-A16 (Bloom 4)
+\question[4]
+\begin{minipage}{0.45\linewidth}
+	In einem rechtwinkligen Dreieck mit der Hypotenuse $c=10$ cm unterscheiden sich die Kathetenquadrate um $20$ cm$^2$.\\ Berechne die Höhe $h_c$.
+\end{minipage}
+\hfill
+\begin{minipage}{0.52\linewidth}
+	\centering\includegraphics[scale=0.2]{GZP25_Teil2Aufg2.png}
+\end{minipage}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+	Ohne Einschränkung sei $b>a$. Mit dem Kathetensatz gilt $b^2-a^2=c\*q-c\*p=10\*(q-p)=20\ \Rightarrow\ q-p=2$. Zusammen mit $p+q=c=10$ folgt $q=6$ cm und $p=4$ cm. Mit dem Höhensatz ist $h_c^2=p\*q=24$, also $h_c=\sqrt{24}\approx4.90$ cm.\\
+	(Alternativ: $a^2+b^2=100$ und $b^2-a^2=20$ ergeben $b^2=60$, $a^2=40$ und $\ds h_c=\frac{a\*b}{c}=\frac{\sqrt{2400}}{10}\approx4.90$ cm.)\\
+	\textit{Bewertung:}
+	$1$P Ansatz mit Kathetensatz (bzw. Pythagoras), $1$P $q-p=2$ (bzw. $a^2$ und $b^2$), $1$P $p$ und $q$, $1$P $h_c$.
+\end{solution}}
+{\antwort{20.5}}
 
+%-----------------------------------------------------------------------------
+\newpage
+% A7 = neue Aufgabe (Bloom 4), Dreieck im Koordinatensystem
+\noaddpoints
+\question[\totalpoints]
+\addpoints
+Gegeben ist das Dreieck mit $A(1\,|\,2)$, $B(11\,|\,2)$ und $C(9\,|\,6)$; $1$ Einheit $=1$ cm. Löse alles rechnerisch, ohne zu konstruieren.
+\begin{parts}
+	\part[2] Zeige mit dem Satz des Pythagoras, dass das Dreieck bei $C$ einen rechten Winkel hat.
+	\part[2] Begründe ohne weitere Rechnung, wo der Umkreismittelpunkt $U$ liegt. Gib $U$ und den Umkreisradius an.
+	\part[1] Berechne die Höhe $h_c$ und den Flächeninhalt des Dreiecks.
+\end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+	\begin{enumerate}[label=(\alph*)]
+		\item $a^2=\overline{BC}^2=(11-9)^2+(2-6)^2=20$, $b^2=\overline{AC}^2=(9-1)^2+(6-2)^2=80$ und $c^2=\overline{AB}^2=10^2=100$. Es gilt $a^2+b^2=20+80=100=c^2$, also hat das Dreieck bei $C$ (gegenüber der längsten Seite $c$) einen rechten Winkel.
+		\item Nach dem Satz des Thales liegt $C$ auf dem Halbkreis über $\overline{AB}$. Der Umkreismittelpunkt ist also der Mittelpunkt der Hypotenuse: $U(6\,|\,2)$ mit Umkreisradius $r=\frac{c}{2}=5$ cm.
+		\item Da $\overline{AB}$ waagrecht liegt, ist der Höhenfusspunkt $H_c(9\,|\,2)$ und $h_c=6-2=4$ cm. Der Flächeninhalt beträgt $\ds A=\frac{c\*h_c}{2}=\frac{10\*4}{2}=20$ cm$^2$.
+	\end{enumerate}
+	\textit{Bewertung:}
+	(a) $1$P Seitenlängen bzw. Quadrate, $1$P Schluss mit Pythagoras. (b) $1$P Begründung mit Thales, $1$P $U(6\,|\,2)$ und $r=5$ cm. (c) $1$P $h_c$ und $A$.
+\end{solution}}
+{\antwort{20}}
 
 \end{questions}
 \end{document}
