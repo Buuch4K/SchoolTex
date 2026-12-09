@@ -4,6 +4,7 @@
 \input{../../Header/headerQuestion.sty}
 \input{../../Header/mathexpressions.sty}
 %=========================================================
+%\printanswers % einkommentieren, um statt der Antwortfelder die Lösungen anzuzeigen
 \newcommand{\theme}{Einführung Geometrie}
 \newcommand{\teacher}{Jonas Guler}
 %=========================================================
@@ -25,6 +26,15 @@
     \part[4] Gibt es ein Dreieck mit $\alpha=90^\circ$ und $\beta^\star=90^\circ$? Begründe deine Antwort.
     \part[2] In einem Dreieck mit $\alpha=\beta$ gilt $\beta+\gamma=140^\circ$. Wie gross ist der Winkel $\gamma$?
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) $\gamma=180^\circ-\gamma^\star=45^\circ$ und $\beta=180^\circ-\alpha-\gamma=100^\circ$.\\
+Aussenwinkel: $\alpha^\star=180^\circ-35^\circ=145^\circ$, $\beta^\star=80^\circ$, $\gamma^\star=135^\circ$ (Kontrolle: $\alpha^\star+\beta^\star+\gamma^\star=360^\circ$).\\
+(b) Nein. Aus $\beta^\star=90^\circ$ folgt $\beta=90^\circ$, also $\alpha+\beta=180^\circ$. Für $\gamma$ bliebe $0^\circ$, was der Innenwinkelsumme von $180^\circ$ widerspricht (die beiden Schenkel bei $A$ und $B$ wären parallel und schneiden sich nie).\\
+(c) Aus $\alpha+\beta+\gamma=180^\circ$ und $\beta+\gamma=140^\circ$ folgt $\alpha=40^\circ$, also $\beta=\alpha=40^\circ$ und $\gamma=140^\circ-40^\circ=100^\circ$.\\
+\textit{Bewertung:} (a) $1$P $\gamma$, $1$P $\beta$, $2$P Aussenwinkel ($1$P, falls nur zwei korrekt). (b) $2$P $\beta=90^\circ$ bzw. $\alpha+\beta=180^\circ$, $2$P Begründung mit der Innenwinkelsumme. (c) $1$P $\alpha=\beta=40^\circ$, $1$P $\gamma=100^\circ$.
+\end{solution}}
+{\antwort{7}}
 
 %---------------------------------------------------------
 \noaddpoints
@@ -35,6 +45,15 @@
     \part[4] Berechne alle Innen- und Aussenwinkel im Dreieck, wenn gilt $\alpha=35^\circ$ und $\gamma^\star=135^\circ$.
     \part[2] In einem Dreieck mit $\beta=\gamma$ gilt $\alpha+\gamma=140^\circ$. Wie gross ist der Winkel $\alpha$?
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) Innenwinkelsumme im $n$-Eck: $(n-2)\*180^\circ=900^\circ\ \Rightarrow\ n-2=5\ \Rightarrow\ n=7$. Das Vieleck hat $7$ Ecken. Die Aussenwinkelsumme beträgt (wie bei jedem Vieleck) $360^\circ$.\\
+(b) $\gamma=180^\circ-\gamma^\star=45^\circ$ und $\beta=180^\circ-\alpha-\gamma=100^\circ$.\\
+Aussenwinkel: $\alpha^\star=145^\circ$, $\beta^\star=80^\circ$, $\gamma^\star=135^\circ$.\\
+(c) Aus $\alpha+\beta+\gamma=180^\circ$ und $\alpha+\gamma=140^\circ$ folgt $\beta=40^\circ$, also $\gamma=\beta=40^\circ$ und $\alpha=140^\circ-40^\circ=100^\circ$.\\
+\textit{Bewertung:} (a) $1$P Ansatz $(n-2)\*180^\circ$, $1$P $n=7$, $2$P Aussenwinkelsumme $360^\circ$. (b) $1$P $\gamma$, $1$P $\beta$, $2$P Aussenwinkel ($1$P, falls nur zwei korrekt). (c) $1$P $\beta=\gamma=40^\circ$, $1$P $\alpha=100^\circ$.
+\end{solution}}
+{\antwort{7}}
 
 %---------------------------------------------------------
 \question[4]
@@ -42,6 +61,15 @@ Berechne anhand der untenstehenden Grafik die Winkel $\alpha,\:\beta$ und $\gamm
 \begin{center}
     \includegraphics[scale=0.7]{data-geometrie/4.png}
 \end{center}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Bei $E$: $\winkel FEB=30^\circ$ (Scheitelwinkel). Im Dreieck $FBE$: $\winkel BFE=180^\circ-110^\circ-30^\circ=40^\circ$.\\
+$\alpha$: Da $\overline{AB}\parallel\overline{CD}$, ist $\alpha=\winkel BFE=40^\circ$ (Stufenwinkel).\\
+$\gamma$: $\winkel ABD=180^\circ-110^\circ=70^\circ$ (Nebenwinkel). Als Wechselwinkel an den Parallelen gilt $\gamma=70^\circ$.\\
+$\beta$: $\winkel CDG=180^\circ-2\gamma=40^\circ$. Im Dreieck $CDG$: $\winkel CGD=180^\circ-40^\circ-40^\circ=100^\circ$, also $\beta=100^\circ$ (Scheitelwinkel).\\
+\textit{Bewertung:} $1$P $\winkel BFE=40^\circ$ (mit Scheitelwinkel), $1$P $\alpha=40^\circ$, $1$P $\gamma=70^\circ$, $1$P $\beta=100^\circ$. Folgefehler werden nicht doppelt bestraft.
+\end{solution}}
+{\antwort{5}}
 
 %---------------------------------------------------------
 \question[6]
@@ -49,6 +77,16 @@ Berechne anhand der untenstehenden Grafik die Winkel $\alpha,\:\beta,\:\gamma,\:
 \begin{center}
     \includegraphics[scale=0.7]{data-geometrie/6.png}
 \end{center}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Bezeichnungen: $P$ und $Q$ seien die Endpunkte des Durchmessers (links bzw. rechts), $M$ der Mittelpunkt, $T$ der obere Punkt auf dem Kreis (bei $\gamma$), $S$ der Punkt links oben auf dem Kreis und $R$ der Fusspunkt des rechten Winkels.\\
+$\alpha$: Im Dreieck $MQR$ gilt $\alpha=180^\circ-90^\circ-20^\circ=70^\circ$.\\
+$\beta,\gamma$: Das Dreieck $PMT$ ist gleichschenklig ($\overline{MP}=\overline{MT}=r$) mit $\winkel PMT=180^\circ-70^\circ=110^\circ$. Also $\beta=\gamma=\frac{180^\circ-110^\circ}{2}=35^\circ$.\\
+$\delta$: Nach Thales ist $\winkel PSQ=90^\circ$, also $\winkel SPQ=180^\circ-90^\circ-20^\circ=70^\circ$ und $\delta=70^\circ-\beta=35^\circ$.\\
+$\epsilon$: Im Dreieck aus $P$, $Q$ und dem Schnittpunkt der beiden Sehnen gilt $\epsilon=180^\circ-35^\circ-20^\circ=125^\circ$.\\
+\textit{Bewertung:} $1$P $\alpha$, $1$P $\beta$, $1$P $\gamma$, $2$P $\delta$ (davon $1$P Thaleskreis), $1$P $\epsilon$.
+\end{solution}}
+{\antwort{6}}
 
 %---------------------------------------------------------
 \noaddpoints
@@ -61,6 +99,14 @@ Berechne anhand der untenstehenden Grafik die Winkel $\alpha,\:\beta,\:\gamma,\:
     \part[2] Berechne die Winkel $\alpha$ und $\beta$ in der obigen Grafik.
     \part[4] Ist die Strecke $\overline{AB}$ parallel zur Stecke $\overline{CD}$? Begründe deine Antwort.
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) Bei $E$ ist $\winkel AEB=180^\circ-70^\circ=110^\circ$ (Nebenwinkel), also $\beta=180^\circ-40^\circ-110^\circ=30^\circ$.\\
+Im Dreieck $DEC$: $\winkel DEC=110^\circ$ (Scheitelwinkel), $\winkel DCE=180^\circ-120^\circ=60^\circ$, also $\winkel CDE=180^\circ-110^\circ-60^\circ=10^\circ$ und $\alpha=180^\circ-10^\circ=170^\circ$.\\
+(b) Nein. Wären $\overline{AB}$ und $\overline{CD}$ parallel, so müssten die Wechselwinkel an der Geraden $AC$ gleich gross sein: $\winkel BAE=40^\circ\neq60^\circ=\winkel DCE$ (ebenso $\beta=30^\circ\neq10^\circ=\winkel CDE$).\\
+\textit{Bewertung:} (a) $1$P $\beta$, $1$P $\alpha$. (b) $2$P Vergleich der Wechselwinkel, $2$P korrekte, begründete Folgerung.
+\end{solution}}
+{\antwort{6}}
 
 %---------------------------------------------------------
 \noaddpoints
@@ -73,6 +119,14 @@ Berechne anhand der untenstehenden Grafik die Winkel $\alpha,\:\beta,\:\gamma,\:
     \part[2] Berechne die Winkel $\alpha$ und $\beta$ in der obigen Grafik.
     \part[4] Ist die Strecke $\overline{AB}$ parallel zur Stecke $\overline{CD}$? Begründe deine Antwort.
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) Bei $E$ ist $\winkel AEB=180^\circ-120^\circ=60^\circ$ (Nebenwinkel), also $\beta=180^\circ-40^\circ-60^\circ=80^\circ$.\\
+Im Dreieck $DEC$: $\winkel DEC=60^\circ$ (Scheitelwinkel), $\winkel DCE=180^\circ-140^\circ=40^\circ$, also $\winkel CDE=180^\circ-60^\circ-40^\circ=80^\circ$ und $\alpha=180^\circ-80^\circ=100^\circ$.\\
+(b) Ja. Die Wechselwinkel an der Geraden $AC$ sind gleich gross: $\winkel BAE=40^\circ=\winkel DCE$ (ebenso $\beta=80^\circ=\winkel CDE$). Also ist $\overline{AB}\parallel\overline{CD}$.\\
+\textit{Bewertung:} (a) $1$P $\beta$, $1$P $\alpha$. (b) $2$P Vergleich der Wechselwinkel, $2$P korrekte, begründete Folgerung.
+\end{solution}}
+{\antwort{6}}
 
 %---------------------------------------------------------
 \question[6]
@@ -80,6 +134,16 @@ Berechne die Winkel $\alpha,\:\beta,\:\gamma,\:\delta$ und $\epsilon$ anhand der
 \begin{center}
     \includegraphics[scale=0.8]{data-geometrie/6.png}
 \end{center}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Bezeichnungen: $P$ und $Q$ seien die Endpunkte des Durchmessers (links bzw. rechts), $M$ der Mittelpunkt, $T$ der obere Punkt auf dem Kreis (bei $\gamma$), $S$ der Punkt links oben auf dem Kreis und $R$ der Fusspunkt des rechten Winkels.\\
+$\alpha$: Im Dreieck $MQR$ gilt $\alpha=180^\circ-90^\circ-20^\circ=70^\circ$.\\
+$\beta,\gamma$: Das Dreieck $PMT$ ist gleichschenklig ($\overline{MP}=\overline{MT}=r$) mit $\winkel PMT=180^\circ-70^\circ=110^\circ$. Also $\beta=\gamma=\frac{180^\circ-110^\circ}{2}=35^\circ$.\\
+$\delta$: Nach Thales ist $\winkel PSQ=90^\circ$, also $\winkel SPQ=180^\circ-90^\circ-20^\circ=70^\circ$ und $\delta=70^\circ-\beta=35^\circ$.\\
+$\epsilon$: Im Dreieck aus $P$, $Q$ und dem Schnittpunkt der beiden Sehnen gilt $\epsilon=180^\circ-35^\circ-20^\circ=125^\circ$.\\
+\textit{Bewertung:} $1$P $\alpha$, $1$P $\beta$, $1$P $\gamma$, $2$P $\delta$ (davon $1$P Thaleskreis), $1$P $\epsilon$.
+\end{solution}}
+{\antwort{6}}
 
 %---------------------------------------------------------
 \newpage
@@ -88,6 +152,68 @@ Berechne die Winkel $\alpha$ und $\beta$ anhand der untenstehenden Grafik.
 \begin{center}
     \includegraphics[scale=0.65]{data-geometrie/6-Na.png}
 \end{center}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Bezeichnungen: $P$ sei der Kreispunkt beim Winkel $47^\circ$, $Q$ der Kreispunkt bei $\alpha$, $R$ der Kreispunkt bei $\beta$.\\
+$\alpha$: $\winkel PMR=180^\circ-120^\circ=60^\circ$ (Nebenwinkel am Durchmesser). $\alpha$ ist der Peripheriewinkel über der Sehne $\overline{PR}$, also nach dem Zentriwinkelsatz $\alpha=\frac{60^\circ}{2}=30^\circ$.\\
+$\beta$: Das Dreieck $PMQ$ ist gleichschenklig ($\overline{MP}=\overline{MQ}=r$), also $\winkel MQP=47^\circ$ und $\winkel PMQ=180^\circ-2\*47^\circ=86^\circ$. Damit ist $\winkel QMR=86^\circ+60^\circ=146^\circ$. Das Dreieck $QMR$ ist ebenfalls gleichschenklig, also $\beta=\frac{180^\circ-146^\circ}{2}=17^\circ$.\\
+\textit{Bewertung:} $\alpha$: $1$P $\winkel PMR=60^\circ$, $1$P Zentriwinkelsatz, $1$P $\alpha=30^\circ$. $\beta$: $1$P gleichschenkliges Dreieck $PMQ$, $1$P $\winkel PMQ=86^\circ$, $1$P $\winkel QMR=146^\circ$, $1$P Basiswinkel im Dreieck $QMR$, $1$P $\beta=17^\circ$.
+\end{solution}}
+{\antwort{8}}
+
+%---------------------------------------------------------
+% aus 26_Prüfung_Wa-A1 (Bloom 1-2)
+\question[2]
+Entscheide in der Tabelle unten, ob die Aussagen wahr oder falsch sind. Die Antworten müssen nicht begründet werden.\\
+\begin{small}
+	Bewertung: Für $0-2$ korrekte Antworten gibt es keine Punkte; $3$ korrekte Antworten einen Punkt und falls alle Antworten korrekt sind, gibt es $2$ Punkte.
+\end{small}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+	\begin{normalsize}
+		\begin{tabular}{|p{12cm}|c|c|}\hline
+			& wahr & falsch \\\hline
+			Der Schnittpunkt der drei Winkelhalbierenden eines Dreiecks ist der Mittelpunkt des Umkreises. & & X \\\hline
+			Der Schwerpunkt $S$ teilt jede Seitenhalbierende im Verhältnis $2:1$. & X & \\\hline
+			Stufenwinkel an zwei parallelen Geraden sind gleich gross. & X & \\\hline
+			Im rechtwinkligen Dreieck mit $\gamma=90^\circ$ gilt der Kathetensatz $a^2=c\*q$. & & X \\\hline
+		\end{tabular}
+	\end{normalsize}
+\end{solution}}
+{\begingroup
+\renewcommand{\arraystretch}{1.5}
+\begin{table}[H]
+	\centering
+	\begin{tabular}{|p{12cm}|c|c|}\hline
+		& wahr & falsch \\\hline
+		Der Schnittpunkt der drei Winkelhalbierenden eines Dreiecks ist der Mittelpunkt des Umkreises. & & \\\hline
+		Der Schwerpunkt $S$ teilt jede Seitenhalbierende im Verhältnis $2:1$. & & \\\hline
+		Stufenwinkel an zwei parallelen Geraden sind gleich gross. & & \\\hline
+		Im rechtwinkligen Dreieck mit $\gamma=90^\circ$ gilt der Kathetensatz $a^2=c\*q$. & & \\\hline
+	\end{tabular}
+\end{table}
+\endgroup
+\antwort{2.5}}
+
+%---------------------------------------------------------
+% aus 26_Prüfung_Wa-A2: Variante von GEO1-A2 (a)+(c), Aussenwinkelsumme ersetzt (Bloom 2)
+\noaddpoints
+\question[\totalpoints]
+\addpoints
+\begin{parts}
+	\part[4] Von einem Vieleck weiss man, dass die Innenwinkelsumme $900^\circ$ hat. Wie viele Ecken hat dieses Vieleck? Wie gross ist ein Innenwinkel, falls alle Innenwinkel des Vielecks gleich gross sind?
+	\part[2] In einem Dreieck mit $\beta=\gamma$ gilt $\alpha+\gamma=140^\circ$. Wie gross ist der Winkel $\alpha$?
+\end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+	\begin{enumerate}[label=(\alph*)]
+		\item  Innenwinkelsumme im $n$-Eck: $(n-2)\*180^\circ=900^\circ\ \Rightarrow\ n-2=5\ \Rightarrow\ n=7$. Das Vieleck hat $7$ Ecken. Sind alle Innenwinkel gleich gross, misst jeder $\frac{900^\circ}{7}\approx128.57^\circ$.
+		\item Aus $\alpha+\beta+\gamma=180^\circ$ und $\alpha+\gamma=140^\circ$ folgt $\beta=40^\circ$, also $\gamma=\beta=40^\circ$ und $\alpha=140^\circ-40^\circ=100^\circ$.
+	\end{enumerate}
+	\textit{Bewertung:}
+	(a) $1$P Ansatz $(n-2)\*180^\circ$, $1$P $n=7$, $1$P Ansatz $\frac{900^\circ}{7}$, $1$P Innenwinkel $\approx128.57^\circ$. (b) $1$P $\beta=\gamma=40^\circ$, $1$P $\alpha=100^\circ$.
+\end{solution}}
+{\antwort{7}}
 
 \end{questions}
 \end{document}

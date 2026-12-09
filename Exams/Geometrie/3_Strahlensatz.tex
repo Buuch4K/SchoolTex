@@ -5,6 +5,7 @@
 \input{../../Header/mathexpressions.sty}
 \graphicspath{{data-geometrie/}}
 %=========================================================
+%\printanswers % einkommentieren, um statt der Antwortfelder die Lösungen anzuzeigen
 \newcommand{\theme}{Strahlensätze}
 \newcommand{\teacher}{Jonas Guler}
 %=========================================================
@@ -32,6 +33,14 @@ Formuliere je einen 1. und einen 2. Strahlensatz aus der folgenden Figur (als Fo
         \part[1] 2. Strahlensatz\vspace{2cm}
     \end{parts}
 \end{minipage}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Da nur $g\parallel j$ gilt (die Gerade $h$ ist nicht als parallel markiert), werden die Strahlensätze mit $g$ und $j$ formuliert. Zum Beispiel:\\
+1. Strahlensatz: $\ds\frac{a+c}{f}=\frac{b+d}{e}$\\
+2. Strahlensatz: $\ds\frac{g}{j}=\frac{a+c}{f}$ \quad (oder $\ds\frac{g}{j}=\frac{b+d}{e}$)\\
+\textit{Bewertung:} je $1$P pro korrekt formuliertem Strahlensatz. Ein Strahlensatz mit $h$ gibt keinen Punkt.
+\end{solution}}
+{\antwort{3}}
 
 %---------------------------------------------------------
 \question[4]
@@ -39,6 +48,14 @@ Bestimme die unbekannten Seiten $a,b,c,d$ in der Figur unten.
 \begin{figure}[H]
     \centering\includegraphics[scale=0.8]{data-geometrie/strahlensatz2.png}
 \end{figure}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Bezeichne mit $Z$ den Schnittpunkt der beiden Geraden.\\
+Rechte Seite (Zentrum $Z$): $\ds\frac{6}{6+c}=\frac{8}{8+2}\ \Rightarrow\ 6+c=7.5\ \Rightarrow\ c=1.5$ \quad und \quad $\ds\frac{9}{d}=\frac{8}{10}\ \Rightarrow\ d=11.25$\\
+Linke Seite: $\ds\frac{b}{8}=\frac{4}{6}\ \Rightarrow\ b=\frac{16}{3}\approx5.33$ \quad und \quad $\ds\frac{a}{9}=\frac{4}{6}\ \Rightarrow\ a=6$\\
+\textit{Bewertung:} je $1$P für $a,b,c$ und $d$ (inkl. korrektem Ansatz).
+\end{solution}}
+{\antwort{5}}
 
 %---------------------------------------------------------
 \question[4]
@@ -46,6 +63,13 @@ Bestimme die unbekannten Seiten $w,x,y,z$ in der Figur unten.
 \begin{figure}[H]
     \centering\includegraphics[scale=0.8]{data-geometrie/strahlensatz3.png}
 \end{figure}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Zentrum ist der Schnittpunkt $Z$ der drei Geraden. Die beiden Parallelen werden durch eine zentrische Streckung mit $\abs{k}=\frac{3}{4.5}=\frac{2}{3}$ (links $\to$ rechts) aufeinander abgebildet.\\
+$\ds\frac{x}{6}=\frac{3}{4.5}\ \Rightarrow\ x=4$, \qquad $\ds\frac{w}{7.5}=\frac{3}{4.5}\ \Rightarrow\ w=5$, \qquad $\ds\frac{8}{y}=\frac{3}{4.5}\ \Rightarrow\ y=12$, \qquad $\ds\frac{7}{z}=\frac{3}{4.5}\ \Rightarrow\ z=10.5$\\
+\textit{Bewertung:} je $1$P für $w,x,y$ und $z$ (inkl. korrektem Ansatz).
+\end{solution}}
+{\antwort{5}}
 
 %---------------------------------------------------------
 \question[4]
@@ -53,6 +77,15 @@ Berechne die Länge der unbekannten Strecken $w,x,y$ und $z$.
 \begin{figure}[H]
 	\centering\includegraphics[width=0.5\linewidth]{strahlensatz4.png}
 \end{figure}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Zentrum ist die Spitze $S$. Aus den Parallelenstrecken: $\ds k=\frac{12}{30}=0.4$ (oben im Vergleich zu unten).\\
+$\ds\frac{13}{13+w}=0.4\ \Rightarrow\ 13+w=32.5\ \Rightarrow\ w=19.5$\\
+$\ds\frac{z}{z+10}=0.4\ \Rightarrow\ 0.6z=4\ \Rightarrow\ z=\frac{20}{3}\approx6.67$\\
+$\ds\frac{x}{26}=0.4\ \Rightarrow\ x=10.4$ \quad und \quad $y=26-x=15.6$\\
+\textit{Bewertung:} je $1$P für $w,x,y$ und $z$ (inkl. korrektem Ansatz).
+\end{solution}}
+{\antwort{5}}
 
 %---------------------------------------------------------
 \question[4]
@@ -60,6 +93,15 @@ Berechne die Länge der unbekannten Strecken $u,v,x$ und $y$.
 \begin{figure}[H]
 	\centering\includegraphics[width=0.45\linewidth]{strahlensatz5.png}
 \end{figure}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Zentrum ist der Schnittpunkt $Z$ der drei Geraden; alle drei markierten Geraden sind parallel.\\
+$\ds\frac{10}{10+8}=\frac{15}{15+y}\ \Rightarrow\ 15+y=27\ \Rightarrow\ y=12$\\
+$\ds\frac{x}{x+9}=\frac{10}{18}\ \Rightarrow\ 18x=10x+90\ \Rightarrow\ x=11.25$\\
+Linke Parallele: $\ds\frac{u}{x}=\frac{12}{15}\ \Rightarrow\ u=9$ \quad und \quad $\ds\frac{v}{10}=\frac{12}{15}\ \Rightarrow\ v=8$\\
+\textit{Bewertung:} je $1$P für $u,v,x$ und $y$ (inkl. korrektem Ansatz).
+\end{solution}}
+{\antwort{5}}
 
 %---------------------------------------------------------
 \question[5]
@@ -67,6 +109,16 @@ Begründe mit Hilfe der Strahlensätze, ob alle drei, nur zwei oder keine der Ge
 \begin{figure}[H]
     \centering\includegraphics[width=0.4\linewidth]{parallelität_wahr.png}
 \end{figure}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Wir verwenden die Umkehrung des 1. Strahlensatzes (der 2. Strahlensatz ist nicht umkehrbar). $Z$ sei der Schnittpunkt der beiden Strahlen.\\
+Abstände von $Z$: oberer Strahl: $b$: $6$, $a$: $9$, $c$: $9$; unterer Strahl: $b$: $5$, $a$: $5+2.5=7.5$, $c$: $7.5$.\\
+$a$ und $b$: $\ds\frac{6}{9}=\frac{2}{3}=\frac{5}{7.5}$ $\Rightarrow$ $a\parallel b$.\\
+$b$ und $c$: $\ds\frac{6}{9}=\frac{2}{3}=\frac{5}{7.5}$ $\Rightarrow$ $b\parallel c$ (und damit auch $a\parallel c$).\\
+Alle drei Geraden sind parallel.\\
+\textit{Bewertung:} $1$P Umkehrung des 1. Strahlensatzes mit Abständen ab $Z$, $2$P $a\parallel b$, $2$P $b\parallel c$ bzw. $a\parallel c$.
+\end{solution}}
+{\antwort{6}}
 
 %---------------------------------------------------------
 \question[4]
@@ -74,6 +126,15 @@ Begründe mit Hilfe der Strahlensätze, ob alle drei, nur zwei oder keine der Ge
 \begin{figure}[H]
     \centering\includegraphics[width=0.4\linewidth]{parallelität_falsch.png}
 \end{figure}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Umkehrung des 1. Strahlensatzes; $Z$ sei der Schnittpunkt der beiden Strahlen.\\
+Abstände von $Z$: oberer Strahl: $b$: $6$, $a$: $9$, $c$: $8$; unterer Strahl: $b$: $5$, $a$: $5+2=7$, $c$: $\frac{8}{3}$.\\
+$a$ und $b$: $\ds\frac{6}{9}=\frac{2}{3}\neq\frac{5}{7}$; \quad $b$ und $c$: $\ds\frac{6}{8}=\frac{3}{4}\neq\frac{5}{8/3}=\frac{15}{8}$; \quad $a$ und $c$: $\ds\frac{9}{8}\neq\frac{7}{8/3}=\frac{21}{8}$.\\
+Keine der Geraden sind zueinander parallel.\\
+\textit{Bewertung:} $1$P Methode (Umkehrung 1. Strahlensatz), je $1$P pro korrekt geprüftem Geradenpaar.
+\end{solution}}
+{\antwort{5}}
 
 %---------------------------------------------------------
 \question[3]
@@ -84,6 +145,14 @@ Begründe mit Hilfe der Strahlensätze, ob alle drei, nur zwei oder keine der Ge
 \begin{minipage}{0.53\linewidth}
 	\centering\includegraphics[scale=0.4]{schrankuntertreppe.png}
 \end{minipage}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Die Treppe bildet mit Boden und Wand ein rechtwinkliges Dreieck (Breite $155$cm, Höhe $90$cm). Der Schrank steht an der Wand, seine linke Kante ist $155-78=77$cm von der unteren Treppenkante entfernt.\\
+$\ds\frac{h}{90}=\frac{77}{155}\ \Rightarrow\ h=\frac{90\*77}{155}\approx44.7$cm\\
+Der Schrank darf höchstens ca. $44.7$cm hoch sein.\\
+\textit{Bewertung:} $1$P Abstand $77$cm, $1$P Strahlensatz-Ansatz, $1$P Resultat.
+\end{solution}}
+{\antwort{4}}
 
 
 %---------------------------------------------------------
@@ -92,6 +161,15 @@ Für ein Flugzeug soll ein neuer Hangar gebaut werden. Die Masse des Hangars sin
 \begin{figure}[H]
     \centering\includegraphics[scale=0.1]{flugzeughangar.png}
 \end{figure}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Die halbe Hallenbreite beträgt $40$m. Mit der Dachschräge $50$m folgt für die Dachhöhe (Pythagoras): $\sqrt{50^2-40^2}=30$m.\\
+Strahlensatz mit Zentrum im First: Die Torecke liegt horizontal $25$m von der Firstachse entfernt.\\
+$\ds\frac{h_1}{30}=\frac{25}{40}\ \Rightarrow\ h_1=18.75$m (Höhe des Firsts über der Torecke)\\
+Torhöhe: $x=20+30-18.75=31.25$m.\\
+\textit{Bewertung:} $2$P Dachhöhe $30$m, $2$P Strahlensatz ($h_1=18.75$m), $1$P $x=31.25$m.
+\end{solution}}
+{\antwort{6}}
 
 %---------------------------------------------------------
 \question[5]
@@ -99,6 +177,14 @@ Frau Kurz (Augenhöhe $1.7$m) bestimmt die Höhe einer Tanne. Von ihrem Balkon a
 \begin{figure}[H]
 	\centering\includegraphics[width=0.5\linewidth]{baumhöhe.png}
 \end{figure}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Augenhöhe von Frau Kurz: $5.3+1.7=7$m. Wir betrachten alles ab Augenhöhe: Der Mast überragt die Augenhöhe um $10-7=3$m auf $9$m Distanz, die Tanne um $H-7$ auf $9+60=69$m Distanz.\\
+$\ds\frac{H-7}{3}=\frac{69}{9}\ \Rightarrow\ H-7=23\ \Rightarrow\ H=30$m\\
+Die Tanne ist $30$m hoch.\\
+\textit{Bewertung:} $1$P Augenhöhe $7$m, $1$P Höhendifferenzen bzw. Distanz $69$m, $2$P Strahlensatz-Ansatz, $1$P Resultat.
+\end{solution}}
+{\antwort{6}}
 
 %---------------------------------------------------------
 \question[4]
@@ -109,6 +195,15 @@ Frau Kurz (Augenhöhe $1.7$m) bestimmt die Höhe einer Tanne. Von ihrem Balkon a
 \begin{minipage}{0.4\linewidth}
     \centering\includegraphics[scale=0.8]{ähnlicheDreiecke.jpg}
 \end{minipage}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+$\triangle ABC$: $\overline{AB}=10$, $\overline{AC}=9$, $\overline{BC}=4+10=14$.\\
+$\triangle ADE$: $\overline{AD}=10+2=12$, $\overline{DE}=10.8$, $\overline{AE}=10+6.8=16.8$.\\
+Der Grösse nach geordnet: $\ds\frac{10.8}{9}=\frac{12}{10}=\frac{16.8}{14}=1.2$.\\
+Alle Seitenverhältnisse stimmen überein, also sind die Dreiecke ähnlich (Streckfaktor $k=1.2$, $\triangle ABC\sim\triangle DAE$).\\
+\textit{Bewertung:} $1$P Seiten von $\triangle ABC$, $1$P Seiten von $\triangle ADE$, $1$P Seitenverhältnisse, $1$P Folgerung.
+\end{solution}}
+{\antwort{5}}
 
 %---------------------------------------------------------
 \question[4]
@@ -119,6 +214,16 @@ Frau Kurz (Augenhöhe $1.7$m) bestimmt die Höhe einer Tanne. Von ihrem Balkon a
 \begin{minipage}{0.35\linewidth}
     \centering\includegraphics[scale=0.8]{RechteckeMitÄhnlichkeit.png}
 \end{minipage}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Die vier Dreiecke $\triangle ABE$, $\triangle DEG$, $\triangle CGP$ und $\triangle FBP$ sind alle rechtwinklig. Sei $\phi=\winkel ABE$.\\
+$\triangle ABE$: $\winkel AEB=90^\circ-\phi$. Da $\winkel BEG=90^\circ$, folgt $\winkel DEG=180^\circ-90^\circ-(90^\circ-\phi)=\phi$.\\
+$\triangle DEG$: $\winkel DGE=90^\circ-\phi$. Da $\winkel EGF=90^\circ$, folgt $\winkel CGP=\phi$.\\
+$\triangle FBP$: $\winkel EBC=90^\circ-\phi$ und $\winkel EBF=90^\circ$, also $\winkel PBF=\phi$.\\
+Alle vier Dreiecke stimmen in zwei Winkeln ($90^\circ$ und $\phi$) überein und sind deshalb alle zueinander ähnlich.\\
+\textit{Bewertung:} $1$P rechte Winkel erkannt, $2$P Winkel $\phi$ in allen Dreiecken begründet ($1$P bei zwei Dreiecken), $1$P Folgerung: alle vier sind ähnlich.
+\end{solution}}
+{\antwort{5}}
 
 %---------------------------------------------------------
 \question[5]
@@ -129,6 +234,15 @@ Frau Kurz (Augenhöhe $1.7$m) bestimmt die Höhe einer Tanne. Von ihrem Balkon a
 \begin{minipage}{0.3\linewidth}
     \centering\includegraphics[scale=0.5]{doppelterstrahlensatz.png}
 \end{minipage}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Zentrum ist $A$.\\
+$\overline{EF}\parallel\overline{CD}$: $\ds\frac{\overline{AF}}{\overline{AD}}=\frac{\overline{AE}}{\overline{AC}}$ \qquad $\overline{DE}\parallel\overline{BC}$: $\ds\frac{\overline{AD}}{\overline{AB}}=\frac{\overline{AE}}{\overline{AC}}$\\
+Also $\ds\frac{\overline{AF}}{\overline{AD}}=\frac{\overline{AD}}{\overline{AB}}\ \Rightarrow\ \overline{AB}=\frac{\overline{AD}^2}{\overline{AF}}=\frac{7^2}{4}=12.25$\\
+$\overline{BD}=\overline{AB}-\overline{AD}=12.25-7=5.25$\\
+\textit{Bewertung:} $1$P Strahlensatz für $EF\parallel CD$, $1$P Strahlensatz für $DE\parallel BC$, $1$P Gleichsetzen, $1$P $\overline{AB}=12.25$, $1$P $\overline{BD}=5.25$.
+\end{solution}}
+{\antwort{6}}
 
 %---------------------------------------------------------
 \question[4]
@@ -136,6 +250,15 @@ Gegeben ist ein gleichschenkliges Dreieck $\triangle ABC$ mit Höhe $h_a=36$cm u
 \begin{figure}[H]
     \centering\includegraphics[scale=0.8]{rechteckstrahlensatz.png}
 \end{figure}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Sei $s=\overline{DG}=\overline{EF}$ (parallel zur Basis) und $l=\overline{DE}=\overline{GF}$ (parallel zur Höhe). Strahlensatz mit Zentrum $A$:
+\[\frac{s}{12}=\frac{36-l}{36}\quad\Rightarrow\quad s=\frac{36-l}{3}\]
+Umfang: $2s+2l=30\ \Rightarrow\ s+l=15\ \Rightarrow\ \frac{36-l}{3}+l=15\ \Rightarrow\ 36+2l=45\ \Rightarrow\ l=4.5$cm, $s=10.5$cm.\\
+Das Rechteck ist $10.5$cm lang und $4.5$cm breit.\\
+\textit{Bewertung:} $1$P Strahlensatz-Ansatz, $1$P Umfangsgleichung, $1$P $l$, $1$P $s$.
+\end{solution}}
+{\antwort{5}}
 
 
 %---------------------------------------------------------
@@ -148,6 +271,13 @@ Gegeben ist ein gleichschenkliges Dreieck $\triangle ABC$ mit Höhe $h_a=36$cm u
     \centering\includegraphics[scale=0.4]{ähnlicheflächen.png}
 \end{minipage}
 \vspace{5pt}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Die Dreiecke sind ähnlich (parallele Seiten). Für den Streckfaktor $k$ gilt $A'=k^2\*A$:
+\[k^2=0.36\quad\Rightarrow\quad k=0.6\quad\Rightarrow\quad x=0.6\*5=3\text{cm}\]
+\textit{Bewertung:} $1$P $k^2=0.36$, $1$P $k=0.6$, $1$P $x=3$cm.
+\end{solution}}
+{\antwort{4}}
 
 %---------------------------------------------------------
 \question[2]
@@ -168,6 +298,12 @@ Entscheide in der Tabelle unten, ob die Aussagen wahr oder falsch sind. Die Antw
     \end{tabular}
 \end{table}
 \endgroup
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(1) falsch (das Seitenverhältnis kann verschieden sein) \quad (2) falsch (die Winkel können verschieden sein) \quad (3) falsch (z.\,B. verschiedene Winkel an der Spitze) \quad (4) falsch (auch bei $k<0$ entsteht eine ähnliche Figur)\\
+\textit{Bewertung:} gemäss Aufgabenstellung: $4$ korrekt $2$P, $3$ korrekt $1$P, sonst $0$P.
+\end{solution}}
+{\antwort{2.5}}
 
 \end{questions}
 \end{document}

@@ -5,6 +5,7 @@
 \input{../../Header/mathexpressions.sty}
 \graphicspath{{data-geometrie/}}
 %=========================================================
+%\printanswers % einkommentieren, um statt der Antwortfelder die Lösungen anzuzeigen
 \newcommand{\theme}{Vektorgeometrie}
 \newcommand{\teacher}{Jonas Guler}
 %=========================================================
@@ -26,6 +27,13 @@
 	Was muss sich Hugo unbedingt einprägen? %Barth3 K4.1 SE A6
 	\part[2] Gib die Menge aller Pfeile an, die die gleiche Richtung und Länge wie der Vektor zwischen den Punkten $P\left(4\:\mid\:-13\right)$ und $Q\left(16\:\mid\:22\right)$ besitzen.
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) Hugos Aussage ist nur teilweise richtig. Der Pfeil vom Ursprung zum Punkt $P(4\mid3)$ ist nur \emph{ein} Repräsentant von $\v{v}$ (der Ortsvektor von $P$). Ein Vektor ist die Menge aller Pfeile mit gleicher Länge und gleicher Richtung; jeder Pfeil, der um $4$ nach rechts und $3$ nach oben zeigt, stellt $\v{v}$ dar.\\
+(b) $\v{PQ}=\vec{16-4}{22-(-13)}=\vec{12}{35}$. Gesucht ist also der Vektor $\vec{12}{35}$, d.\,h. die Menge aller Pfeile mit den Komponenten $12$ und $35$ (Länge $\abs{\v{PQ}}=37$).\\
+\textit{Bewertung:} (a) $1$P Pfeil ist nur ein Repräsentant, $1$P Vektor als Menge aller gleich langen und gleich gerichteten Pfeile. (b) $1$P $\v{PQ}$, $1$P Interpretation als Menge aller Pfeile.
+\end{solution}}
+{\antwort{5}}
 
 
 %---------------------------------------------------------
@@ -36,6 +44,13 @@
 	\part[2] Erkläre einem Laien, was unter dem Betrag eines Vektors verstanden wird und zeige ihm die notwendige Notation. %Barth3 K4.1 SE A9
 	\part[2] Berechne den Betrag des Vektors $\v{v}=\Vec{-4}{3}{12}$.
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) Der Betrag eines Vektors ist die Länge seiner Pfeile. Notation: $\abs{\v{v}}$. Für $\v{v}=\Vec{v_1}{v_2}{v_3}$ gilt (Pythagoras) $\abs{\v{v}}=\sqrt{v_1^2+v_2^2+v_3^2}$.\\
+(b) $\abs{\v{v}}=\sqrt{(-4)^2+3^2+12^2}=\sqrt{169}=13$\\
+\textit{Bewertung:} (a) $1$P Betrag als Länge, $1$P Notation und Formel. (b) $1$P Ansatz, $1$P Resultat.
+\end{solution}}
+{\antwort{5}}
 
 
 %---------------------------------------------------------
@@ -46,6 +61,13 @@
 	\part[1\half] Welcher Vektor entspricht der Menge aller Pfeile, die dieselbe Länge und Richtung haben wie der Pfeil von  $A\left(4\:\mid\:-3\:\mid\:-1\right)$ nach $B\left(6\:\mid\:9\:\mid\:9\right)$? %Barth3 K4.1 ÜA A1
 	\part[1\half] Gegeben ist ein Vektor $\v{v}=\Vec{3}{1}{-2}$. Berechne sein Endpunkt, wenn der Anfangspunkt die Koordinaten $(8\:\mid\:-4\:\mid\:2)$ hat. %Barth3 K4.1 ÜA A5
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) $\v{AB}=\Vec{6-4}{9-(-3)}{9-(-1)}=\Vec{2}{12}{10}$\\
+(b) Endpunkt $E$: $\v{OE}=\Vec{8}{-4}{2}+\Vec{3}{1}{-2}=\Vec{11}{-3}{0}$, also $E(11\mid-3\mid0)$.\\
+\textit{Bewertung:} (a) $1\half$P. (b) $1\half$P ($\half$P Abzug bei Rechenfehler).
+\end{solution}}
+{\antwort{4}}
 
 
 %---------------------------------------------------------
@@ -56,6 +78,14 @@
 	\part[2] Erkläre einem Laien den Unterschied zwischen einem Punkt und seinem Ortsvektor. Veranschauliche deine Erklärung mit einer geeigneten Skizze. %Barth3 K4.1 SE A9
 	\part[2] Ein Dreieck hat die Eckpunkte  $A(0\:\mid\:0), B(3\:\mid\:4)$ und $C(2\:\mid\:7)$. Es wird nun zuerst um den Vektor $\v{v}=\vec{5}{-2}$ und danach um den Vektor $\v{w}=\vec{-3}{6}$ verschoben. Gib die Koordinaten der Eckpunkte des verschobenen Dreiecks an. %Barth3 K4.1 ÜA A8a
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) Ein Punkt ist ein Ort in der Ebene bzw. im Raum und hat Koordinaten, z.\,B. $P(4\mid3)$. Sein Ortsvektor $\v{OP}=\vec{4}{3}$ ist der Vektor vom Ursprung $O$ zum Punkt $P$, er beschreibt die Verschiebung von $O$ nach $P$. Punkt und Ortsvektor haben dieselben Zahlen, sind aber verschiedene Objekte (Ort vs. Pfeil). Skizze: Koordinatensystem mit Punkt $P$ und Pfeil von $O$ nach $P$.\\
+(b) Gesamtverschiebung: $\v{v}+\v{w}=\vec{5-3}{-2+6}=\vec{2}{4}$.\\
+$A'(2\mid4)$, \quad $B'(5\mid8)$, \quad $C'(4\mid11)$\\
+\textit{Bewertung:} (a) $1$P Erklärung, $1$P Skizze. (b) $1$P Gesamtverschiebung, $1$P alle drei Punkte.
+\end{solution}}
+{\antwort{5}}
 
 
 %---------------------------------------------------------
@@ -94,6 +124,13 @@ Betrachte das abgebildete Viereck $ABCD$ mit den Seitenmitten $M$ und $N$.
 	\part[2] Berechne den Vektor zwischen den Punkten $A$ und $D$ in Abhängigkeit der Vektoren $\v{u},\v{v}$ und $\v{w}$.
 	\part[2] Drücke den Vektor $\v{r}$ als Linearkombination der Vektoren $\v{u},\v{v}$ und $\v{w}$ aus.
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) Mit $\v{u}=\v{AB}$, $\v{w}=\v{BC}$ und $\v{v}=\v{DC}$: \quad $\v{AD}=\v{AB}+\v{BC}+\v{CD}=\v{u}+\v{w}-\v{v}$\\
+(b) $\ds\v{r}=\v{MN}=\v{MA}+\v{AB}+\v{BN}=-\frac{1}{2}(\v{u}+\v{w}-\v{v})+\v{u}+\frac{1}{2}\v{w}=\frac{1}{2}\v{u}+\frac{1}{2}\v{v}$\\
+\textit{Bewertung:} (a) $2$P ($1$P bei einem Vorzeichenfehler). (b) $1$P Ansatz über einen geschlossenen Weg, $1$P Resultat.
+\end{solution}}
+{\antwort{5}}
 
 
 %---------------------------------------------------------
@@ -132,6 +169,13 @@ Betrachte das abgebildete Viereck $ABCD$ mit den Seitenmitten $M$ und $N$.
 	\part[2] Berechne den Vektor zwischen den Punkten $A$ und $B$ in Abhängigkeit der Vektoren $\v{u},\v{v}$ und $\v{w}$.
 	\part[2] Drücke den Vektor $\v{r}$ als Linearkombination der Vektoren $\v{u},\v{v}$ und $\v{w}$ aus.
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) Mit $\v{u}=\v{AD}$, $\v{v}=\v{DC}$ und $\v{w}=\v{BC}$: \quad $\v{AB}=\v{AD}+\v{DC}+\v{CB}=\v{u}+\v{v}-\v{w}$\\
+(b) $\ds\v{r}=\v{MN}=\v{MB}+\v{BN}=\frac{1}{2}(\v{u}+\v{v}-\v{w})+\frac{1}{2}\v{w}=\frac{1}{2}\v{u}+\frac{1}{2}\v{v}$\\
+\textit{Bewertung:} (a) $2$P ($1$P bei einem Vorzeichenfehler). (b) $1$P Ansatz über einen geschlossenen Weg, $1$P Resultat.
+\end{solution}}
+{\antwort{5}}
 
 
 %---------------------------------------------------------
@@ -170,6 +214,13 @@ Betrachte das abgebildete Viereck $ABCD$ mit den Seitenmitten $M$ und $N$.
 	\part[2] Berechne den Vektor zwischen den Punkten $A$ und $B$ in Abhängigkeit der Vektoren $\v{u},\v{v}$ und $\v{w}$.
 	\part[2] Drücke den Vektor $\v{r}$ als Linearkombination der Vektoren $\v{u},\v{v}$ und $\v{w}$ aus.
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) Mit $\v{u}=\v{AD}$, $\v{v}=\v{DC}$ und $\v{w}=\v{BC}$: \quad $\v{AB}=\v{AD}+\v{DC}+\v{CB}=\v{u}+\v{v}-\v{w}$\\
+(b) $\ds\v{r}=\v{MN}=\v{MB}+\v{BC}+\v{CN}=\frac{1}{2}(\v{u}+\v{v}-\v{w})+\v{w}-\frac{1}{2}\v{v}=\frac{1}{2}\v{u}+\frac{1}{2}\v{w}$\\
+\textit{Bewertung:} (a) $2$P ($1$P bei einem Vorzeichenfehler). (b) $1$P Ansatz über einen geschlossenen Weg, $1$P Resultat.
+\end{solution}}
+{\antwort{5}}
 
 
 
@@ -190,35 +241,90 @@ Berechne den Parameter $a$, sodass die Vektoren $\v{u}=\Vec{2}{a}{-6}$ und $\v{v
 	\setcounter{partno}{2}
 	\part[3] \ldots gleich lang sind.
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) Kollinear: $\v{v}=k\*\v{u}$. Aus der 1. und 3. Komponente: $-3=2k$ und $9=-6k$ $\Rightarrow$ $k=-1.5$. 2. Komponente: $a+4=-1.5a\ \Rightarrow\ a=-1.6$.\\
+(b) Senkrecht: $\v{u}\*\v{v}=-6+a(a+4)-54=0\ \Rightarrow\ a^2+4a-60=0\ \Rightarrow\ (a+10)(a-6)=0$, also $a=6$ oder $a=-10$.\\
+(c) Gleich lang: $\abs{\v{u}}^2=\abs{\v{v}}^2\ \Rightarrow\ 4+a^2+36=9+(a+4)^2+81\ \Rightarrow\ 40=8a+106\ \Rightarrow\ a=-8.25$.\\
+\textit{Bewertung:} (a) $1$P Ansatz $\v{v}=k\*\v{u}$, $1$P $k$, $1$P $a$. (b) $1$P Skalarprodukt $=0$, $1$P quadratische Gleichung, $1$P beide Lösungen. (c) $1$P Beträge, $1$P Gleichung, $1$P $a$.
+\end{solution}}
+{\antwort{9}}
 
 
 %---------------------------------------------------------
 \question[3] %Barth3 K4.2 ÜA A1b
 Sei $\v{u}=\Vec{5}{2}{0}$, $\v{v}=\Vec{3}{-8}{1}$ und $\v{w}=\Vec{0.6}{4}{4}$.\newline Berechne $\displaystyle2\v{u}+3\v{v}-\frac{1}{2}\*\v{w}$.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+\[2\v{u}+3\v{v}-\frac{1}{2}\v{w}=\Vec{10}{4}{0}+\Vec{9}{-24}{3}-\Vec{0.3}{2}{2}=\Vec{18.7}{-22}{1}\]
+\textit{Bewertung:} $2$P Zwischenschritte (skalare Multiplikationen), $1$P Resultat.
+\end{solution}}
+{\antwort{4}}
 
 
 %---------------------------------------------------------
 \question[3] %DMK Geo2 S93 A37a
 Im Dreieck $ABC$ sind die Ecke $C\left(7\:\mid\:-3\:\mid\:9\right)$ und die Seitenmitten $M_a\left(2\:\mid\:8\:\mid\:-4\right)$ und $M_b\left(5\:\mid\:1\:\mid\:-1\right)$ gegeben. Berechne den Mittelpunkt $M_c$.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+$M_a$ ist der Mittelpunkt von $\overline{BC}$: $\v{OB}=2\*\v{OM_a}-\v{OC}=\Vec{-3}{19}{-17}$, also $B(-3\mid19\mid-17)$.\\
+$M_b$ ist der Mittelpunkt von $\overline{AC}$: $\v{OA}=2\*\v{OM_b}-\v{OC}=\Vec{3}{5}{-11}$, also $A(3\mid5\mid-11)$.\\
+$\ds\v{OM_c}=\frac{1}{2}(\v{OA}+\v{OB})=\Vec{0}{12}{-14}$, also $M_c(0\mid12\mid-14)$.\\
+\textit{Bewertung:} $1$P $B$, $1$P $A$, $1$P $M_c$. (Alternativ: $\v{M_bM_c}=\frac{1}{2}\v{CB}$ o.\,ä.)
+\end{solution}}
+{\antwort{4}}
 
 
 %---------------------------------------------------------
 \question[4] %Barth3 K4.2 ÜA A6
 Vom Parallelogramm $ABCD$ kennt man $A\left(3\:\mid\:2\right), B\left(10\:\mid\:4\right)$ und $\v{AD}=\vec{1}{4}$. Berechne daraus die Koordinaten der Ecken $C$ und $D$.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+$\v{OD}=\v{OA}+\v{AD}=\vec{3}{2}+\vec{1}{4}=\vec{4}{6}$, also $D(4\mid6)$.\\
+$\v{OC}=\v{OB}+\v{BC}=\v{OB}+\v{AD}=\vec{10}{4}+\vec{1}{4}=\vec{11}{8}$, also $C(11\mid8)$.\\
+\textit{Bewertung:} $2$P $D$, $2$P $C$ (inkl. $\v{BC}=\v{AD}$).
+\end{solution}}
+{\antwort{5}}
 
 
 %---------------------------------------------------------
 \question[4] %DMK Geo2 S97 A64d umformuliert
 Gegeben sind zwei Seiten eines Dreiecks $\v{a}=\Vec{20}{-1}{-7}$ und $\v{b}=\Vec{5}{8}{-19}$. Zeige rechnerisch, dass es sich um ein gleichseitiges Dreieck handelt.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Die dritte Seite ist $\v{c}=\v{b}-\v{a}=\Vec{-15}{9}{-12}$.\\
+$\abs{\v{a}}=\sqrt{400+1+49}=\sqrt{450}$, \quad $\abs{\v{b}}=\sqrt{25+64+361}=\sqrt{450}$, \quad $\abs{\v{c}}=\sqrt{225+81+144}=\sqrt{450}$\\
+Alle drei Seiten sind $\sqrt{450}=15\sqrt{2}\approx21.21$ lang, das Dreieck ist gleichseitig.\\
+\textit{Bewertung:} $1$P dritte Seite, $2$P drei Beträge, $1$P Folgerung.
+\end{solution}}
+{\antwort{5}}
 
 
 %---------------------------------------------------------
 \question[6] %DMK Geo2 S105 A106b
 Gegeben sind die Eckpunkte eine Dreiecks $A\left(-4\:\mid\:6\:\mid\:-8\right), B\left(6\:\mid\:2\:\mid\:14\right)$ und $C\left(-6\:\mid\:12\:\mid\:-17\right)$. Berechne den Winkel $\alpha$ bei Punkt $A$.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+$\v{AB}=\Vec{10}{-4}{22}$, \quad $\v{AC}=\Vec{-2}{6}{-9}$\\
+$\v{AB}\*\v{AC}=-20-24-198=-242$, \quad $\abs{\v{AB}}=\sqrt{600}\approx24.49$, \quad $\abs{\v{AC}}=\sqrt{121}=11$
+\[\cos{\alpha}=\frac{\v{AB}\*\v{AC}}{\abs{\v{AB}}\*\abs{\v{AC}}}=\frac{-242}{\sqrt{600}\*11}\approx-0.8981\quad\Rightarrow\quad\alpha\approx153.9^\circ\]
+\textit{Bewertung:} $1$P $\v{AB}$, $1$P $\v{AC}$, $1$P Skalarprodukt, $1$P Beträge, $1$P Formel, $1$P $\alpha$.
+\end{solution}}
+{\antwort{7}}
 
 %---------------------------------------------------------
 \question[5] %DMK Geo2 S105 A109b
 Betrachte das Dreieck $ABC$ mit den Eckpunkten $A\left(7\:\mid\:2\:\mid\:6\right), B\left(1\:\mid\:5\:\mid\:8\right)$ und $C\left(3\:\mid\:9\:\mid\:4\right)$. Berechne einen Vektor $\v{n}$ , der senkrecht auf dem Dreieck steht und dessen Länge gleich gross wie der Flächeninhalt ist.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+$\v{AB}=\Vec{-6}{3}{2}$, \quad $\v{AC}=\Vec{-4}{7}{-2}$, \\
+$\v{AB}\times\v{AC}=\Vec{3\*(-2)-2\*7}{2\*(-4)-(-6)\*(-2)}{(-6)\*7-3\*(-4)}=\Vec{-20}{-20}{-30}$\\
+Das Vektorprodukt steht senkrecht auf dem Dreieck, sein Betrag ist die Fläche des Parallelogramms. Die Dreiecksfläche ist $A=\frac{1}{2}\sqrt{1700}\approx20.62$.
+\[\v{n}=\frac{1}{2}\*(\v{AB}\times\v{AC})=\Vec{-10}{-10}{-15}\quad(\text{oder }-\v{n})\]
+\[\abs{\v{n}}=\sqrt{425}\approx20.62=A\]
+\textit{Bewertung:} $1$P Richtungsvektoren, $2$P Vektorprodukt, $1$P Fläche, $1$P $\v{n}$.
+\end{solution}}
+{\antwort{6}}
 
 
 
@@ -233,19 +339,41 @@ Betrachte das Dreieck $ABC$ mit den Eckpunkten $A\left(7\:\mid\:2\:\mid\:6\right
 	\part[2] Welche der folgenden Geraden passt nicht dazu? Begründe deine Antwort.
 	\begin{align*}
 		g:\v{r}=\Vec{3}{-5}{6}+t\*\Vec{6}{11}{-3}, &\qquad h:\v{r}=\Vec{9}{6}{3}+t\*\Vec{-6}{-11}{3},\\
-		l:\v{r}=\Vec{3}{-5}{6}+t\*\Vec{3}{6}{-3}, &\qquad m:\v{r}=\Vec{9}{6}{3}+t\*\Vec{2}{4}{-1}
+		l:\v{r}=\Vec{15}{17}{0}+t\*\Vec{12}{22}{-6}, &\qquad m:\v{r}=\Vec{9}{6}{3}+t\*\Vec{2}{4}{-1}
 	\end{align*}
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) Man setzt den Punkt für $\v{r}$ in die Parametergleichung ein und löst jede Komponente nach dem Parameter auf. Ergibt sich in allen Komponenten derselbe Parameterwert, liegt der Punkt auf der Gerade, sonst nicht.\\
+(b) $m$ passt nicht dazu. $g$, $h$ und $l$ sind identisch: Die Richtungsvektoren $\Vec{-6}{-11}{3}=-1\*\Vec{6}{11}{-3}$ und $\Vec{12}{22}{-6}=2\*\Vec{6}{11}{-3}$ sind kollinear, und die Stützpunkte $(9\mid6\mid3)$ ($t=1$) und $(15\mid17\mid0)$ ($t=2$) liegen auf $g$. Der Richtungsvektor $\Vec{2}{4}{-1}$ von $m$ ist dagegen nicht parallel zu $\Vec{6}{11}{-3}$; $m$ schneidet $g$ im Punkt $(9\mid6\mid3)$.\\
+\textit{Bewertung:} (a) $1$P. (b) $1$P Vergleich der Richtungsvektoren, $1$P Punktprobe und Begründung.
+\end{solution}}
+{\antwort{5}}
 
 
 %---------------------------------------------------------
 \question[2] %DMK Geo2 S111 A14c
 Bestimme eine möglichst einfache Parametergleichung einer Gerade $g$, die senkrecht zur $z-$Achse verläuft und durch $D(8\mid7\mid-2)$ geht.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Senkrecht zur $z$-Achse heisst: Richtungsvektor mit $z$-Komponente $0$, z.\,B. $\Vec{1}{0}{0}$.
+\[g:\v{r}=\Vec{8}{7}{-2}+t\*\Vec{1}{0}{0}\]
+(Jeder Richtungsvektor der Form $\Vec{a}{b}{0}\neq\v{0}$ ist korrekt.)\\
+\textit{Bewertung:} $1$P Stützvektor, $1$P Richtungsvektor.
+\end{solution}}
+{\antwort{3}}
 
 
 %---------------------------------------------------------
 \question[2] %DMK Geo2 S111 A14c
 Bestimme eine möglichst einfache Parametergleichung einer Gerade $g$, die parallel zur $x-$Achse verläuft und durch $D(9\mid3\mid6)$ geht.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Parallel zur $x$-Achse heisst: Richtungsvektor $\Vec{1}{0}{0}$.
+\[g:\v{r}=\Vec{9}{3}{6}+t\*\Vec{1}{0}{0}\]
+\textit{Bewertung:} $1$P Stützvektor, $1$P Richtungsvektor.
+\end{solution}}
+{\antwort{3}}
 
 
 %---------------------------------------------------------
@@ -256,6 +384,15 @@ Bestimme eine möglichst einfache Parametergleichung einer Gerade $g$, die paral
 	\part[3] Zeige, dass die beiden Geraden $g$ und $h$ parallel sind. \[g:\v{r}=\Vec{2}{2}{2}+s\*\Vec{9}{-3}{6}, \qquad h:\v{r}=\Vec{12}{-\frac{3}{2}}{9}+t\*\Vec{-6}{2}{-4}\]
 	\part[2] Gib die Parametergleichung der Ebene $E$ an, die die beiden Geraden $g$ und $h$ enthält.
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) $\Vec{9}{-3}{6}=3\*\Vec{3}{-1}{2}$ und $\Vec{-6}{2}{-4}=-2\*\Vec{3}{-1}{2}$, die Richtungsvektoren sind also kollinear.\\
+Punktprobe mit $(12\mid-\frac{3}{2}\mid9)$ in $g$: $2+9s=12\Rightarrow s=\frac{10}{9}$, aber $2-3s=-\frac{3}{2}\Rightarrow s=\frac{7}{6}$. Widerspruch, die Geraden sind (echt) parallel und nicht identisch.\\
+(b) Zweiter Richtungsvektor: Verbindung der Stützpunkte $\Vec{10}{-3.5}{7}$, bzw. $\Vec{20}{-7}{14}$.
+\[E:\v{r}=\Vec{2}{2}{2}+s\*\Vec{3}{-1}{2}+t\*\Vec{20}{-7}{14}\]
+\textit{Bewertung:} (a) $2$P kollineare Richtungsvektoren, $1$P Punktprobe. (b) $1$P zweiter Richtungsvektor, $1$P Ebenengleichung.
+\end{solution}}
+{\antwort{6}}
 
 
 %---------------------------------------------------------
@@ -266,6 +403,16 @@ Bestimme eine möglichst einfache Parametergleichung einer Gerade $g$, die paral
 	\part[3] Welche Lage haben die beiden Geraden $g$ und $h$? Begründe deine Antwort rechnerisch. \[g:\v{r}=\Vec{2}{2}{2}+s\*\Vec{9}{-3}{6}, \qquad h:\v{r}=\Vec{12}{-\frac{3}{2}}{9}+t\*\Vec{-6}{2}{-4}\]
 	\part[2] Gib die Koordinatengleichung der Ebene $E$ an, die die beiden Geraden $g$ und $h$ enthält.
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) $\Vec{9}{-3}{6}=3\*\Vec{3}{-1}{2}$ und $\Vec{-6}{2}{-4}=-2\*\Vec{3}{-1}{2}$: Die Richtungsvektoren sind kollinear, die Geraden also parallel oder identisch.\\
+Punktprobe mit $(12\mid-\frac{3}{2}\mid9)$ in $g$: $s=\frac{10}{9}$ aus der 1. Komponente, $s=\frac{7}{6}$ aus der 2. Komponente. Widerspruch, also sind $g$ und $h$ echt parallel.\\
+(b) Zweiter Richtungsvektor: $\Vec{20}{-7}{14}$ (doppelte Verbindung der Stützpunkte). Normalenvektor:
+\[\v{n}=\Vec{3}{-1}{2}\times\Vec{20}{-7}{14}=\Vec{0}{-2}{-1}\ \to\ \Vec{0}{2}{1}\]
+\[ E:2y+z-6=0\]
+\textit{Bewertung:} (a) $1$P kollinear, $1$P Punktprobe, $1$P Folgerung echt parallel. (b) $1$P Normalenvektor, $1$P Koordinatengleichung.
+\end{solution}}
+{\antwort{6}}
 
 
 %---------------------------------------------------------
@@ -276,12 +423,27 @@ Bestimme eine möglichst einfache Parametergleichung einer Gerade $g$, die paral
 	\part[3] Zeige rechnerisch, dass sich die beiden Geraden rechtwinklig schneiden. \[g:\v{r}=\Vec{-23}{-3}{2}+s\*\Vec{8}{4}{-1}, \qquad h:\v{r}=\Vec{9}{-5}{7}+t\*\Vec{4}{-7}{4}\] %DMK Geo2 S112 A18e
 	\part[2] Gib die Koordinatengleichung der Ebene $E$ an, die die beiden Geraden $g$ und $h$ enthält.
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) Rechtwinklig: $\Vec{8}{4}{-1}\*\Vec{4}{-7}{4}=32-28-4=0$.\\
+Schnittpunkt: $-23+8s=9+4t$, $-3+4s=-5-7t$, $2-s=7+4t$. Aus der 3. Gleichung $s=-5-4t$, eingesetzt in die 1.: $t=-2$, $s=3$. Kontrolle mit der 2. Gleichung: $9=9\ \checkmark$. Schnittpunkt $S(1\mid9\mid-1)$.\\
+(b) $\v{n}=\Vec{8}{4}{-1}\times\Vec{4}{-7}{4}=\Vec{9}{-36}{-72}\ \to\ \Vec{1}{-4}{-8}$, \quad $E:x-4y-8z+27=0$\\
+\textit{Bewertung:} (a) $1$P Skalarprodukt $=0$, $1$P Gleichungssystem gelöst, $1$P $S$. (b) $1$P Normalenvektor, $1$P Koordinatengleichung.
+\end{solution}}
+{\antwort{6}}
 
 
 %---------------------------------------------------------
 \question[4]
 Berechne den Schnittpunkt und den Schnittwinkel der beiden Geraden $g$ und $h$.
 \[g:\v{r}=\Vec{1}{-2}{-5}+s\*\Vec{4}{5}{6}, \qquad h:\v{r}=\Vec{-3}{0}{3}+t\*\Vec{3}{2}{1}\]
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Gleichsetzen: $1+4s=-3+3t$, $-2+5s=2t$, $-5+6s=3+t$. Aus der 3. Gleichung $t=6s-8$, in die 2.: $-2+5s=12s-16\Rightarrow s=2$, $t=4$. Kontrolle 1. Gleichung: $9=9\ \checkmark$. Schnittpunkt $S(9\mid8\mid7)$.
+\[\cos{\phi}=\frac{\abs{\Vec{4}{5}{6}\*\Vec{3}{2}{1}}}{\sqrt{77}\*\sqrt{14}}=\frac{28}{\sqrt{1078}}\approx0.8528\quad\Rightarrow\quad\phi\approx31.5^\circ\]
+\textit{Bewertung:} $1$P Gleichungssystem, $1$P $S$, $1$P Formel, $1$P $\phi$.
+\end{solution}}
+{\antwort{5}}
 
 
 %---------------------------------------------------------
@@ -292,27 +454,67 @@ Berechne den Schnittpunkt und den Schnittwinkel der beiden Geraden $g$ und $h$.
 	\part[3] Welchen Abstand hat der Punkt $P(7\mid-1\mid5)$ von der Gerade $g:\v{r}=\Vec{3}{-1}{1}+t\*\Vec{23}{11}{16}$? %Barth 3 Kap 4.8 Ü&A A15
 	\part[3] Berechne den Winkel unter dem sich die Gerade mit der Ebene $E:3x-2y+7z=0$ schneidet.
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) $\v{AP}=\Vec{4}{0}{4}$ mit $A(3\mid-1\mid1)$, $\v{a}=\Vec{23}{11}{16}$.
+\[d=\frac{\abs{\v{AP}\times\v{a}}}{\abs{\v{a}}}=\frac{\abs{\Vec{-44}{28}{44}}}{\sqrt{906}}=\frac{\sqrt{4656}}{\sqrt{906}}\approx2.27\]
+(Alternativ über den Lotfusspunkt $F$ mit $\v{PF}\*\v{a}=0$.)\\
+(b) Mit $\v{n}=\Vec{3}{-2}{7}$: $\ds\sin{\phi}=\frac{\abs{\v{n}\*\v{a}}}{\abs{\v{n}}\*\abs{\v{a}}}=\frac{159}{\sqrt{62}\*\sqrt{906}}\approx0.6709\ \Rightarrow\ \phi\approx42.1^\circ$\\
+\textit{Bewertung:} (a) $1$P Ansatz, $1$P Rechnung, $1$P Abstand. (b) $1$P Formel mit Sinus, $1$P Skalarprodukt und Beträge, $1$P $\phi$.
+\end{solution}}
+{\antwort{7}}
 
 
 %---------------------------------------------------------
 \question[3]
 Gib die Koordinatengleichung der Ebene $F$ an, die Parallel zur Ebene $E$ liegt und den Punkt $P$ enthält. \[E:2x+y-3z-37=0\text{ und } P(4\mid 8\mid 7)\]
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Parallele Ebenen haben denselben Normalenvektor: $F:2x+y-3z+d=0$. $P$ einsetzen: $8+8-21+d=0\Rightarrow d=5$.
+\[F:2x+y-3z+5=0\]
+\textit{Bewertung:} $1$P gleicher Normalenvektor, $1$P $d$, $1$P Gleichung.
+\end{solution}}
+{\antwort{4}}
 
 
 %---------------------------------------------------------
 \question[3] %DMK Geo2 S114 A29f
 Gib die Koordinatengleichung der Ebene $F$ an, die senkrecht zur Ebene\\ ${E:6x-2y+5z-4=0}$ steht und die Gerade $g:\v{r}=\Vec{4}{9}{1}+t\*\Vec{8}{0}{3}$ enthält.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Der Normalenvektor von $F$ steht senkrecht auf $\v{n}_E=\Vec{6}{-2}{5}$ und auf dem Richtungsvektor von $g$:
+\[\v{n}_F=\Vec{8}{0}{3}\times\Vec{6}{-2}{5}=\Vec{6}{-22}{-16}\ \to\ \Vec{3}{-11}{-8}\]
+Stützpunkt $(4\mid9\mid1)$ einsetzen: $12-99-8=-95$, also $F:3x-11y-8z+95=0$.\\
+\textit{Bewertung:} $1$P Ansatz ($\v{n}_F\perp\v{n}_E$ und $\v{n}_F\perp$ Richtungsvektor), $1$P Vektorprodukt, $1$P Gleichung.
+\end{solution}}
+{\antwort{4}}
 
 
 %---------------------------------------------------------
 \question[4]
 Berechne den Durchstosspunkt der Ebene $E$ mit der Gerade $g$.
 \[g:\v{r}=\Vec{1}{2}{3}+u\*\Vec{0}{5}{-2},\qquad E:\v{r}=\Vec{1}{2}{4}+s\*\Vec{-1}{1}{4}+t\*\Vec{2}{2}{-5}\]
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Koordinatengleichung von $E$: $\v{n}=\Vec{-1}{1}{4}\times\Vec{2}{2}{-5}=\Vec{-13}{3}{-4}$, mit $(1\mid2\mid4)$: $E:13x-3y+4z-23=0$.\\
+$g$ einsetzen: $13-3(2+5u)+4(3-2u)-23=0\ \Rightarrow\ -4-23u=0\ \Rightarrow\ u=-\frac{4}{23}$.\\
+Durchstosspunkt: $D\left(1\mid\frac{26}{23}\mid\frac{77}{23}\right)\approx(1\mid1.13\mid3.35)$.\\
+(Alternativ: Gleichsetzen und das $3\times3$-Gleichungssystem lösen, $s=-\frac{10}{23}$, $t=-\frac{5}{23}$.)\\
+\textit{Bewertung:} $2$P Koordinatengleichung bzw. Gleichungssystem, $1$P Parameter, $1$P Durchstosspunkt.
+\end{solution}}
+{\antwort{5}}
 
 
 %---------------------------------------------------------
 \question[3] %DMK Geo2 S115 A35
 Berechne den Schnittwinkel zwischen den beiden Ebenen $E$, die durch die Punkte $A(3\mid0\mid0),\: B(0\mid2\mid0)$ und ${C(0\mid0\mid-\frac{9}{2})}$ gegeben ist, und ${F:8x+12y+7z-107=0}$.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Achsenabschnittsform: $\ds E:\frac{x}{3}+\frac{y}{2}-\frac{z}{4.5}=1\ \Rightarrow\ 6x+9y-4z-18=0$.
+\[\cos{\phi}=\frac{\abs{\Vec{6}{9}{-4}\*\Vec{8}{12}{7}}}{\sqrt{133}\*\sqrt{257}}=\frac{128}{\sqrt{34181}}\approx0.6923\quad\Rightarrow\quad\phi\approx46.2^\circ\]
+\textit{Bewertung:} $1$P Gleichung von $E$, $1$P Formel, $1$P $\phi$.
+\end{solution}}
+{\antwort{4}}
 
 
 %---------------------------------------------------------
@@ -324,11 +526,29 @@ Gegeben sind eine Gerade und eine Ebene \[g:\v{r}=\Vec{7}{6}{3}+t\*\Vec{2}{-1}{-
 	\part[4] Berechne den Durchstosspunkt der Ebene $E$ mit der Gerade $g$.
 	\part[3] Berechne den Abstand des Stützpunktes der Gerade zur Ebene.
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) $g$ in $E$ einsetzen: $2(7+2t)-2(6-t)-(3-2t)+17=0\ \Rightarrow\ 16+8t=0\ \Rightarrow\ t=-2$.\\
+Durchstosspunkt $D(3\mid8\mid7)$.\\
+(b) Abstand des Stützpunkts $(7\mid6\mid3)$ (Hessesche Normalform):
+\[d=\frac{\abs{2\*7-2\*6-3+17}}{\sqrt{2^2+2^2+1^2}}=\frac{16}{3}\approx5.33\]
+\textit{Bewertung:} (a) $2$P Einsetzen, $1$P $t$, $1$P $D$. (b) $1$P Formel, $1$P Einsetzen, $1$P Resultat.
+\end{solution}}
+{\antwort{8}}
 
 
 %---------------------------------------------------------
 \question[6]
 Gegeben sind die Punkte $A(1\mid 0\mid 1), B(7\mid -9\mid 4)$ und $C(3\mid 0\mid -2)$. Bestimme die Punkte auf der Gerade durch $A$ und $B$, die vom Punkt $C$ den Abstand $5$ haben.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Gerade durch $A$ und $B$: $\v{r}=\Vec{1}{0}{1}+t\*\Vec{2}{-3}{1}$ (da $\v{AB}=\Vec{6}{-9}{3}=3\*\Vec{2}{-3}{1}$).\\
+Allgemeiner Punkt $P(1+2t\mid-3t\mid1+t)$, Bedingung $\abs{\v{CP}}^2=25$:
+\[(2t-2)^2+(-3t)^2+(t+3)^2=25\ \Rightarrow\ 14t^2-2t-12=0\ \Rightarrow\ 7t^2-t-6=0\ \Rightarrow\ t_1=1,\ t_2=-\frac{6}{7}\]
+$P_1(3\mid-3\mid2)$ und $\ds P_2\left(-\frac{5}{7}\mid\frac{18}{7}\mid\frac{1}{7}\right)$.\\
+\textit{Bewertung:} $1$P Geradengleichung, $1$P Ansatz $\abs{\v{CP}}=5$, $1$P quadratische Gleichung, $1$P beide Parameter, $2$P beide Punkte.
+\end{solution}}
+{\antwort{7}}
 
 
 %---------------------------------------------------------
@@ -346,6 +566,13 @@ In der Grundebene ($xy-$Ebene) befinden sich drei Dörfer bei den Koordinaten $A
 \begin{minipage}{0.375\linewidth}
 	\centering\includegraphics[scale=0.9]{vektor-bergdörfer.png}
 \end{minipage}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) $\v{AD}=\Vec{-4}{2}{6}$, $\v{AE}=\Vec{-6}{4}{8}$. Aus der 1. Komponente $k=1.5$, aus der 2. Komponente $k=2$: Die Vektoren sind nicht kollinear, also liegen $A$, $D$ und $E$ nicht auf einer Gerade.\\
+(b) Die Grundebene $ABC$ ist die $xy$-Ebene ($z=0$). Gerade $DE$: $\v{r}=\Vec{5}{4}{6}+t\*\Vec{-2}{2}{2}$. Bedingung $z=0$: $6+2t=0\Rightarrow t=-3$, also $P(11\mid-2\mid0)$.\\
+\textit{Bewertung:} (a) $1$P Verbindungsvektoren, $1$P Nachweis nicht kollinear. (b) $1$P Gerade $DE$, $1$P Bedingung $z=0$, $1$P $P$.
+\end{solution}}
+{\antwort{6}}
 
 
 %---------------------------------------------------------
@@ -357,6 +584,13 @@ In einer Stadt ($xy-$Ebene) befinden sich drei Sehenswürdigkeiten bei den Koord
 	\part[2] Zeige durch Rechnung, dass die drei Sehenswürdigkeiten \textbf{nicht} auf einer Gerade liegen.
 	\part[3] In welchem Punkt $P$ der Grundebene befinden sich die beiden Aussichtstürme genau auf einer Gerade?
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) $\v{AB}=\Vec{-6}{6}{0}$, $\v{AC}=\Vec{-2}{3}{0}$. Aus der 1. Komponente $k=3$, aus der 2. Komponente $k=2$: nicht kollinear, die drei Sehenswürdigkeiten liegen nicht auf einer Gerade.\\
+(b) Gerade $DE$: $\v{r}=\Vec{3}{2}{5}+t\*\Vec{1}{1}{1}$ (da $\v{DE}=\Vec{4}{4}{4}$). Bedingung $z=0$: $t=-5$, also $P(-2\mid-3\mid0)$.\\
+\textit{Bewertung:} (a) $1$P Verbindungsvektoren, $1$P Nachweis nicht kollinear. (b) $1$P Gerade $DE$, $1$P Bedingung $z=0$, $1$P $P$.
+\end{solution}}
+{\antwort{6}}
 
 
 %---------------------------------------------------------
@@ -369,11 +603,29 @@ Gegeben ist die Ebenen $E:x+2y-2z-19=0$ und $F$, die durch die Punkte $A(2\mid2\
 	\part[3] Berechne den Abstand des Punktes $B$ zur Ebene $E$.
 	\part[3] Berechne den spitzen Schnittwinkel der beiden Ebenen.
 \end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(a) $\v{AB}=\Vec{-2}{0}{-2}$, $\v{AC}=\Vec{-1}{-4}{1}$, $\v{AB}\times\v{AC}=\Vec{-8}{4}{8}\ \to\ \v{n}_F=\Vec{2}{-1}{-2}$. Mit $A$: $F:2x-y-2z-2=0$.\\
+(b) $\ds d(B,E)=\frac{\abs{0+2\*2-2\*(-2)-19}}{\sqrt{1+4+4}}=\frac{11}{3}\approx3.67$\\
+(c) $\ds\cos{\phi}=\frac{\abs{\Vec{1}{2}{-2}\*\Vec{2}{-1}{-2}}}{3\*3}=\frac{4}{9}\ \Rightarrow\ \phi\approx63.6^\circ$\\
+\textit{Bewertung:} (a) $1$P Richtungsvektoren, $1$P Normalenvektor, $1$P Gleichung. (b) $1$P Formel, $1$P Einsetzen, $1$P Resultat. (c) $1$P Formel, $1$P $\cos{\phi}=\frac{4}{9}$, $1$P $\phi$.
+\end{solution}}
+{\antwort{10}}
 
 
 %---------------------------------------------------------
 \question[6] %Matura 2014 A2
-Die Gerade ${g:\v{r}=\Vec{2}{0}{3}+t\*\Vec{0}{1}{2}}$ und die beiden Punkte $A(0\mid-2\mid5)$ und $B(6\mid4\mid9)$ sind gegeben. Bestimme die Koordinaten der auf der Gerade $g$ liegenden Punkte $P$, die von $A$ und $B$ gleich weit entfernt sind.
+Die Gerade ${g:\v{r}=\Vec{2}{0}{3}+t\*\Vec{0}{1}{2}}$ und die beiden Punkte $A(0\mid-2\mid5)$ und $B(6\mid4\mid9)$ sind gegeben. Bestimme die Koordinaten des auf der Gerade $g$ liegenden Punktes $P$, der von $A$ und $B$ gleich weit entfernt ist.
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Allgemeiner Punkt auf $g$: $P(2\mid t\mid3+2t)$. Bedingung $\abs{\v{AP}}^2=\abs{\v{BP}}^2$:
+\[2^2+(t+2)^2+(2t-2)^2=(-4)^2+(t-4)^2+(2t-6)^2\]
+\[5t^2-4t+12=5t^2-32t+68\quad\Rightarrow\quad28t=56\quad\Rightarrow\quad t=2\]
+Es gibt genau einen solchen Punkt: $P(2\mid2\mid7)$.\\
+(Alternativ: $g$ mit der Mittelnormalebene $3x+3y+2z-26=0$ von $\overline{AB}$ schneiden.)\\
+\textit{Bewertung:} $1$P allgemeiner Punkt auf $g$, $2$P Abstandsquadrate, $1$P Gleichung, $1$P $t=2$, $1$P $P$.
+\end{solution}}
+{\antwort{7}}
 
 
 
@@ -396,6 +648,12 @@ Entscheide in der Tabelle unten, ob die Aussagen wahr oder falsch sind. Die Antw
 	\end{tabular}
 \end{table}
 \endgroup
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+(1) wahr ($5-6+6-5=0$) \quad (2) falsch (die Gerade ist dann echt parallel zur Ebene) \quad (3) wahr \quad (4) wahr ($t=3.5$ in allen Komponenten)\\
+\textit{Bewertung:} gemäss Aufgabenstellung: $4$ korrekt $2$P, $3$ korrekt $1$P, sonst $0$P.
+\end{solution}}
+{\antwort{2.5}}
 
 
 \end{questions}

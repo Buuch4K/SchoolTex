@@ -5,6 +5,7 @@
 \input{../../Header/mathexpressions.sty}
 \graphicspath{{data-geometrie/}}
 %=========================================================
+%\printanswers % einkommentieren, um statt der Antwortfelder die Lösungen anzuzeigen
 \newcommand{\theme}{Grundlagen im Kreis}
 \newcommand{\teacher}{Jonas Guler}
 %=========================================================
@@ -20,10 +21,28 @@
 %=========================================================
 \question[5] % DMK Geo1 S97 A37b
 Der Durchmesser von Bobs Velorad misst $70$ cm. Er fährt jeden Tag mit einer durchschnittsgeschwindigkeit  von $16$ km/h von Zuhause zur Schule und zurück. Wie oft dreht sich das Rad in einer Sekunde?
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Umfang des Rades: $U=d\*\pi=0.7\*\pi\approx2.199$m.\\
+Geschwindigkeit: $v=16\ \text{km/h}=\frac{16\,000\text{m}}{3600\text{s}}\approx4.444$m/s.\\
+Umdrehungen pro Sekunde: $\ds n=\frac{v}{U}=\frac{4.444}{2.199}\approx2.02$.\\
+Das Rad dreht sich ungefähr $2$-mal pro Sekunde.\\
+\textit{Bewertung:} $1$P Umfang, $1$P Umrechnung in m/s, $2$P Ansatz $n=\frac{v}{U}$, $1$P Resultat.
+\end{solution}}
+{\antwort{6}}
 
 %---------------------------------------------------------
 \question[5] % DMK Geo1 S97 A37a
 Der Durchmesser von Bobs Velorad misst $70$ cm. Er fährt jeden Tag $45$ Minuten von Zuhause zur Schule und zurück. In einer Stunde macht das Rad dabei $8185$ Umdrehungen. Wie weit ist Bobs Schulweg?
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Umfang des Rades: $U=0.7\*\pi\approx2.199$m.\\
+Umdrehungen in $45$ Minuten: $0.75\*8185\approx6139$.\\
+Gesamtstrecke (Hin- und Rückweg): $6139\*2.199\text{m}\approx13\,500$m $=13.5$km.\\
+Schulweg (einfach): $\frac{13.5}{2}\approx6.75$km.\\
+\textit{Bewertung:} $1$P Umfang, $1$P Umdrehungen in $45$ Minuten, $1$P Gesamtstrecke, $1$P Halbierung (Hin- und Rückweg), $1$P Resultat mit Einheit.
+\end{solution}}
+{\antwort{6}}
 
 
 %---------------------------------------------------------
@@ -35,6 +54,14 @@ Der Durchmesser von Bobs Velorad misst $70$ cm. Er fährt jeden Tag $45$ Minuten
 \begin{minipage}{0.375\linewidth}
 	\centering\includegraphics[scale=0.73]{kreis-scheibenteilung.png}
 \end{minipage}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Gesamtfläche: $A=1^2\*\pi=\pi$. Die innere Kreisscheibe (Radius $r$) ist eines von vier gleich grossen Teilen:
+\[r^2\pi=\frac{\pi}{4}\quad\Rightarrow\quad r^2=\frac{1}{4}\quad\Rightarrow\quad r=\frac{1}{2}\]
+Breite des Kreisrings: $x=1-r=\frac{1}{2}$.\\
+\textit{Bewertung:} $1$P Gesamtfläche, $1$P Innenfläche $=\frac{1}{4}$ der Gesamtfläche, $1$P Gleichung, $1$P $r$, $1$P $x$.
+\end{solution}}
+{\antwort{6}}
 
 
 %---------------------------------------------------------
@@ -46,6 +73,14 @@ Der Durchmesser von Bobs Velorad misst $70$ cm. Er fährt jeden Tag $45$ Minuten
 \begin{minipage}{0.375\linewidth}
 	\centering\includegraphics[scale=0.73]{kreis-scheibenteilung.png}
 \end{minipage}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Gesamtfläche: $A=1^2\*\pi=\pi$. Die innere Kreisscheibe (Radius $r$) ist eines von neun gleich grossen Teilen:
+\[r^2\pi=\frac{\pi}{9}\quad\Rightarrow\quad r^2=\frac{1}{9}\quad\Rightarrow\quad r=\frac{1}{3}\]
+Breite des Kreisrings: $x=1-r=\frac{2}{3}$.\\
+\textit{Bewertung:} $1$P Gesamtfläche, $1$P Innenfläche $=\frac{1}{9}$ der Gesamtfläche, $1$P Gleichung, $1$P $r$, $1$P $x$.
+\end{solution}}
+{\antwort{6}}
 
 %---------------------------------------------------------
 \question[4] % Geo2 S38 A18b
@@ -53,6 +88,15 @@ Berechne den Inhalt der eingefärbten Fläche. $M$ ist dabei der Mittelpunkt des
 \begin{figure}[H]
 	\centering\includegraphics[scale=0.7]{kreis-sektorfläche2.png}
 \end{figure}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Die markierten Punkte halbieren die Radien, also $r=2\*4=8$. Der Punkt auf dem Bogen halbiert den Bogen ($2\*24^\circ$).\\
+Sektorfläche: $\ds A_s=\frac{48^\circ}{360^\circ}\*8^2\*\pi\approx26.81$.\\
+Weisses Viereck (zwei kongruente Dreiecke mit Seiten $4$ und $8$ und Zwischenwinkel $24^\circ$): $\ds A_V=2\*\frac{1}{2}\*4\*8\*\sin{24^\circ}\approx13.02$.\\
+Eingefärbte Fläche: $A=A_s-A_V\approx26.81-13.02=13.79$.\\
+\textit{Bewertung:} $1$P Radius $r=8$, $1$P Sektorfläche, $1$P Fläche des Vierecks, $1$P Resultat.
+\end{solution}}
+{\antwort{5}}
 
 
 %---------------------------------------------------------
@@ -61,6 +105,14 @@ Berechne den Inhalt der eingefärbten Fläche. $M$ ist dabei der Mittelpunkt des
 \begin{figure}[H]
 	\centering\includegraphics[scale=0.7]{kreis-sektorfläche.png}
 \end{figure}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+Radius (Hypotenuse): $r=\sqrt{3^2+4^2}=5$. Mittelpunktswinkel: $\ds\tan{\alpha}=\frac{3}{4}\ \Rightarrow\ \alpha\approx36.87^\circ$.\\
+Sektorfläche: $\ds A_s=\frac{36.87^\circ}{360^\circ}\*5^2\*\pi\approx8.04$, Dreiecksfläche: $\frac{1}{2}\*3\*4=6$.\\
+Eingefärbte Fläche: $A\approx8.04-6=2.04$.\\
+\textit{Bewertung:} $1$P Radius und Winkel, $1$P Sektorfläche, $1$P Resultat.
+\end{solution}}
+{\antwort{4}}
 
 \end{questions}
 \end{document}

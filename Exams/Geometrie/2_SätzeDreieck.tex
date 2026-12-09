@@ -4,6 +4,7 @@
 \input{../../Header/headerQuestion.sty}
 \input{../../Header/mathexpressions.sty}
 %=========================================================
+%\printanswers % einkommentieren, um statt der Antwortfelder die Lösungen anzuzeigen
 \newcommand{\theme}{Sätze im rechtwinkligen Dreieck}
 \newcommand{\teacher}{Jonas Guler}
 %=========================================================
@@ -17,8 +18,69 @@
 %=========================================================
 %-------------------TESTFRAGEN
 %=========================================================
-\question[2]
-Irgendwas sollte hier vermutlich stehen.
+% aus 26_Prüfung_Wa-A5 (Bloom 3)
+\noaddpoints
+\question[\totalpoints]
+\addpoints
+Im rechtwinkligen Dreieck $\triangle ABC$ mit $\gamma=90^\circ$ (übliche Bezeichnungen) sind die Kathete $b=6$ cm und der Hypotenusenabschnitt $q=3.6$ cm gegeben.
+\begin{parts}
+	\part[4] Berechne $c$, $p$, $a$ und $h_c$.
+	\part[2] Berechne die Länge der Seitenhalbierenden $s_a$.
+\end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+	\begin{enumerate}[label=(\alph*)]
+		\item Kathetensatz: $\ds b^2=c\*q\ \Rightarrow\ c=\frac{b^2}{q}=\frac{36}{3.6}=10$ cm und $p=c-q=6.4$ cm.\\
+		Kathetensatz: $a^2=c\*p=10\*6.4=64\ \Rightarrow\ a=8$ cm (oder Pythagoras: $a=\sqrt{c^2-b^2}=8$ cm).\\
+		Höhensatz: $h_c^2=p\*q=6.4\*3.6=23.04\ \Rightarrow\ h_c=4.8$ cm (oder $\ds h_c=\frac{a\*b}{c}=4.8$ cm).
+		\item $s_a$ verbindet $A$ mit dem Mittelpunkt von $\overline{BC}$. Sie ist die Hypotenuse im rechtwinkligen Dreieck mit den Katheten $b$ und $\frac{a}{2}=4$ cm (rechter Winkel bei $C$): $\ds s_a=\sqrt{b^2+\left(\frac{a}{2}\right)^2}=\sqrt{36+16}=\sqrt{52}\approx7.21$ cm.
+	\end{enumerate}
+	\textit{Bewertung:}
+	(a) $1$P $c$, $1$P $p$, $1$P $a$, $1$P $h_c$. (b) $1$P Ansatz mit Pythagoras im Teildreieck, $1$P $s_a$. Folgefehler werden nicht doppelt bestraft.
+\end{solution}}
+{\antwort{8}}
+
+%---------------------------------------------------------
+% aus 26_Prüfung_Wa-A6 = GZP25-A16 (Bloom 4)
+\question[4]
+\begin{minipage}{0.45\linewidth}
+	In einem rechtwinkligen Dreieck mit der Hypotenuse $c=10$ cm unterscheiden sich die Kathetenquadrate um $20$ cm$^2$.\\ Berechne die Höhe $h_c$.
+\end{minipage}
+\hfill
+\begin{minipage}{0.52\linewidth}
+	\centering\includegraphics[scale=0.2]{data-geometrie/GZP25_Teil2Aufg2.png}
+\end{minipage}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+	Ohne Einschränkung sei $b>a$. Mit dem Kathetensatz gilt $b^2-a^2=c\*q-c\*p=10\*(q-p)=20\ \Rightarrow\ q-p=2$. Zusammen mit $p+q=c=10$ folgt $q=6$ cm und $p=4$ cm. Mit dem Höhensatz ist $h_c^2=p\*q=24$, also $h_c=\sqrt{24}\approx4.90$ cm.\\
+	(Alternativ: $a^2+b^2=100$ und $b^2-a^2=20$ ergeben $b^2=60$, $a^2=40$ und $\ds h_c=\frac{a\*b}{c}=\frac{\sqrt{2400}}{10}\approx4.90$ cm.)\\
+	\textit{Bewertung:}
+	$1$P Ansatz mit Kathetensatz (bzw. Pythagoras), $1$P $q-p=2$ (bzw. $a^2$ und $b^2$), $1$P $p$ und $q$, $1$P $h_c$.
+\end{solution}}
+{\antwort{7}}
+
+%---------------------------------------------------------
+% aus 26_Prüfung_Wa-A7 (Bloom 4)
+\noaddpoints
+\question[\totalpoints]
+\addpoints
+Gegeben ist das Dreieck mit $A(1\,|\,2)$, $B(11\,|\,2)$ und $C(9\,|\,6)$; $1$ Einheit $=1$ cm. Löse alles rechnerisch, ohne zu konstruieren.
+\begin{parts}
+	\part[2] Zeige mit dem Satz des Pythagoras, dass das Dreieck bei $C$ einen rechten Winkel hat.
+	\part[2] Begründe ohne weitere Rechnung, wo der Umkreismittelpunkt $U$ liegt. Gib $U$ und den Umkreisradius an.
+	\part[1] Berechne die Höhe $h_c$ und den Flächeninhalt des Dreiecks.
+\end{parts}
+\ifthenelse{\boolean{printanswers}}
+{\begin{solution}
+	\begin{enumerate}[label=(\alph*)]
+		\item $a^2=\overline{BC}^2=(11-9)^2+(2-6)^2=20$, $b^2=\overline{AC}^2=(9-1)^2+(6-2)^2=80$ und $c^2=\overline{AB}^2=10^2=100$. Es gilt $a^2+b^2=20+80=100=c^2$, also hat das Dreieck bei $C$ (gegenüber der längsten Seite $c$) einen rechten Winkel.
+		\item Nach dem Satz des Thales liegt $C$ auf dem Halbkreis über $\overline{AB}$. Der Umkreismittelpunkt ist also der Mittelpunkt der Hypotenuse: $U(6\,|\,2)$ mit Umkreisradius $r=\frac{c}{2}=5$ cm.
+		\item Da $\overline{AB}$ waagrecht liegt, ist der Höhenfusspunkt $H_c(9\,|\,2)$ und $h_c=6-2=4$ cm. Der Flächeninhalt beträgt $\ds A=\frac{c\*h_c}{2}=\frac{10\*4}{2}=20$ cm$^2$.
+	\end{enumerate}
+	\textit{Bewertung:}
+	(a) $1$P Seitenlängen bzw. Quadrate, $1$P Schluss mit Pythagoras. (b) $1$P Begründung mit Thales, $1$P $U(6\,|\,2)$ und $r=5$ cm. (c) $1$P $h_c$ und $A$.
+\end{solution}}
+{\antwort{8}}
 
 \end{questions}
 \end{document}
