@@ -8,7 +8,7 @@
 \newcommand{\theme}{Folgen, Reihen und Grenzwerte}
 \newcommand{\teacher}{Jonas Guler}
 \newcommand{\class}{3Ga}
-\renewcommand{\date}{10.12.26}
+\renewcommand{\date}{15.12.26}
 \graphicspath{{Algebra/data-algebra},{Geometrie/data-geometrie},{Analysis/data-analysis}} % Setzt den Pfad zu den Bildern fest
 %=========================================================
 \begin{document}
@@ -44,7 +44,7 @@
 \begin{center}
 	\ifthenelse{\boolean{printanswers}}
 	{\bf\Huge{Musterlösung}}
-	{%\Huge{Repetitionsprüfung}
+	{\Huge{Repetitionsprüfung}
 	}
 \end{center}
 
@@ -53,33 +53,34 @@
 %=========================================================
 %---------------------TESTFRAGEN
 %=========================================================
-% A1 = ANA2-A1 (Bloom 2)
+% A1 = Variante von ANA2-A1 (Bloom 2), Repetition
 \question[3]
-Erkläre in eigenen Worten, was man unter dem Grenzwert einer Folge versteht. Versuche dabei, dich so genau wie möglich an unserer Definition zu orientieren. Wann  konvergiert und wann divergiert eine Folge? Erfinde dazu passende Beispiele.
+Erkläre in eigenen Worten, was man unter dem Grenzwert einer Folge versteht, und veranschauliche die Definition mit einer Skizze des $\epsilon$-Streifens. Gib je ein eigenes Beispiel einer konvergenten und einer divergenten Folge an.
 \ifthenelse{\boolean{printanswers}}
 {\begin{solution}
 	Eine Zahl $g\in\R$ ist der Grenzwert der Folge $(a_n)$, wenn zu jedem noch so kleinen $\epsilon>0$ ein Index $N$ existiert, sodass für alle folgenden Glieder ($n>N$) gilt: $\abs{a_n-g}<\epsilon$. Anschaulich: Ab einem gewissen Index liegen alle Folgenglieder im $\epsilon$-Streifen um $g$. Notation: $\lim_{n\to\infty}a_n=g$.\\
 	Besitzt eine Folge einen Grenzwert, so heisst sie konvergent, sonst divergent.\\
-	Beispiele: $a_n=\frac{1}{n}$ konvergiert gegen $0$; $a_n=n$ und $a_n=(-1)^n$ divergieren.\\
-	\textit{Bewertung:} $1$P Definition (mit $\epsilon$ und $N$ oder sinngemäss gleichwertig), $1$P konvergent/divergent, $1$P passende Beispiele.
+	Skizze: Streifen der Breite $\epsilon$ um $g$; ab dem Index $N$ liegen alle Punkte $(n,a_n)$ im Streifen.\\
+	Beispiele: $a_n=\frac{2}{n}$ konvergiert gegen $0$; $a_n=2n$ und $a_n=(-1)^n$ divergieren.\\
+	\textit{Bewertung:} $1$P Definition (mit $\epsilon$ und $N$ oder sinngemäss gleichwertig), $1$P Skizze mit $\epsilon$-Streifen und $N$, $1$P passende Beispiele (je $0.5$P).
 \end{solution}}
 {\antwort{7.5}}
 
-% A2 = ANA1-A8 (Bloom 2)
+% A2 = Variante von ANA1-A8 (Bloom 2), Repetition: neue Zahlen
 \noaddpoints
 \question[\totalpoints]
 \addpoints
 Begründe, ob es sich bei den Folgen um eine arithmetische, geometrische oder weder noch handelt?
 \begin{parts}
-	\part[1] $1, 2, 4, 8, 15,\ldots$
-	\part[1] $765, 654, 543, 432, 321,\ldots$
-	\part[1] $2, -6, 18, -54, 162, -486,\ldots$
+	\part[1] $3, 6, 12, 24, 45,\ldots$
+	\part[1] $912, 789, 666, 543, 420,\ldots$
+	\part[1] $-3, 12, -48, 192, -768, 3072,\ldots$
 \end{parts}
 \ifthenelse{\boolean{printanswers}}
 {\begin{solution}
-	(a) Weder noch: Die Differenzen $1,2,4,7$ sind nicht konstant und die Quotienten $2,2,2,1.875$ auch nicht.\\
-	(b) Arithmetisch: konstante Differenz $d=-111$.\\
-	(c) Geometrisch: konstanter Quotient $q=-3$.\\
+	(a) Weder noch: Die Differenzen $3,6,12,21$ sind nicht konstant und die Quotienten $2,2,2,1.875$ auch nicht.\\
+	(b) Arithmetisch: konstante Differenz $d=-123$.\\
+	(c) Geometrisch: konstanter Quotient $q=-4$.\\
 	\textit{Bewertung:} Pro Teilaufgabe $0.5$P Entscheidung, $0.5$P Begründung (Differenzen bzw. Quotienten).
 \end{solution}}
 {\antwort{9.5}}
@@ -87,61 +88,61 @@ Begründe, ob es sich bei den Folgen um eine arithmetische, geometrische oder we
 
 %-----------------------------------------------------------------------------
 \newpage
-% A3 = Variante von ANA1-A4 (Bloom 3), neue Folge statt a_n=n^2
+% A3 = Variante von ANA1-A30 (Bloom 3), Repetition: neue Folge
 \question[4]
-Von einer Folge $(a_n)_{n\in\N}$ sind das erste Glied und die rekursive Beschreibung gegeben. Schreibe die ersten $5$ Folgenglieder auf und entwickle daraus eine explizite Darstellung für das allgemeine Glied $a_n$ der Folge. \[a_1=2,\:a_{n+1}=a_n+2n+2\]
+Von einer Folge $(a_n)_{n\in\N}$ sind das erste Glied und die rekursive Beschreibung gegeben. Schreibe die ersten $5$ Folgenglieder auf und entwickle daraus eine explizite Darstellung für das allgemeine Glied $a_n$ der Folge. \[a_1=3,\:a_{n+1}=a_n+2n+3\]
 \ifthenelse{\boolean{printanswers}}
 {\begin{solution}
-	$a_1=2$, $a_2=6$, $a_3=12$, $a_4=20$, $a_5=30$. Es gilt $2=1\*2$, $6=2\*3$, $12=3\*4$, $20=4\*5$, $30=5\*6$, also $a_n=n\*(n+1)=n^2+n$.\\
-	(Kontrolle: $a_{n+1}=(n+1)\*(n+2)=n^2+3n+2=(n^2+n)+2n+2=a_n+2n+2$.)\\
-	\textit{Bewertung:} $2$P für $a_2$ bis $a_5$ (je $0.5$P), $2$P für $a_n=n\*(n+1)$.
+	$a_1=3$, $a_2=8$, $a_3=15$, $a_4=24$, $a_5=35$. Es gilt $3=1\*3$, $8=2\*4$, $15=3\*5$, $24=4\*6$, $35=5\*7$, also $a_n=n\*(n+2)=n^2+2n$.\\
+	(Kontrolle: $a_{n+1}=(n+1)\*(n+3)=n^2+4n+3=(n^2+2n)+2n+3=a_n+2n+3$.)\\
+	\textit{Bewertung:} $2$P für $a_2$ bis $a_5$ (je $0.5$P), $2$P für $a_n=n\*(n+2)$.
 \end{solution}}
 {\antwort{9}}
 
-% A4 = ANA1-A16 (Bloom 3)
+% A4 = Variante von ANA1-A15 (Bloom 3), Repetition: arithmetische Folge
 \question[3]
-Berechne aus den gegebenen Informationen einer geometrischen Folge die gesuchten Grössen.\\
-Gegeben: $b_1=1000$, $b_4=27$. Gesucht: $q$, $s_9$ und Index $n\in\N$, sodass $b_n\leq 0.001$.
+Berechne aus den gegebenen Informationen einer arithmetischen Folge die gesuchten Grössen.\\
+Gegeben: $a_4=17$, $a_9=42$. Gesucht: $d$ und $a_1$, $s_{12}$ und der Index $n\in\N$, sodass $a_n=137$.
 \ifthenelse{\boolean{printanswers}}
 {\begin{solution}
-	$\ds q^3=\frac{b_4}{b_1}=0.027\ \Rightarrow\ q=0.3$, \quad $\ds s_9=1000\*\frac{1-0.3^9}{1-0.3}\approx1428.54$\\
-	$1000\*0.3^{n-1}\leq0.001\ \Rightarrow\ 0.3^{n-1}\leq10^{-6}\ \Rightarrow\ n-1\geq\frac{\ln{10^{-6}}}{\ln{0.3}}\approx11.47\ \Rightarrow\ n=13$\\
-	(Achtung: Division durch $\ln{0.3}<0$ dreht das Ungleichheitszeichen.)\\
-	\textit{Bewertung:} $1$P $q$, $1$P $s_9$, $1$P Index $n=13$.
+	$a_9-a_4=5d=25\ \Rightarrow\ d=5$, \quad $a_1=a_4-3d=17-15=2$\\
+	$\ds s_{12}=\frac{12}{2}\*\left(2\*2+11\*5\right)=6\*59=354$\\
+	$a_n=2+(n-1)\*5=137\ \Rightarrow\ n-1=27\ \Rightarrow\ n=28$\\
+	\textit{Bewertung:} $1$P $d$ und $a_1$, $1$P $s_{12}$, $1$P Index $n=28$.
 \end{solution}}
-{\antwort{9.5}}
+{\antwort{9}}
 
 
 %-----------------------------------------------------------------------------
 \newpage
-% A5 = neue Aufgabe (Bloom 3), einfache Textaufgabe arithmetische Folge
+% A5 = neue Aufgabe (Bloom 3), Repetition: Anwendung geometrische Folge (Quelle)
 \noaddpoints
 \question[\totalpoints]
 \addpoints
-In einem Freilichttheater hat die vorderste Sitzreihe $18$ Plätze. Jede weitere Reihe hat $2$ Plätze mehr als die Reihe davor. Insgesamt gibt es $20$ Reihen.
+Eine Quelle liefert in einem trockenen Sommer jeden Monat um den gleichen Prozentsatz weniger Wasser. Im $1.$ Monat liefert sie $800$ m$^3$, im $4.$ Monat nur noch $583.2$ m$^3$.
 \begin{parts}
-	\part[2] Wie viele Plätze hat die letzte Reihe?
-	\part[2] Wie viele Plätze hat das Theater insgesamt?
-	\part[1] In welcher Reihe gibt es genau $40$ Plätze?
+	\part[2] Um wie viele Prozent nimmt die Wassermenge pro Monat ab?
+	\part[2] Wie viel Wasser liefert die Quelle in den ersten $12$ Monaten insgesamt?
+	\part[1] In welchem Monat liefert die Quelle zum ersten Mal weniger als $200$ m$^3$?
 \end{parts}
 \ifthenelse{\boolean{printanswers}}
 {\begin{solution}
-	Arithmetische Folge mit $a_1=18$ und $d=2$, also $a_n=18+(n-1)\*2$.\\
-	(a) $a_{20}=18+19\*2=56$ Plätze\\
-	(b) $\ds s_{20}=\frac{20\*(18+56)}{2}=740$ Plätze\\
-	(c) $18+(n-1)\*2=40\ \Rightarrow\ n-1=11\ \Rightarrow\ n=12$: in der $12.$ Reihe.\\
-	\textit{Bewertung:} (a) $1$P Ansatz $a_n$, $1$P $a_{20}=56$. (b) $1$P Summenformel, $1$P $s_{20}=740$. (c) $1$P $n=12$.
+	Geometrische Folge mit $b_1=800$ und $b_4=583.2$ (in m$^3$).\\
+	(a) $\ds q^3=\frac{583.2}{800}=0.729\ \Rightarrow\ q=0.9$: Die Wassermenge nimmt pro Monat um $10\%$ ab.\\
+	(b) $\ds s_{12}=800\*\frac{1-0.9^{12}}{1-0.9}\approx5740.56$ m$^3$\\
+	(c) $800\*0.9^{n-1}<200\ \Rightarrow\ 0.9^{n-1}<0.25\ \Rightarrow\ n-1>\frac{\ln{0.25}}{\ln{0.9}}\approx13.16\ \Rightarrow\ n=15$: im $15.$ Monat ($b_{14}\approx203.3$, $b_{15}\approx183.0$).\\
+	\textit{Bewertung:} (a) $1$P $q=0.9$, $1$P Abnahme $10\%$. (b) $1$P Summenformel, $1$P $s_{12}$. (c) $1$P $n=15$.
 \end{solution}}
-{\antwort{21.5}}
+{\antwort{19}}
 
 
 %-----------------------------------------------------------------------------
 \newpage
-% A6 = neue Aufgabe (Bloom 3), angelehnt an S-ANA2 Aufgabe 1.2
+% A6 = Variante von ANA2-A7 (Bloom 3), Repetition: neue Folge
 \noaddpoints
 \question[\totalpoints]
 \addpoints
-Gegeben ist die Folge $\ds a_n=\frac{3n+2}{n+1}$.
+Gegeben ist die Folge $\ds a_n=\frac{4n+1}{n+2}$.
 \begin{parts}
 	\part[2] Berechne die Glieder $a_1$, $a_2$, $a_{10}$ und $a_{100}$ und stelle eine Vermutung für den Grenzwert $g$ der Folge auf.
 	\part[2] Bestimme den kleinsten Index $N$, ab dem alle Folgenglieder weniger als $0.01$ von $g$ entfernt sind.
@@ -149,44 +150,44 @@ Gegeben ist die Folge $\ds a_n=\frac{3n+2}{n+1}$.
 \end{parts}
 \ifthenelse{\boolean{printanswers}}
 {\begin{solution}
-	(a) $a_1=\frac{5}{2}=2.5$, $a_2=\frac{8}{3}\approx2.667$, $a_{10}=\frac{32}{11}\approx2.909$, $a_{100}=\frac{302}{101}\approx2.990$. Vermutung: $g=3$.\\
-	(b) $\ds a_n-3=\frac{3n+2-3(n+1)}{n+1}=-\frac{1}{n+1}\ \Rightarrow\ \abs{a_n-3}=\frac{1}{n+1}$.\\
-	$\ds\frac{1}{n+1}<0.01\ \Rightarrow\ n+1>100\ \Rightarrow\ n>99$: ab $N=100$ (für $n=99$ ist der Abstand genau $0.01$).\\
-	(c) Für $n>50$ ist der Abstand höchstens $\abs{a_{51}-3}=\frac{1}{52}\approx0.0192$. Der Streifen muss also $\epsilon>\frac{1}{52}\approx0.0192$ erfüllen.\\
-	\textit{Bewertung:} (a) $1$P Glieder, $1$P Vermutung $g=3$. (b) $1$P Umformung $\abs{a_n-g}$, $1$P $N=100$. (c) $1$P $\epsilon>\frac{1}{52}$.
+	(a) $a_1=\frac{5}{3}\approx1.667$, $a_2=\frac{9}{4}=2.25$, $a_{10}=\frac{41}{12}\approx3.417$, $a_{100}=\frac{401}{102}\approx3.931$. Vermutung: $g=4$.\\
+	(b) $\ds a_n-4=\frac{4n+1-4(n+2)}{n+2}=-\frac{7}{n+2}\ \Rightarrow\ \abs{a_n-4}=\frac{7}{n+2}$.\\
+	$\ds\frac{7}{n+2}<0.01\ \Rightarrow\ n+2>700\ \Rightarrow\ n>698$: ab $N=699$ (für $n=698$ ist der Abstand genau $0.01$).\\
+	(c) Für $n>50$ ist der Abstand höchstens $\abs{a_{51}-4}=\frac{7}{53}\approx0.132$. Der Streifen muss also $\epsilon>\frac{7}{53}\approx0.132$ erfüllen.\\
+	\textit{Bewertung:} (a) $1$P Glieder, $1$P Vermutung $g=4$. (b) $1$P Umformung $\abs{a_n-g}$, $1$P $N=699$. (c) $1$P $\epsilon>\frac{7}{53}$.
 \end{solution}}
 {\antwort{19.5}}
 
 
 %-----------------------------------------------------------------------------
 \newpage
-% A7 = ANA2-A4 (Bloom 5)
+% A7 = Variante von ANA2-A4 (Bloom 5), Repetition: neue Zahlen, Teil c neu
 \noaddpoints
 \question[\totalpoints]
 \addpoints
 Im Folgenden sind drei Behauptungen zu Grenzwerten von Folgen notiert. Nimm zu jeder Aussage Stellung und erläutere, ob sie recht haben oder nicht. Begründe deine Antwort.
 \begin{parts}
-	\part[2] Manuel behauptet: \flqq Die Folge $\displaystyle a_n=\frac{6\*(-1)^n}{10}$ konvergiert und hat genau zwei Grenzwerte, nämlich $0.6$ und $-0.6$.\frqq
+	\part[2] Lukas behauptet: \flqq Die Folge $\displaystyle a_n=\frac{3\*(-1)^n}{4}$ konvergiert und hat genau zwei Grenzwerte, nämlich $0.75$ und $-0.75$.\frqq
 \end{parts}
 \ifthenelse{\boolean{printanswers}}
 {\begin{solution}
-		(a) Manuel hat nicht recht. Die Folge springt zwischen $-0.6$ und $0.6$ hin und her und ist daher divergent; ein Grenzwert ist eindeutig, zwei Grenzwerte sind nicht möglich.
+		(a) Lukas hat nicht recht. Die Folge springt zwischen $-0.75$ und $0.75$ hin und her und ist daher divergent; ein Grenzwert ist eindeutig, zwei Grenzwerte sind nicht möglich.
 \end{solution}}
 {\antwort{5.5}}
 \begin{parts}\setcounter{partno}{1}
-	\part[2] Daniela behauptet: \flqq Die Folge $\displaystyle a_n=\frac{\sqrt{3}}{4}$ ist weder konvergent noch divergent.\frqq
+	\part[2] Nina behauptet: \flqq Die Folge $\displaystyle a_n=\frac{\sqrt{2}}{5}$ ist weder konvergent noch divergent.\frqq
 \end{parts}
 \ifthenelse{\boolean{printanswers}}
 {\begin{solution}
-		(b) Daniela hat nicht recht. Die Folge ist konstant und konvergiert gegen $\frac{\sqrt{3}}{4}$. Jede Folge ist entweder konvergent oder divergent.
+		(b) Nina hat nicht recht. Die Folge ist konstant und konvergiert gegen $\frac{\sqrt{2}}{5}$. Jede Folge ist entweder konvergent oder divergent.
 \end{solution}}
 {\antwort{5.5}}
 \begin{parts}\setcounter{partno}{2}
-	\part[3] Franziska behauptet: \flqq Falls eine Folge gegen den Grenzwert\newline $a\in\R$ konvergiert, dann konvergiert auch die zugehörige Reihe.\frqq
+	\part[3] Sara behauptet: \flqq Eine arithmetische Folge kann nie konvergieren.\frqq
 \end{parts}
 \ifthenelse{\boolean{printanswers}}
 {\begin{solution}
-	(c) Franziska hat nicht recht. Gegenbeispiel: $a_n=1$ konvergiert gegen $1$, die Reihe $s_n=n$ divergiert. Die Reihe kann höchstens dann konvergieren, wenn $a=0$ ist.\\
+	(c) Sara hat nicht recht. Gegenbeispiel: Die arithmetische Folge mit $d=0$, z.\,B. $a_n=5$, ist konstant und konvergiert gegen $5$. Für $d\neq0$ wächst bzw. fällt die Folge über alle Grenzen und divergiert.\\
 	\textit{Bewertung:} (a) und (b) je $1$P Entscheidung, $1$P Begründung. (c) $1$P Entscheidung, $2$P Gegenbeispiel mit Begründung.
 \end{solution}}
 {\antwort{6}}
