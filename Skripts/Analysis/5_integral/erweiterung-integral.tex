@@ -1,7 +1,7 @@
 \section{Erweiterung Integralrechnung}
 \subsection{Uneigentliche Integrale}
 	In diesem Abschnitt wollen wir untersuchen, ob und wie unbegrenzte Flächen unter einer Kurve berechnet werden können und welche Herausforderungen dabei zu meistern sind. Starten wir mit einem ganz einfachen Rätsel.
-	\begin{aufgabe}[Reicht unendlich viel Farbe für eine unendlich lange Fläche?]
+	\begin{aufgabe}[Reicht endlich viel Farbe für eine unendlich lange Fläche?]
 		\begin{enumerate}[label=\alph*)]
 			\item Betrachte die beiden Graphen von $f(x)=\frac{1}{x^2}$ und $g(x)=\frac{1}{x}$ mit der linken Grenze $a=1$. Nach rechts ist die Fläche unbegrenzt und wird dabei aber immer flacher. Du sollst die Fläche zwischen Graph und $x-$Achse ausmalen. Entscheide und begründe, ob endlich viel Farbe reicht?
 		\end{enumerate}
@@ -136,7 +136,7 @@
 		Lasst uns die Fläche unter der Funktion der Einstiegsaufgabe noch exakt berechnen:
 		\begin{gridspace}{2.5}
 			\begin{enumerate}[label=\ ]\vspace{-2.5mm}
-				\item $\ds\int_{1}^{\infty}\frac{1}{x^2}\d{x}=$
+				\item $\ds\int_{0}^{2}\frac{1}{\sqrt{x}}\d{x}=$
 			\end{enumerate}
 		\end{gridspace}
 	\end{beispiel}
@@ -210,7 +210,7 @@
 
 \newpage
 \subsection{Integrationsregel für Fortgeschrittene}
-	Wir wissen bereits das Integieren lediglich die Umkehrung der Ableitung bewirkt und haben für verschiedene grundlegende Funktionen auch bereits Regeln hergeleitet, mit denen wir Integrale berechnen können. Jedoch gibt es nach wie vor eine grosse Menge an Funktionen, vor allem Produkte und verkettete Funktionen, die wir noch nicht integrieren können. Ein Beispiel ist etwa \[\int x\*\cos{x}\d{x}=\:?\] In diesem Abschnitt wollen wir diese Lücken schliessen und weitere Integrationsregel herleiten.
+	Wir wissen bereits das Integrieren lediglich die Umkehrung der Ableitung bewirkt und haben für verschiedene grundlegende Funktionen auch bereits Regeln hergeleitet, mit denen wir Integrale berechnen können. Jedoch gibt es nach wie vor eine grosse Menge an Funktionen, vor allem Produkte und verkettete Funktionen, die wir noch nicht integrieren können. Ein Beispiel ist etwa \[\int x\*\cos{x}\d{x}=\:?\] In diesem Abschnitt wollen wir diese Lücken schliessen und weitere Integrationsregel herleiten.
 \subsubsection{Partielle Integration}
 	\vspace{5pt}
 	\begin{aufgabe}
@@ -262,7 +262,7 @@
 		\begin{table}[H]
 			\centering
 			\begin{tabular}{c p{4cm}>{\centering\arraybackslash}p{4cm}>{\centering\arraybackslash}p{4cm}}
-				 & \textbf{Integral} & \textbf{abgeleitet ($v$)} & \textbf{integriert ($u'$)} \\
+				 & \textbf{Integral} & \textbf{abgeleitet ($u(x)$)} & \textbf{integriert ($v'(x)$)} \\
 				(a) & $\ds\int x\*\exp{3x}\d{x}$ & \gap{3.5} & \gap{3.5} \\
 				(b) & $\ds\int x\*\ln{x}\d{x}$ & \gap{3.5} & \gap{3.5} \\
 				(c) & $\ds\int (x^2+1)\*\exp{-x}\d{x}$ & \gap{3.5} & \gap{3.5} \\
@@ -373,9 +373,9 @@
 			\item $u$ \textbf{wählen}: die innere Funktion $g(x)$. Frage: Gibt es einen Faktor, der (bis auf eine Zahl) die
 			Ableitung davon ist?
 			\item $\d{u}$ \textbf{bestimmen}: $\frac{\d{u}}{\d{x}}=g'(x)$ und nach $\d{x}$ bzw. nach dem $x-$Teil auflösen.
-			\item \textbf{Ersetzen}: Alles in $x$ durch $x$ ersetzen. Bleibt ein $x$ übrig, muss $u$ anders gewählt werden.
+			\item \textbf{Ersetzen}: Alles in $x$ durch $u$ ersetzen. Bleibt ein $x$ übrig, muss $u$ anders gewählt werden.
 			\item \textbf{Integrieren} nach $u$.
-			\item \textbf{Rücksubstitution} $u=g(x)$ und falls gwünscht Probe durch Ableiten.
+			\item \textbf{Rücksubstitution} $u=g(x)$ und falls gewünscht Probe durch Ableiten.
 		\end{enumerate}
 	\end{algo}
 	\begin{aufgabe}
@@ -389,7 +389,7 @@
 			\item $\ds\int\frac{\sin{x}}{1+\cos{x}}\d{x}$
 		\end{enumcols}
 	\end{aufgabe}
-	Zum Schluss möchten wir nochmalsuf bestimmte Integrale zurückkommen. Denn bei einer Substitution kommt hier eine Spezialität zu tragen.
+	Zum Schluss möchten wir nochmals auf bestimmte Integrale zurückkommen. Denn bei einer Substitution kommt hier eine Spezialität zu tragen.
 	Gemäss Eintrag im Formelbüchlein gilt für die Substitutionsregel für bestimmte Integrale folgendes:
 	\begin{satz}
 		Seien $f$ und $g$ zwei beliebige Funktionen. Dann gilt: \[\int_a^b f(g(x))\*g'(x)\d{x} = \int_{g(a)}^{g(b)} f(u)\d{u}\]
