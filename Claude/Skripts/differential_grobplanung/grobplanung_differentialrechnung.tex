@@ -1,0 +1,100 @@
+\documentclass[11pt,oneside]{article}
+\input{../../../Header/packages.sty}
+\input{../../../Header/mathexpressions.sty}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{Grobplanung: Differentialrechnung (Lehrplan ab Sommer 2027)}
+\rhead{Jonas Guler (Gu)}
+\rfoot{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\setlength{\headheight}{14pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\linespread{1.15}
+\newcommand{\neu}{\textcolor{red!75!black}{\textbf{[neu]}}}
+\newcommand{\pruef}[1]{\textbf{#1}}
+
+\begin{document}
+{\Large\textbf{Grobplanung Differentialrechnung}}\\[2mm]
+\begin{tabularx}{\textwidth}{@{}lX}
+	Grundlage: & Lehrplan Mathematik, verbindlich ab Sommer 2027 (Teil 1 und Teil 2 Differentialrechnung)\\
+	Teil 1: & 12 Wochen à 3 Lektionen = 36 Lektionen (Lehrplan: ca.\ 36 Lektionen), nur Polynomfunktionen\\
+	Teil 2: & 8 Wochen à 4 Lektionen = 32 Lektionen, weitere Funktionsklassen und Regeln\\
+	Total: & 20 Wochen, 68 Lektionen à 45 Minuten, davon 4 Prüfungen und 3 Pufferlektionen\\
+	Status: & provisorisch (Entwurf vom 17.12.2026)\\
+\end{tabularx}
+
+\medskip
+\neu{} markiert Inhalte, die gegenüber dem bisherigen Lehrplan neu sind oder neu ausdrücklich verlangt werden.
+
+\section*{Teil 1: Ableitung von Polynomfunktionen (Wochen 1--12, 36 L)}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{12mm}|>{\raggedright\arraybackslash}p{13mm}|X|>{\centering\arraybackslash}p{6mm}|}\hline
+	\textbf{Woche} & \textbf{Lekt.} & \textbf{Themenblock und Inhalte} & \textbf{L}\\\hline
+	1--3 & 1--7 & \textbf{A Änderungsrate.} Differenzenquotient als mittlere Steigung bzw.\ mittlere Änderungsrate; \neu{} Übergang von der mittleren zur momentanen Änderungsrate und Unterschied der beiden; exakte Steigung eines krummlinigen Graphen über den Differentialquotienten; Tangente an einen Graphen; verschiedene Interpretationen der Ableitung (Steigung, Geschwindigkeit, Änderungsrate). & 7\\\hline
+	3--5 & 8--13 & \textbf{B Ableitung grafisch und rechnerisch.} Definition der Ableitung, Ableitungsfunktion, grafisches Ableiten; Potenz-, Summen- und Faktorregel; Ableitung aller Polynomfunktionen. & 6\\\hline
+	5--6 & 14--16 & \textbf{C Tangentenprobleme} \neu{} (ohne Normale). & 3\\\hline
+	6 & 17 & \pruef{Prüfung 1} (Blöcke A--C) & 1\\\hline
+	6--7 & 18--20 & \textbf{D Höhere Ableitungen} \neu{} (jetzt verpflichtend) aller Potenzfunktionen inkl.\ Bedeutung, \neu{} Krümmung. & 3\\\hline
+	7--9 & 21--25 & \textbf{E Spezielle Punkte, Kurvendiskussion.} Extrem- und Wendepunkte von Polynomfunktionen, Monotonie, Verhalten von Kurven beschreiben. & 5\\\hline
+	9--10 & 26--29 & \textbf{F Funktionsgleichungen und Modellierung.} \neu{} Funktionsgleichungen aus bekannten Punkten bestimmen (Steckbriefaufgaben), \neu{} Polynomfunktionen zur Modellierung einsetzen. & 4\\\hline
+	10--11 & 30--33 & \textbf{G Einfache Extremalaufgaben} mit einer Nebenbedingung. & 4\\\hline
+	12 & 34--36 & \pruef{Prüfung 2} (Blöcke D--G), 2 Lektionen Puffer & 3\\\hline
+\end{tabularx}
+
+\section*{Teil 2: Weitere Funktionen und Regeln (Wochen 13--20, 32 L)}
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{12mm}|>{\raggedright\arraybackslash}p{13mm}|X|>{\centering\arraybackslash}p{6mm}|}\hline
+	\textbf{Woche} & \textbf{Lekt.} & \textbf{Themenblock und Inhalte} & \textbf{L}\\\hline
+	13--14 & 37--42 & \textbf{H Ableitungsregeln.} Produkt-, Quotienten- und Kettenregel. & 6\\\hline
+	14--15 & 43--48 & \textbf{I Ableitung der Grundfunktionen.} \neu{} Vorgegebene Herleitungen: $\e^x$ über den Differentialquotienten, $\ln{x}$ über die Umkehrregel, $\sin{x}$ und $\cos{x}$ über die Anschauung (Steigungen einzeichnen), $\tan{x}$ mit der Quotientenregel. & 6\\\hline
+	16 & 49--52 & \textbf{J Kurvendiskussion} von trigonometrischen, Exponential- und Logarithmusfunktionen (Extrem- und Wendestellen, charakteristische Eigenschaften). & 4\\\hline
+	17 & 53 & \pruef{Prüfung 3} (Blöcke H--J) & 1\\\hline
+	17--18 & 54--58 & \textbf{K Rationale Funktionen} \neu{}. Polstellen, senkrechte und waagrechte Asymptoten, asymptotisches Verhalten von Funktionen untersuchen. & 5\\\hline
+	18--19 & 59--61 & \textbf{L Tangenten und Normalen} \neu{} an Graphen; \neu{} Steckbriefaufgaben mit Tangenten- oder Normalensteigungen. & 3\\\hline
+	19--20 & 62--66 & \textbf{M Extremalaufgaben} \neu{} der Typen a) rechnerische EB/NB, b) geometrische Vorgaben (Einbeschreibeaufgaben), c) NB „Punkt auf Graph“. & 5\\\hline
+	20 & 67--68 & \pruef{Prüfung 4} (Blöcke K--M), 1 Lektion Puffer & 2\\\hline
+\end{tabularx}
+
+\section*{Änderungen gegenüber dem bisherigen Lehrplan}
+\textbf{Bisher:} 20 Wochen à 3 Lektionen = 60 Lektionen in einem Block. Inhalte: Begriff der Ableitung, Summen-, Konstanten-, Produkt-, Quotienten- und Kettenregel, Ableitung der Umkehrfunktion, zweite und höhere Ableitungen (Letztere nur erweitert), Grundfunktionen $x^r$, $\oldsin$, $\oldcos$, $\oldtan$, $\operatorname{exp}$, $\oldln$ mit Graphen (Monotonie, Symmetrie, asymptotisches Verhalten), Extremalaufgaben.
+
+\textbf{Neu bzw.\ neu ausdrücklich verlangt}
+\begin{itemize}[itemsep=0pt]
+	\item Aufteilung in Teil 1 (nur Polynome, ca.\ 36 L) und Teil 2 (weitere Funktionsklassen); insgesamt 68 statt 60 Lektionen.
+	\item Rationale Funktionen: Polstellen, senkrechte und waagrechte Asymptoten (im Lehrplan hervorgehoben).
+	\item Funktionsgleichungen aus Punkten bestimmen (Steckbriefaufgaben), in Teil 2 auch mit Tangenten- und Normalensteigungen.
+	\item Modellieren mit Polynomfunktionen.
+	\item Krümmung; höhere Ableitungen sind neu verpflichtend.
+	\item Expliziter Vergleich von mittlerer und momentaner Änderungsrate.
+	\item Normalen (nur in Teil 2; Teil 1 ausdrücklich ohne Normale).
+	\item Extremalaufgaben mit drei vorgegebenen Aufgabentypen (Teil 2).
+	\item Herleitungswege für die Ableitungen von $\e^x$, $\ln{x}$, $\sin{x}$, $\cos{x}$ und $\tan{x}$ sind vorgegeben.
+\end{itemize}
+
+\textbf{Weggefallen bzw.\ reduziert}
+\begin{itemize}[itemsep=0pt]
+	\item Ein eigener Block „Graphen der Grundfunktionen“ (Monotonie, Symmetrie, asymptotisches Verhalten) entfällt; das läuft neu über die Kurvendiskussion (J) und die rationalen Funktionen (K).
+	\item Ableitung von $x^r$ mit beliebigem Exponenten wird nicht mehr eigens verlangt (Teil 1: nur Polynome).
+	\item Ableitung der Umkehrfunktion nur noch als Werkzeug für $\ln{x}$.
+	\item Teil 1: Extremalaufgaben nur einfach und mit einer Nebenbedingung.
+\end{itemize}
+
+\textbf{Unverändert:} Produkt-, Quotienten- und Kettenregel; Kurvendiskussion; Extremalaufgaben als Anwendung.
+
+\section*{Bemerkungen zur Reihenfolge}
+\begin{itemize}[itemsep=0pt]
+	\item Teil 1 arbeitet konsequent nur mit Polynomen. So bleibt der Fokus auf dem Ableitungsbegriff, und Steckbrief- und Extremalaufgaben sind bereits ohne weitere Regeln möglich.
+	\item In Teil 2 kommen die Regeln (H) vor den Grundfunktionen (I), weil $\tan{x}$ über die Quotientenregel und $\ln{x}$ über die Umkehrregel hergeleitet werden.
+	\item Die rationalen Funktionen (K) folgen nach der Kurvendiskussion, da für sie Quotientenregel und Kurvendiskussion zusammenkommen.
+	\item Die Extremalaufgaben (M) stehen am Schluss, damit alle Funktionstypen als Zielfunktionen verwendet werden können.
+	\item Puffer insgesamt 3 Lektionen (2 in Teil 1, 1 in Teil 2). Bei Ausfällen zuerst Block C oder L straffen.
+\end{itemize}
+
+\section*{Offene Punkte}
+\begin{itemize}[itemsep=0pt]
+	\item Konkrete Prüfungsdaten und Ferien im Semesterplan eintragen.
+	\item \raggedright Abgleich mit den Skripts \texttt{Skripts/Analysis/4\_differential} (Gerüst) und den Pools in \texttt{Exams/Analysis}.
+\end{itemize}
+\end{document}
